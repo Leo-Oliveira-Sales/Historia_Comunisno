@@ -58,6 +58,9 @@ import { Topic203CitationsView } from './Topic203CitationsView';
 import { Topic204EssayView } from './Topic204EssayView';
 import { Topic204ChroniclesView } from './Topic204ChroniclesView';
 import { Topic204CitationsView } from './Topic204CitationsView';
+import { Topic205EssayView } from './Topic205EssayView';
+import { Topic205ChroniclesView } from './Topic205ChroniclesView';
+import { Topic205CitationsView } from './Topic205CitationsView';
 import { Topic113TabsView } from './Topic113TabsView';
 import { ADAM_SMITH_TABS, AdamSmithTabId } from '../data/collections/chapter_12_adam_smith_tabs';
 import { RAW_ADAM_SMITH_ABA1, RAW_ADAM_SMITH_ABA2, RAW_ADAM_SMITH_ABA3, RAW_ADAM_SMITH_ABA4, RAW_ADAM_SMITH_ABA5, RAW_ADAM_SMITH_ABA6, RAW_ADAM_SMITH_ABA7, RAW_ADAM_SMITH_ABA8, RAW_ADAM_SMITH_ABA9, RAW_ADAM_SMITH_ABA10 } from '../data/collections/chapter_12_adam_smith_content';
@@ -1037,6 +1040,59 @@ export const DossierModal: React.FC<DossierModalProps> = ({
           { num: 'REF', label: 'Referências', target: 'adv-refs' },
         ];
       }
+      if (topic.id === 205) {
+        return [
+          { num: 'ENS', label: 'Parte I: Ensaio Acadêmico', target: 'essay-master' },
+          { num: '1', label: '1. Conflito Global', target: 'essay-sec-1' },
+          { num: '2', label: '2. Questão Oriental', target: 'essay-sec-2' },
+          { num: '3', label: '3. Aliança Otomano-Alemã', target: 'essay-sec-3' },
+          { num: '4', label: '4. Guerra Colonial África', target: 'essay-sec-4' },
+          { num: '5', label: '5. Galípoli', target: 'essay-sec-5' },
+          { num: '6', label: '6. Genocídio Armênio', target: 'essay-sec-6' },
+          { num: '7', label: '7. Revolta Árabe', target: 'essay-sec-7' },
+          { num: '8', label: '8. Sykes-Picot', target: 'essay-sec-8' },
+          { num: '9', label: '9. Mesopotâmia', target: 'essay-sec-9' },
+          { num: '10', label: '10. Palestina e Sinai', target: 'essay-sec-10' },
+          { num: '11', label: '11. Desintegração Otomana', target: 'essay-sec-11' },
+          { num: '12', label: '12. Sistema de Mandatos', target: 'essay-sec-12' },
+          { num: '13', label: '13. Autodeterminação', target: 'essay-sec-13' },
+          { num: '14', label: '14. Memória Extra-Europeia', target: 'essay-sec-14' },
+          { num: '15', label: '15. Considerações Finais', target: 'essay-sec-15' },
+          { num: 'SÍN', label: 'Parte II: Síntese Estrutural', target: 'essay-synthese-master' },
+          { num: 'S-1', label: '1. Identificação Histórica', target: 'sintese-sec-1' },
+          { num: 'S-2', label: '2. Principais Atores', target: 'sintese-sec-2' },
+          { num: 'S-3', label: '3. Cadeia Causal', target: 'sintese-sec-3' },
+          { num: 'S-4', label: '4. Comparação Teatros', target: 'sintese-sec-4' },
+          { num: 'S-5', label: '5. Cronologia Integrada', target: 'sintese-sec-5' },
+          { num: 'S-6', label: '6. Conceitos Fundamentais', target: 'sintese-sec-6' },
+          { num: 'S-7', label: '7. Problemas Estruturais', target: 'sintese-sec-7' },
+          { num: 'DOS', label: 'Parte III: Dossiê Pesquisa', target: 'essay-research-dossier-master' },
+          { num: 'D-1', label: '1. Objetivo do Dossiê', target: 'dossie-sec-1' },
+          { num: 'D-2', label: '2. Fontes Primárias', target: 'dossie-sec-2' },
+          { num: 'D-3', label: '3. Arquivos & Repositórios', target: 'dossie-sec-3' },
+          { num: 'D-4', label: '4. Bibliografia Temática', target: 'dossie-sec-4' },
+          { num: 'INV', label: 'Parte IV: Inv. Avançada', target: 'essay-advanced-investigation-master' },
+          { num: 'Q-1', label: 'Q1. Conflito Global?', target: 'adv-sec-1' },
+          { num: 'Q-2', label: 'Q2. Império Condenado?', target: 'adv-sec-2' },
+          { num: 'Q-3', label: 'Q3. Aliança Alemã', target: 'adv-sec-3' },
+          { num: 'Q-4', label: 'Q4. Derrota Galípoli', target: 'adv-sec-4' },
+          { num: 'Q-5', label: 'Q5. Austrália e NZ', target: 'adv-sec-5' },
+          { num: 'Q-6', label: 'Q6. Galípoli Viável?', target: 'adv-sec-6' },
+          { num: 'Q-7', label: 'Q7. África Oriental', target: 'adv-sec-7' },
+          { num: 'Q-8', label: 'Q8. Carregadores', target: 'adv-sec-8' },
+          { num: 'Q-9', label: 'Q9. Genocídio Inevitável?', target: 'adv-sec-9' },
+          { num: 'Q-10', label: 'Q10. 24 de Abril 1915', target: 'adv-sec-10' },
+          { num: 'Q-11', label: 'Q11. Desculpa Segurança', target: 'adv-sec-11' },
+          { num: 'Q-12', label: 'Q12. Revolta Árabe', target: 'adv-sec-12' },
+          { num: 'Q-13', label: 'Q13. T. E. Lawrence', target: 'adv-sec-13' },
+          { num: 'Q-14', label: 'Q14. Sykes-Picot', target: 'adv-sec-14' },
+          { num: 'Q-15', label: 'Q15. Balfour e McMahon', target: 'adv-sec-15' },
+          { num: 'Q-16', label: 'Q16. Fim Otomano', target: 'adv-sec-16' },
+          { num: 'Q-17', label: 'Q17. Independência África', target: 'adv-sec-17' },
+          { num: 'Q-18', label: 'Q18. Legado Global', target: 'adv-sec-18' },
+          { num: 'SÍN', label: 'Síntese Final', target: 'adv-conclusion' },
+        ];
+      }
       if (isColecao3 && !essay) {
         return [{ num: 1, label: '2. Ensaio Acadêmico', target: 'em-producao-essay' }];
       }
@@ -1233,6 +1289,21 @@ export const DossierModal: React.FC<DossierModalProps> = ({
           { num: 'SÍN', label: 'Síntese Final', target: 'cronica-nota' },
         ];
       }
+      if (topic.id === 205) {
+        return [
+          { num: 'APR', label: 'Apresentação da Aba', target: 'cronica-apresentacao' },
+          { num: '01', label: '01. Galípoli', target: 'cronica-1' },
+          { num: '02', label: '02. Carregadores África', target: 'cronica-2' },
+          { num: '03', label: '03. 24 de Abril 1915', target: 'cronica-3' },
+          { num: '04', label: '04. Beirute e Fome', target: 'cronica-4' },
+          { num: '05', label: '05. A Revolta Árabe', target: 'cronica-5' },
+          { num: '06', label: '06. Damasco, Out. 1918', target: 'cronica-6' },
+          { num: '07', label: '07. Império e Sociedade', target: 'cronica-7' },
+          { num: '08', label: '08. Armistício de Mudros', target: 'cronica-8' },
+          { num: 'SÍN', label: 'Síntese Final', target: 'cronica-nota' },
+          { num: 'REF', label: 'Referências Gerais', target: 'cronica-refs' },
+        ];
+      }
       if (isColecao3 && chronologies.length === 0 && detailedEpisodes.length === 0 && !GUERRAS_MUNDIAIS_CHRONICLES[topic.id]) {
         return [{ num: 1, label: '3. Crônicas', target: 'em-producao-stories' }];
       }
@@ -1293,6 +1364,22 @@ export const DossierModal: React.FC<DossierModalProps> = ({
           { num: 'PIII', label: 'Parte III · Historiografia', target: 'cit-aparato-p3' },
           { num: 'PIV', label: 'Parte IV · Modelos Acad.', target: 'cit-aparato-p4' },
           { num: 'PV', label: 'Parte V · Referências', target: 'cit-aparato-p5' },
+        ];
+      }
+      if (topic.id === 205) {
+        return [
+          { num: 'PRE', label: '1. Apresentação Dossiê', target: 'cit-apresentacao' },
+          { num: 'PI', label: 'Parte I · Fontes Primárias', target: 'cit-parte-1' },
+          { num: 'D01', label: 'Docs 01–06 (Otomanos/Árabe)', target: 'cit-doc-01' },
+          { num: 'D07', label: 'Docs 07–12 (Balfour/Armênio)', target: 'cit-doc-07' },
+          { num: 'D13', label: 'Docs 13–19 (África/Tratados)', target: 'cit-doc-13' },
+          { num: 'PII', label: 'Parte II · Citações Hist.', target: 'cit-parte-2' },
+          { num: 'PIII', label: 'Parte III · Historiografia', target: 'cit-parte-3' },
+          { num: 'PIV', label: 'Parte IV · Inv. Avançada', target: 'cit-parte-4' },
+          { num: 'PV', label: 'Parte V · Referências Bib.', target: 'cit-parte-5' },
+          { num: 'PVI', label: 'Parte VI · Citações App', target: 'cit-parte-6' },
+          { num: 'PVII', label: 'Parte VII · Questões Análise', target: 'cit-parte-7' },
+          { num: 'CON', label: 'Conclusão Documental', target: 'cit-conclusao' },
         ];
       }
       if (isColecao3 && !GUERRAS_MUNDIAIS_CITATIONS[topic.id] && topic.primarySources.length === 0 && !TOPIC_CITATIONS_DATABASE[topic.id]) {
@@ -2327,7 +2414,7 @@ export const DossierModal: React.FC<DossierModalProps> = ({
 
 
           {/* TAB: ESSAY (JUNÇÃO DE ENSAIO ACADÊMICO + SÍNTESE + DOSSIÊ DE PESQUISA) */}
-          {activeTab === 'essay' && (isColecao3 && !essay && topic.id !== 201 && topic.id !== 202 && topic.id !== 203 && topic.id !== 204 ? (
+          {activeTab === 'essay' && (isColecao3 && !essay && topic.id !== 201 && topic.id !== 202 && topic.id !== 203 && topic.id !== 204 && topic.id !== 205 ? (
             <article id="em-producao-essay" className="max-w-4xl mx-auto w-full box-border">
               <div className="bg-[#161619] border border-amber-600/50 p-6 sm:p-10 rounded-2xl shadow-xl space-y-4">
                 <div className="flex flex-wrap items-center gap-2">
@@ -2360,6 +2447,8 @@ export const DossierModal: React.FC<DossierModalProps> = ({
             <Topic203EssayView getFontSizeClass={getFontSizeClass} />
           ) : topic.id === 204 ? (
             <Topic204EssayView getFontSizeClass={getFontSizeClass} />
+          ) : topic.id === 205 ? (
+            <Topic205EssayView getFontSizeClass={getFontSizeClass} />
           ) : (
             <article className="space-y-12 max-w-4xl mx-auto w-full box-border overflow-hidden">
               {/* SUBSEÇÃO 1: ENSAIO ACADÊMICO */}
@@ -2656,6 +2745,8 @@ export const DossierModal: React.FC<DossierModalProps> = ({
               <Topic203ChroniclesView getFontSizeClass={getFontSizeClass} />
             ) : topic.id === 204 ? (
               <Topic204ChroniclesView getFontSizeClass={getFontSizeClass} />
+            ) : topic.id === 205 ? (
+              <Topic205ChroniclesView getFontSizeClass={getFontSizeClass} />
             ) : (isColecao3 && chronologies.length === 0 && detailedEpisodes.length === 0 && !GUERRAS_MUNDIAIS_CHRONICLES[topic.id]) ? (
               <article id="em-producao-stories" className="max-w-4xl mx-auto w-full box-border">
                 <div className="bg-[#161619] border border-amber-600/50 p-6 sm:p-10 rounded-2xl shadow-xl space-y-4">
@@ -2832,6 +2923,13 @@ export const DossierModal: React.FC<DossierModalProps> = ({
               return (
                 <div className="space-y-8 max-w-4xl mx-auto w-full box-border overflow-hidden">
                   <Topic204CitationsView getFontSizeClass={getFontSizeClass} />
+                </div>
+              );
+            }
+            if (topic.id === 205) {
+              return (
+                <div className="space-y-8 max-w-4xl mx-auto w-full box-border overflow-hidden">
+                  <Topic205CitationsView getFontSizeClass={getFontSizeClass} />
                 </div>
               );
             }
