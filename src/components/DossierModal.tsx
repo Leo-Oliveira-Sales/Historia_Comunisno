@@ -61,6 +61,9 @@ import { Topic204CitationsView } from './Topic204CitationsView';
 import { Topic205EssayView } from './Topic205EssayView';
 import { Topic205ChroniclesView } from './Topic205ChroniclesView';
 import { Topic205CitationsView } from './Topic205CitationsView';
+import { Topic206EssayView } from './Topic206EssayView';
+import { Topic206ChroniclesView } from './Topic206ChroniclesView';
+import { Topic206CitationsView } from './Topic206CitationsView';
 import { Topic113TabsView } from './Topic113TabsView';
 import { ADAM_SMITH_TABS, AdamSmithTabId } from '../data/collections/chapter_12_adam_smith_tabs';
 import { RAW_ADAM_SMITH_ABA1, RAW_ADAM_SMITH_ABA2, RAW_ADAM_SMITH_ABA3, RAW_ADAM_SMITH_ABA4, RAW_ADAM_SMITH_ABA5, RAW_ADAM_SMITH_ABA6, RAW_ADAM_SMITH_ABA7, RAW_ADAM_SMITH_ABA8, RAW_ADAM_SMITH_ABA9, RAW_ADAM_SMITH_ABA10 } from '../data/collections/chapter_12_adam_smith_content';
@@ -1093,6 +1096,33 @@ export const DossierModal: React.FC<DossierModalProps> = ({
           { num: 'SÍN', label: 'Síntese Final', target: 'adv-conclusion' },
         ];
       }
+      if (topic.id === 206) {
+        return [
+          { num: 'ENS', label: 'Parte I: Ensaio Acadêmico', target: 'essay-master' },
+          { num: '1', label: '1. Sociedade de Guerra', target: 'essay-sec-1' },
+          { num: '2', label: '2. Produção em Massa', target: 'essay-sec-2' },
+          { num: '3', label: '3. Estado Intervencionista', target: 'essay-sec-3' },
+          { num: '4', label: '4. Bloqueio e Escassez', target: 'essay-sec-4' },
+          { num: '5', label: '5. Trabalho Feminino', target: 'essay-sec-5' },
+          { num: '6', label: '6. Propaganda e Censura', target: 'essay-sec-6' },
+          { num: '7', label: '7. Classe e Trabalho', target: 'essay-sec-7' },
+          { num: '8', label: '8. EUA e Escala Global', target: 'essay-sec-8' },
+          { num: '9', label: '9. Ordem Social Pós-1918', target: 'essay-sec-9' },
+          { num: 'SÍN', label: 'Parte II: Síntese Estrutural', target: 'essay-synthese-master' },
+          { num: '10', label: '10. Arquitetura Guerra Total', target: 'sintese-sec-10' },
+          { num: 'DOS', label: 'Parte III: Dossiê Pesquisa', target: 'essay-research-dossier-master' },
+          { num: '11', label: '11. Historiografia', target: 'dossie-sec-11' },
+          { num: '12', label: '12. Pesquisadores e Obras', target: 'dossie-sec-12' },
+          { num: 'INV', label: 'Parte IV: Inv. Avançada', target: 'essay-advanced-investigation-master' },
+          { num: '13', label: '13. Industrialização', target: 'adv-sec-13' },
+          { num: '14', label: '14. Paradoxo Estado', target: 'adv-sec-14' },
+          { num: '15', label: '15. Propaganda e Controle', target: 'adv-sec-15' },
+          { num: '16', label: '16. Novo Mundo Social?', target: 'adv-sec-16' },
+          { num: '17', label: '17. Questões Acadêmicas', target: 'adv-sec-17' },
+          { num: '18', label: '18. Conclusão do Ensaio', target: 'adv-conclusion' },
+          { num: 'REF', label: 'Referências — Aba 2', target: 'adv-refs' },
+        ];
+      }
       if (isColecao3 && !essay) {
         return [{ num: 1, label: '2. Ensaio Acadêmico', target: 'em-producao-essay' }];
       }
@@ -1304,6 +1334,23 @@ export const DossierModal: React.FC<DossierModalProps> = ({
           { num: 'REF', label: 'Referências Gerais', target: 'cronica-refs' },
         ];
       }
+      if (topic.id === 206) {
+        return [
+          { num: 'CAB', label: 'Cabeçalho da Aba', target: 'cronica-header' },
+          { num: '01', label: '01. Fábricas em Guerra', target: 'cronica-1' },
+          { num: '02', label: '02. Crise das Munições', target: 'cronica-2' },
+          { num: '03', label: '03. Escassez na Alemanha', target: 'cronica-3' },
+          { num: '04', label: '04. Inverno dos Nabos', target: 'cronica-4' },
+          { num: '05', label: '05. Mulheres nas Fábricas', target: 'cronica-5' },
+          { num: '06', label: '06. Bloqueio Naval', target: 'cronica-6' },
+          { num: '07', label: '07. Propaganda Cotidiana', target: 'cronica-7' },
+          { num: '08', label: '08. Censura e Informação', target: 'cronica-8' },
+          { num: '09', label: '09. Greves e Protestos', target: 'cronica-9' },
+          { num: '10', label: '10. Retorno dos Soldados', target: 'cronica-10' },
+          { num: 'SÍN', label: 'Síntese Final', target: 'cronica-nota' },
+          { num: 'REF', label: 'Referências Gerais', target: 'cronica-refs' },
+        ];
+      }
       if (isColecao3 && chronologies.length === 0 && detailedEpisodes.length === 0 && !GUERRAS_MUNDIAIS_CHRONICLES[topic.id]) {
         return [{ num: 1, label: '3. Crônicas', target: 'em-producao-stories' }];
       }
@@ -1379,6 +1426,21 @@ export const DossierModal: React.FC<DossierModalProps> = ({
           { num: 'PV', label: 'Parte V · Referências Bib.', target: 'cit-parte-5' },
           { num: 'PVI', label: 'Parte VI · Citações App', target: 'cit-parte-6' },
           { num: 'PVII', label: 'Parte VII · Questões Análise', target: 'cit-parte-7' },
+          { num: 'CON', label: 'Conclusão Documental', target: 'cit-conclusao' },
+        ];
+      }
+      if (topic.id === 206) {
+        return [
+          { num: 'PI', label: 'Parte I · Apresentação', target: 'cit-apresentacao' },
+          { num: 'PII', label: 'Parte II · Fontes Primárias', target: 'cit-parte-2' },
+          { num: 'D01', label: 'Docs 01–05 (Leis/Racion.)', target: 'cit-doc-01' },
+          { num: 'D06', label: 'Docs 06–09 (Mulheres/Greve)', target: 'cit-doc-06' },
+          { num: 'PIII', label: 'Parte III · Acervos Pesquisa', target: 'cit-parte-3' },
+          { num: 'PIV', label: 'Parte IV · Fontes Secund.', target: 'cit-parte-4' },
+          { num: 'PV', label: 'Parte V · Citações Hist.', target: 'cit-parte-5' },
+          { num: 'PVI', label: 'Parte VI · Dossiês Pesquisa', target: 'cit-parte-6' },
+          { num: 'PVII', label: 'Parte VII · Referências Bib.', target: 'cit-parte-7' },
+          { num: 'PVIII', label: 'Parte VIII · Notas Metod.', target: 'cit-parte-8' },
           { num: 'CON', label: 'Conclusão Documental', target: 'cit-conclusao' },
         ];
       }
@@ -2414,7 +2476,7 @@ export const DossierModal: React.FC<DossierModalProps> = ({
 
 
           {/* TAB: ESSAY (JUNÇÃO DE ENSAIO ACADÊMICO + SÍNTESE + DOSSIÊ DE PESQUISA) */}
-          {activeTab === 'essay' && (isColecao3 && !essay && topic.id !== 201 && topic.id !== 202 && topic.id !== 203 && topic.id !== 204 && topic.id !== 205 ? (
+          {activeTab === 'essay' && (isColecao3 && !essay && topic.id !== 201 && topic.id !== 202 && topic.id !== 203 && topic.id !== 204 && topic.id !== 205 && topic.id !== 206 ? (
             <article id="em-producao-essay" className="max-w-4xl mx-auto w-full box-border">
               <div className="bg-[#161619] border border-amber-600/50 p-6 sm:p-10 rounded-2xl shadow-xl space-y-4">
                 <div className="flex flex-wrap items-center gap-2">
@@ -2449,6 +2511,8 @@ export const DossierModal: React.FC<DossierModalProps> = ({
             <Topic204EssayView getFontSizeClass={getFontSizeClass} />
           ) : topic.id === 205 ? (
             <Topic205EssayView getFontSizeClass={getFontSizeClass} />
+          ) : topic.id === 206 ? (
+            <Topic206EssayView getFontSizeClass={getFontSizeClass} />
           ) : (
             <article className="space-y-12 max-w-4xl mx-auto w-full box-border overflow-hidden">
               {/* SUBSEÇÃO 1: ENSAIO ACADÊMICO */}
@@ -2747,6 +2811,8 @@ export const DossierModal: React.FC<DossierModalProps> = ({
               <Topic204ChroniclesView getFontSizeClass={getFontSizeClass} />
             ) : topic.id === 205 ? (
               <Topic205ChroniclesView getFontSizeClass={getFontSizeClass} />
+            ) : topic.id === 206 ? (
+              <Topic206ChroniclesView getFontSizeClass={getFontSizeClass} />
             ) : (isColecao3 && chronologies.length === 0 && detailedEpisodes.length === 0 && !GUERRAS_MUNDIAIS_CHRONICLES[topic.id]) ? (
               <article id="em-producao-stories" className="max-w-4xl mx-auto w-full box-border">
                 <div className="bg-[#161619] border border-amber-600/50 p-6 sm:p-10 rounded-2xl shadow-xl space-y-4">
@@ -2930,6 +2996,13 @@ export const DossierModal: React.FC<DossierModalProps> = ({
               return (
                 <div className="space-y-8 max-w-4xl mx-auto w-full box-border overflow-hidden">
                   <Topic205CitationsView getFontSizeClass={getFontSizeClass} />
+                </div>
+              );
+            }
+            if (topic.id === 206) {
+              return (
+                <div className="space-y-8 max-w-4xl mx-auto w-full box-border overflow-hidden">
+                  <Topic206CitationsView getFontSizeClass={getFontSizeClass} />
                 </div>
               );
             }
