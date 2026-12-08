@@ -64,6 +64,9 @@ import { Topic205CitationsView } from './Topic205CitationsView';
 import { Topic206EssayView } from './Topic206EssayView';
 import { Topic206ChroniclesView } from './Topic206ChroniclesView';
 import { Topic206CitationsView } from './Topic206CitationsView';
+import { Topic207EssayView } from './Topic207EssayView';
+import { Topic207ChroniclesView } from './Topic207ChroniclesView';
+import { Topic207CitationsView } from './Topic207CitationsView';
 import { Topic113TabsView } from './Topic113TabsView';
 import { ADAM_SMITH_TABS, AdamSmithTabId } from '../data/collections/chapter_12_adam_smith_tabs';
 import { RAW_ADAM_SMITH_ABA1, RAW_ADAM_SMITH_ABA2, RAW_ADAM_SMITH_ABA3, RAW_ADAM_SMITH_ABA4, RAW_ADAM_SMITH_ABA5, RAW_ADAM_SMITH_ABA6, RAW_ADAM_SMITH_ABA7, RAW_ADAM_SMITH_ABA8, RAW_ADAM_SMITH_ABA9, RAW_ADAM_SMITH_ABA10 } from '../data/collections/chapter_12_adam_smith_content';
@@ -1123,6 +1126,52 @@ export const DossierModal: React.FC<DossierModalProps> = ({
           { num: 'REF', label: 'Referências — Aba 2', target: 'adv-refs' },
         ];
       }
+      if (topic.id === 207) {
+        return [
+          { num: 'ENS', label: 'Parte I: Ensaio Acadêmico', target: 'essay-master' },
+          { num: '1', label: '1. Fase Decisiva', target: 'essay-sec-1' },
+          { num: '2', label: '2. Guerra Submarina', target: 'essay-sec-2' },
+          { num: '3', label: '3. Telegrama Zimmermann', target: 'essay-sec-3' },
+          { num: '4', label: '4. Entrada dos EUA', target: 'essay-sec-4' },
+          { num: '5', label: '5. Mobilização dos EUA', target: 'essay-sec-5' },
+          { num: '6', label: '6. Brest-Litovsk', target: 'essay-sec-6' },
+          { num: '7', label: '7. Ofensivas de 1918', target: 'essay-sec-7' },
+          { num: '8', label: '8. Segunda do Marne', target: 'essay-sec-8' },
+          { num: '9', label: '9. Ofensiva Cem Dias', target: 'essay-sec-9' },
+          { num: '10', label: '10. Colapso Imp. Centrais', target: 'essay-sec-10' },
+          { num: '11', label: '11. Revolução Alemã', target: 'essay-sec-11' },
+          { num: '12', label: '12. Armistício de 1918', target: 'essay-sec-12' },
+          { num: '13', label: '13. Quatorze Pontos', target: 'essay-sec-13' },
+          { num: '14', label: '14. Significado Derrota', target: 'essay-sec-14' },
+          { num: '15', label: '15. Conclusão Parte I', target: 'essay-sec-15' },
+          { num: 'SÍN', label: 'Parte II: Síntese Estrutural', target: 'essay-synthese-master' },
+          { num: '16', label: '16. Encadeamento Causal', target: 'sintese-sec-16' },
+          { num: '17', label: '17. Quadro Histórico', target: 'sintese-sec-17' },
+          { num: '18', label: '18. Diagrama Conceitual', target: 'sintese-sec-18' },
+          { num: 'DOS', label: 'Parte III: Dossiê Pesquisa', target: 'essay-research-dossier-master' },
+          { num: '19', label: '19. Problema Central', target: 'dossie-sec-19' },
+          { num: '20', label: '20. Hipóteses', target: 'dossie-sec-20' },
+          { num: '21', label: '21. Eixos de Investigação', target: 'dossie-sec-21' },
+          { num: 'INV', label: 'Parte IV: Inv. Avançada', target: 'essay-advanced-investigation-master' },
+          { num: '22', label: '22. Vitória em 1918?', target: 'adv-sec-22' },
+          { num: '23', label: '23. Papel dos EUA', target: 'adv-sec-23' },
+          { num: '24', label: '24. Comando ou Estrutura?', target: 'adv-sec-24' },
+          { num: '25', label: '25. Nova Forma Guerra?', target: 'adv-sec-25' },
+          { num: '26', label: '26. Capitulação Militar?', target: 'adv-sec-26' },
+          { num: '27', label: '27. Punhalada nas Costas', target: 'adv-sec-27' },
+          { num: 'QST', label: 'Parte V: Questões', target: 'essay-questions-master' },
+          { num: '28', label: '28. Questões Discursivas', target: 'quest-sec-28' },
+          { num: '29', label: '29. Análise Crítica', target: 'quest-sec-29' },
+          { num: '30', label: '30. Critérios Avaliação', target: 'quest-sec-30' },
+          { num: 'FNT', label: 'Parte VI: Fontes e Bib.', target: 'essay-sources-master' },
+          { num: '31', label: '31. Fontes Primárias', target: 'src-sec-31' },
+          { num: '32', label: '32. Bibliografia', target: 'src-sec-32' },
+          { num: 'PRT', label: 'Parte VII: Verificação', target: 'essay-protocol-master' },
+          { num: '33', label: '33. Cronologia Essencial', target: 'proto-sec-33' },
+          { num: '34', label: '34. Pontos de Atenção', target: 'proto-sec-34' },
+          { num: 'FIM', label: 'Encerramento da Aba 2', target: 'essay-closing' },
+        ];
+      }
       if (isColecao3 && !essay) {
         return [{ num: 1, label: '2. Ensaio Acadêmico', target: 'em-producao-essay' }];
       }
@@ -1351,6 +1400,26 @@ export const DossierModal: React.FC<DossierModalProps> = ({
           { num: 'REF', label: 'Referências Gerais', target: 'cronica-refs' },
         ];
       }
+      if (topic.id === 207) {
+        return [
+          { num: 'CAB', label: 'Cabeçalho da Aba', target: 'cronica-header' },
+          { num: 'I', label: 'I. O Oceano em Guerra', target: 'cronica-1' },
+          { num: 'II', label: 'II. Força Expedicionária', target: 'cronica-2' },
+          { num: 'III', label: 'III. Brest-Litovsk', target: 'cronica-3' },
+          { num: 'IV', label: 'IV. Aposta de Ludendorff', target: 'cronica-4' },
+          { num: 'V', label: 'V. O Marne Novamente', target: 'cronica-5' },
+          { num: 'VI', label: 'VI. Os Cem Dias', target: 'cronica-6' },
+          { num: 'VII', label: 'VII. Queda dos Impérios', target: 'cronica-7' },
+          { num: 'VIII', label: 'VIII. Motim de Kiel', target: 'cronica-8' },
+          { num: 'IX', label: 'IX. Compiègne (11/11)', target: 'cronica-9' },
+          { num: 'X', label: 'X. Depois do Armistício', target: 'cronica-10' },
+          { num: 'PNL', label: 'Parte VIII: Painel', target: 'cronica-painel' },
+          { num: '35', label: '35. Personagens Centrais', target: 'cronica-sec-35' },
+          { num: '36', label: '36. Conceitos Essenciais', target: 'cronica-sec-36' },
+          { num: '37', label: '37. Questões Reflexão', target: 'cronica-sec-37' },
+          { num: 'ENC', label: 'Encerramento da Aba 3', target: 'cronica-nota' },
+        ];
+      }
       if (isColecao3 && chronologies.length === 0 && detailedEpisodes.length === 0 && !GUERRAS_MUNDIAIS_CHRONICLES[topic.id]) {
         return [{ num: 1, label: '3. Crônicas', target: 'em-producao-stories' }];
       }
@@ -1442,6 +1511,24 @@ export const DossierModal: React.FC<DossierModalProps> = ({
           { num: 'PVII', label: 'Parte VII · Referências Bib.', target: 'cit-parte-7' },
           { num: 'PVIII', label: 'Parte VIII · Notas Metod.', target: 'cit-parte-8' },
           { num: 'CON', label: 'Conclusão Documental', target: 'cit-conclusao' },
+        ];
+      }
+      if (topic.id === 207) {
+        return [
+          { num: 'CAB', label: 'Cabeçalho da Aba', target: 'cit-header' },
+          { num: 'PI', label: 'Parte I · Docs Diplomáticos', target: 'cit-parte-1' },
+          { num: 'PII', label: 'Parte II · Brest-Litovsk', target: 'cit-parte-2' },
+          { num: 'PIII', label: 'Parte III · Cem Dias/Armist.', target: 'cit-parte-3' },
+          { num: 'PIV', label: 'Parte IV · Revolução Alemã', target: 'cit-parte-4' },
+          { num: 'PV', label: 'Parte V · Compiègne (1918)', target: 'cit-parte-5' },
+          { num: 'PVI', label: 'Parte VI · Versalhes/Liga', target: 'cit-parte-6' },
+          { num: 'PVII', label: 'Parte VII · Citações Selecion.', target: 'cit-parte-7' },
+          { num: 'PVIII', label: 'Parte VIII · Autores e Obras', target: 'cit-parte-8' },
+          { num: 'PIX', label: 'Parte IX · Acervos Pesquisa', target: 'cit-parte-9' },
+          { num: 'PX', label: 'Parte X · Bibliografia Geral', target: 'cit-parte-10' },
+          { num: 'PXI', label: 'Parte XI · Roteiro Análise', target: 'cit-parte-11' },
+          { num: 'PXII', label: 'Parte XII · Questões Doc.', target: 'cit-parte-12' },
+          { num: 'ENC', label: 'Encerramento da Aba 4', target: 'cit-conclusao' },
         ];
       }
       if (isColecao3 && !GUERRAS_MUNDIAIS_CITATIONS[topic.id] && topic.primarySources.length === 0 && !TOPIC_CITATIONS_DATABASE[topic.id]) {
@@ -2476,7 +2563,7 @@ export const DossierModal: React.FC<DossierModalProps> = ({
 
 
           {/* TAB: ESSAY (JUNÇÃO DE ENSAIO ACADÊMICO + SÍNTESE + DOSSIÊ DE PESQUISA) */}
-          {activeTab === 'essay' && (isColecao3 && !essay && topic.id !== 201 && topic.id !== 202 && topic.id !== 203 && topic.id !== 204 && topic.id !== 205 && topic.id !== 206 ? (
+          {activeTab === 'essay' && (isColecao3 && !essay && topic.id !== 201 && topic.id !== 202 && topic.id !== 203 && topic.id !== 204 && topic.id !== 205 && topic.id !== 206 && topic.id !== 207 ? (
             <article id="em-producao-essay" className="max-w-4xl mx-auto w-full box-border">
               <div className="bg-[#161619] border border-amber-600/50 p-6 sm:p-10 rounded-2xl shadow-xl space-y-4">
                 <div className="flex flex-wrap items-center gap-2">
@@ -2513,6 +2600,8 @@ export const DossierModal: React.FC<DossierModalProps> = ({
             <Topic205EssayView getFontSizeClass={getFontSizeClass} />
           ) : topic.id === 206 ? (
             <Topic206EssayView getFontSizeClass={getFontSizeClass} />
+          ) : topic.id === 207 ? (
+            <Topic207EssayView getFontSizeClass={getFontSizeClass} />
           ) : (
             <article className="space-y-12 max-w-4xl mx-auto w-full box-border overflow-hidden">
               {/* SUBSEÇÃO 1: ENSAIO ACADÊMICO */}
@@ -2813,6 +2902,8 @@ export const DossierModal: React.FC<DossierModalProps> = ({
               <Topic205ChroniclesView getFontSizeClass={getFontSizeClass} />
             ) : topic.id === 206 ? (
               <Topic206ChroniclesView getFontSizeClass={getFontSizeClass} />
+            ) : topic.id === 207 ? (
+              <Topic207ChroniclesView getFontSizeClass={getFontSizeClass} />
             ) : (isColecao3 && chronologies.length === 0 && detailedEpisodes.length === 0 && !GUERRAS_MUNDIAIS_CHRONICLES[topic.id]) ? (
               <article id="em-producao-stories" className="max-w-4xl mx-auto w-full box-border">
                 <div className="bg-[#161619] border border-amber-600/50 p-6 sm:p-10 rounded-2xl shadow-xl space-y-4">
@@ -3003,6 +3094,13 @@ export const DossierModal: React.FC<DossierModalProps> = ({
               return (
                 <div className="space-y-8 max-w-4xl mx-auto w-full box-border overflow-hidden">
                   <Topic206CitationsView getFontSizeClass={getFontSizeClass} />
+                </div>
+              );
+            }
+            if (topic.id === 207) {
+              return (
+                <div className="space-y-8 max-w-4xl mx-auto w-full box-border overflow-hidden">
+                  <Topic207CitationsView getFontSizeClass={getFontSizeClass} />
                 </div>
               );
             }
