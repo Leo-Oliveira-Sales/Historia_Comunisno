@@ -67,6 +67,9 @@ import { Topic206CitationsView } from './Topic206CitationsView';
 import { Topic207EssayView } from './Topic207EssayView';
 import { Topic207ChroniclesView } from './Topic207ChroniclesView';
 import { Topic207CitationsView } from './Topic207CitationsView';
+import { Topic208EssayView } from './Topic208EssayView';
+import { Topic208ChroniclesView } from './Topic208ChroniclesView';
+import { Topic208CitationsView } from './Topic208CitationsView';
 import { Topic113TabsView } from './Topic113TabsView';
 import { ADAM_SMITH_TABS, AdamSmithTabId } from '../data/collections/chapter_12_adam_smith_tabs';
 import { RAW_ADAM_SMITH_ABA1, RAW_ADAM_SMITH_ABA2, RAW_ADAM_SMITH_ABA3, RAW_ADAM_SMITH_ABA4, RAW_ADAM_SMITH_ABA5, RAW_ADAM_SMITH_ABA6, RAW_ADAM_SMITH_ABA7, RAW_ADAM_SMITH_ABA8, RAW_ADAM_SMITH_ABA9, RAW_ADAM_SMITH_ABA10 } from '../data/collections/chapter_12_adam_smith_content';
@@ -1172,6 +1175,49 @@ export const DossierModal: React.FC<DossierModalProps> = ({
           { num: 'FIM', label: 'Encerramento da Aba 2', target: 'essay-closing' },
         ];
       }
+      if (topic.id === 208) {
+        return [
+          { num: 'ENS', label: 'Parte I: Ensaio Acadêmico', target: 'essay-master' },
+          { num: '1', label: '1. Paz como Problema', target: 'essay-sec-1' },
+          { num: '2', label: '2. Conferência de Paris', target: 'essay-sec-2' },
+          { num: '3', label: '3. Tratado de Versalhes', target: 'essay-sec-3' },
+          { num: '4', label: '4. Autodeterminação', target: 'essay-sec-4' },
+          { num: '5', label: '5. Desmembramento Impérios', target: 'essay-sec-5' },
+          { num: '6', label: '6. Liga das Nações', target: 'essay-sec-6' },
+          { num: '7', label: '7. Crise de Weimar', target: 'essay-sec-7' },
+          { num: '8', label: '8. Crise de 1923 (Ruhr)', target: 'essay-sec-8' },
+          { num: '9', label: '9. Plano Dawes', target: 'essay-sec-9' },
+          { num: '10', label: '10. Locarno e Ilusão Paz', target: 'essay-sec-10' },
+          { num: '11', label: '11. Versalhes e Crise 1929', target: 'essay-sec-11' },
+          { num: '12', label: '12. Versalhes e 2ª Guerra', target: 'essay-sec-12' },
+          { num: 'SÍN', label: 'Parte II: Síntese Estrutural', target: 'essay-synthese-master' },
+          { num: '13', label: '13. Arquitetura de Versalhes', target: 'sintese-sec-13' },
+          { num: '14', label: '14. Potências Vencedoras', target: 'sintese-sec-14' },
+          { num: '15', label: '15. Principais Tratados', target: 'sintese-sec-15' },
+          { num: '16', label: '16. Quadro Cronológico', target: 'sintese-sec-16' },
+          { num: '17', label: '17. Cadeia de Causalidade', target: 'sintese-sec-17' },
+          { num: 'DOS', label: 'Parte III: Dossiê Pesquisa', target: 'essay-research-dossier-master' },
+          { num: '18', label: '18. Problema Central', target: 'dossie-sec-18' },
+          { num: '19', label: '19. Hipóteses', target: 'dossie-sec-19' },
+          { num: '20', label: '20. Objetivos', target: 'dossie-sec-20' },
+          { num: '21', label: '21. Eixos Investigação', target: 'dossie-sec-21' },
+          { num: '22', label: '22. Debates Historiográficos', target: 'dossie-sec-22' },
+          { num: '23', label: '23. Matriz das Fontes', target: 'dossie-sec-23' },
+          { num: 'INV', label: 'Parte IV: Inv. Avançada', target: 'essay-advanced-investigation-master' },
+          { num: '24', label: '24. Ordem Sustentável?', target: 'adv-sec-24' },
+          { num: '25', label: '25. Corredor Polonês', target: 'adv-sec-25' },
+          { num: '26', label: '26. Áustria-Hungria', target: 'adv-sec-26' },
+          { num: '27', label: '27. Crise do Ruhr', target: 'adv-sec-27' },
+          { num: '28', label: '28. Liga das Nações', target: 'adv-sec-28' },
+          { num: 'INT', label: 'Parte V: Interpretação', target: 'essay-interpretation-master' },
+          { num: '29', label: '29. Cinco Contradições', target: 'interp-sec-29' },
+          { num: '30', label: '30. Conclusão do Ensaio', target: 'interp-sec-30' },
+          { num: 'REF', label: 'Parte VI: Referências', target: 'essay-sources-master' },
+          { num: '31', label: '31. Historiografia', target: 'src-sec-31' },
+          { num: '32', label: '32. Fontes Primárias', target: 'src-sec-32' },
+          { num: 'FIM', label: 'Encerramento da Aba 2', target: 'essay-closing' },
+        ];
+      }
       if (isColecao3 && !essay) {
         return [{ num: 1, label: '2. Ensaio Acadêmico', target: 'em-producao-essay' }];
       }
@@ -1420,6 +1466,26 @@ export const DossierModal: React.FC<DossierModalProps> = ({
           { num: 'ENC', label: 'Encerramento da Aba 3', target: 'cronica-nota' },
         ];
       }
+      if (topic.id === 208) {
+        return [
+          { num: 'CAB', label: 'Cabeçalho da Aba', target: 'cronica-header' },
+          { num: '01', label: '01. Paris: Os Vencedores', target: 'cronica-1' },
+          { num: '02', label: '02. Versalhes: Paz Imposta', target: 'cronica-2' },
+          { num: '03', label: '03. Fim dos Impérios', target: 'cronica-3' },
+          { num: '04', label: '04. Polônia e Leste', target: 'cronica-4' },
+          { num: '05', label: '05. Saint-Germain e Trianon', target: 'cronica-5' },
+          { num: '06', label: '06. Liga das Nações', target: 'cronica-6' },
+          { num: '07', label: '07. A Crise do Ruhr', target: 'cronica-7' },
+          { num: '08', label: '08. O Plano Dawes', target: 'cronica-8' },
+          { num: '09', label: '09. Locarno e Briand-Kellogg', target: 'cronica-9' },
+          { num: '10', label: '10. A Crise de 1929', target: 'cronica-10' },
+          { num: 'VII', label: 'Parte VII: Personagens', target: 'cronica-part-7' },
+          { num: 'VIII', label: 'Parte VIII: Conceitos', target: 'cronica-part-8' },
+          { num: 'IX', label: 'Parte IX: Cronologia', target: 'cronica-part-9' },
+          { num: 'X', label: 'Parte X: Interpretação Final', target: 'cronica-part-10' },
+          { num: 'ENC', label: 'Encerramento da Aba 3', target: 'cronica-nota' },
+        ];
+      }
       if (isColecao3 && chronologies.length === 0 && detailedEpisodes.length === 0 && !GUERRAS_MUNDIAIS_CHRONICLES[topic.id]) {
         return [{ num: 1, label: '3. Crônicas', target: 'em-producao-stories' }];
       }
@@ -1529,6 +1595,22 @@ export const DossierModal: React.FC<DossierModalProps> = ({
           { num: 'PXI', label: 'Parte XI · Roteiro Análise', target: 'cit-parte-11' },
           { num: 'PXII', label: 'Parte XII · Questões Doc.', target: 'cit-parte-12' },
           { num: 'ENC', label: 'Encerramento da Aba 4', target: 'cit-conclusao' },
+        ];
+      }
+      if (topic.id === 208) {
+        return [
+          { num: 'CAB', label: 'Cabeçalho da Aba', target: 'cit-header' },
+          { num: 'PI', label: 'Parte I · Docs Fundadores', target: 'cit-parte-1' },
+          { num: 'PII', label: 'Parte II · Tratados Territ.', target: 'cit-parte-2' },
+          { num: 'PIII', label: 'Parte III · Reparações/Locarno', target: 'cit-parte-3' },
+          { num: 'PIV', label: 'Parte IV · Crise da Ordem', target: 'cit-parte-4' },
+          { num: 'PV', label: 'Parte V · Autodeterminação', target: 'cit-parte-5' },
+          { num: 'PVI', label: 'Parte VI · Quadro Tratados', target: 'cit-parte-6' },
+          { num: 'PVII', label: 'Parte VII · Cronologia Doc.', target: 'cit-parte-7' },
+          { num: 'PVIII', label: 'Parte VIII · Roteiro Análise', target: 'cit-parte-8' },
+          { num: 'PIX', label: 'Parte IX · Bibliografia', target: 'cit-parte-9' },
+          { num: 'PX', label: 'Parte X · Acervos Pesquisa', target: 'cit-parte-10' },
+          { num: 'SÍN', label: 'Síntese Documental Final', target: 'cit-conclusao' },
         ];
       }
       if (isColecao3 && !GUERRAS_MUNDIAIS_CITATIONS[topic.id] && topic.primarySources.length === 0 && !TOPIC_CITATIONS_DATABASE[topic.id]) {
@@ -2563,7 +2645,7 @@ export const DossierModal: React.FC<DossierModalProps> = ({
 
 
           {/* TAB: ESSAY (JUNÇÃO DE ENSAIO ACADÊMICO + SÍNTESE + DOSSIÊ DE PESQUISA) */}
-          {activeTab === 'essay' && (isColecao3 && !essay && topic.id !== 201 && topic.id !== 202 && topic.id !== 203 && topic.id !== 204 && topic.id !== 205 && topic.id !== 206 && topic.id !== 207 ? (
+          {activeTab === 'essay' && (isColecao3 && !essay && topic.id !== 201 && topic.id !== 202 && topic.id !== 203 && topic.id !== 204 && topic.id !== 205 && topic.id !== 206 && topic.id !== 207 && topic.id !== 208 ? (
             <article id="em-producao-essay" className="max-w-4xl mx-auto w-full box-border">
               <div className="bg-[#161619] border border-amber-600/50 p-6 sm:p-10 rounded-2xl shadow-xl space-y-4">
                 <div className="flex flex-wrap items-center gap-2">
@@ -2602,6 +2684,8 @@ export const DossierModal: React.FC<DossierModalProps> = ({
             <Topic206EssayView getFontSizeClass={getFontSizeClass} />
           ) : topic.id === 207 ? (
             <Topic207EssayView getFontSizeClass={getFontSizeClass} />
+          ) : topic.id === 208 ? (
+            <Topic208EssayView getFontSizeClass={getFontSizeClass} />
           ) : (
             <article className="space-y-12 max-w-4xl mx-auto w-full box-border overflow-hidden">
               {/* SUBSEÇÃO 1: ENSAIO ACADÊMICO */}
@@ -2904,6 +2988,8 @@ export const DossierModal: React.FC<DossierModalProps> = ({
               <Topic206ChroniclesView getFontSizeClass={getFontSizeClass} />
             ) : topic.id === 207 ? (
               <Topic207ChroniclesView getFontSizeClass={getFontSizeClass} />
+            ) : topic.id === 208 ? (
+              <Topic208ChroniclesView getFontSizeClass={getFontSizeClass} />
             ) : (isColecao3 && chronologies.length === 0 && detailedEpisodes.length === 0 && !GUERRAS_MUNDIAIS_CHRONICLES[topic.id]) ? (
               <article id="em-producao-stories" className="max-w-4xl mx-auto w-full box-border">
                 <div className="bg-[#161619] border border-amber-600/50 p-6 sm:p-10 rounded-2xl shadow-xl space-y-4">
@@ -3101,6 +3187,13 @@ export const DossierModal: React.FC<DossierModalProps> = ({
               return (
                 <div className="space-y-8 max-w-4xl mx-auto w-full box-border overflow-hidden">
                   <Topic207CitationsView getFontSizeClass={getFontSizeClass} />
+                </div>
+              );
+            }
+            if (topic.id === 208) {
+              return (
+                <div className="space-y-8 max-w-4xl mx-auto w-full box-border overflow-hidden">
+                  <Topic208CitationsView getFontSizeClass={getFontSizeClass} />
                 </div>
               );
             }

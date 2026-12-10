@@ -10,6 +10,7 @@ import { CHAPTER_GUERRAS_MUNDIAIS_04 } from '../chapters/chapter_guerras_mundiai
 import { CHAPTER_GUERRAS_MUNDIAIS_05 } from '../chapters/chapter_guerras_mundiais_05';
 import { CHAPTER_GUERRAS_MUNDIAIS_06 } from '../chapters/chapter_guerras_mundiais_06';
 import { CHAPTER_GUERRAS_MUNDIAIS_07 } from '../chapters/chapter_guerras_mundiais_07';
+import { CHAPTER_GUERRAS_MUNDIAIS_08 } from '../chapters/chapter_guerras_mundiais_08';
 
 export const GUERRAS_MUNDIAIS_BLOCKS = [
   {
@@ -509,6 +510,7 @@ export const GUERRAS_MUNDIAIS_CHAPTERS: Record<number, AcademicChapter> = {
   205: CHAPTER_GUERRAS_MUNDIAIS_05,
   206: CHAPTER_GUERRAS_MUNDIAIS_06,
   207: CHAPTER_GUERRAS_MUNDIAIS_07,
+  208: CHAPTER_GUERRAS_MUNDIAIS_08,
 };
 export const GUERRAS_MUNDIAIS_RAW_CHAPTERS: Record<number, string> = {};
 export const GUERRAS_MUNDIAIS_ESSAYS: Record<number, AcademicEssay> = {};
