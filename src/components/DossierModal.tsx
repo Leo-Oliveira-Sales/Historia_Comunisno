@@ -70,6 +70,9 @@ import { Topic207CitationsView } from './Topic207CitationsView';
 import { Topic208EssayView } from './Topic208EssayView';
 import { Topic208ChroniclesView } from './Topic208ChroniclesView';
 import { Topic208CitationsView } from './Topic208CitationsView';
+import { Topic209EssayView } from './Topic209EssayView';
+import { Topic209ChroniclesView } from './Topic209ChroniclesView';
+import { Topic209CitationsView } from './Topic209CitationsView';
 import { Topic113TabsView } from './Topic113TabsView';
 import { ADAM_SMITH_TABS, AdamSmithTabId } from '../data/collections/chapter_12_adam_smith_tabs';
 import { RAW_ADAM_SMITH_ABA1, RAW_ADAM_SMITH_ABA2, RAW_ADAM_SMITH_ABA3, RAW_ADAM_SMITH_ABA4, RAW_ADAM_SMITH_ABA5, RAW_ADAM_SMITH_ABA6, RAW_ADAM_SMITH_ABA7, RAW_ADAM_SMITH_ABA8, RAW_ADAM_SMITH_ABA9, RAW_ADAM_SMITH_ABA10 } from '../data/collections/chapter_12_adam_smith_content';
@@ -1218,6 +1221,59 @@ export const DossierModal: React.FC<DossierModalProps> = ({
           { num: 'FIM', label: 'Encerramento da Aba 2', target: 'essay-closing' },
         ];
       }
+      if (topic.id === 209) {
+        return [
+          { num: '01', label: '01 — Ensaio Acadêmico', target: 'essay-master' },
+          { num: '1', label: '1. Introdução', target: 'essay-sec-1' },
+          { num: '2', label: '2. 1ª Guerra e Europa', target: 'essay-sec-2' },
+          { num: '3', label: '3. Crise do Liberalismo', target: 'essay-sec-3' },
+          { num: '4', label: '4. Capitalismo e Fascismo', target: 'essay-sec-4' },
+          { num: '5', label: '5. Classes Médias', target: 'essay-sec-5' },
+          { num: '6', label: '6. Nacionalismo Radical', target: 'essay-sec-6' },
+          { num: '7', label: '7. Violência Política', target: 'essay-sec-7' },
+          { num: '8', label: '8. Grande Depressão', target: 'essay-sec-8' },
+          { num: '9', label: '9. Destruição de Weimar', target: 'essay-sec-9' },
+          { num: '10', label: '10. Japão e Militares', target: 'essay-sec-10' },
+          { num: '11', label: '11. Estado e Sociedade', target: 'essay-sec-11' },
+          { num: '12', label: '12. Segurança Coletiva', target: 'essay-sec-12' },
+          { num: '13', label: '13. Comparação Regimes', target: 'essay-sec-13' },
+          { num: '14', label: '14. Democracias Sobrev.', target: 'essay-sec-14' },
+          { num: '15', label: '15. Conclusão Ensaio', target: 'essay-sec-15' },
+          { num: '02', label: '02 — Síntese Estrutural', target: 'essay-synthese-master' },
+          { num: '2.1', label: '2.1. Estrutura Geral', target: 'sintese-sec-1' },
+          { num: '2.2', label: '2.2. Matriz Causalidade', target: 'sintese-sec-2' },
+          { num: '2.3', label: '2.3. Comparação Regimes', target: 'sintese-sec-3' },
+          { num: '2.4', label: '2.4. Relações Causais', target: 'sintese-sec-4' },
+          { num: '03', label: '03 — Dossiê Pesquisa', target: 'essay-research-dossier-master' },
+          { num: 'I', label: 'Dossiê I: Capitalismo', target: 'dossie-sec-1' },
+          { num: 'II', label: 'Dossiê II: Bases Sociais', target: 'dossie-sec-2' },
+          { num: 'III', label: 'Dossiê III: Anticomunismo', target: 'dossie-sec-3' },
+          { num: 'IV', label: 'Dossiê IV: Propaganda', target: 'dossie-sec-4' },
+          { num: 'V', label: 'Dossiê V: Estado Racial', target: 'dossie-sec-5' },
+          { num: 'VI', label: 'Dossiê VI: Japão', target: 'dossie-sec-6' },
+          { num: 'VII', label: 'Dossiê VII: Meios Legais', target: 'dossie-sec-7' },
+          { num: 'VIII', label: 'Dossiê VIII: Ordem Inter.', target: 'dossie-sec-8' },
+          { num: 'IX', label: 'Dossiê IX: Democracias', target: 'dossie-sec-9' },
+          { num: '04', label: '04 — Inv. Avançada', target: 'essay-advanced-investigation-master' },
+          { num: '01', label: 'Inv. 01: Grande Depressão', target: 'adv-sec-1' },
+          { num: '02', label: 'Inv. 02: Apoio ou Elites', target: 'adv-sec-2' },
+          { num: '03', label: 'Inv. 03: Contrarrevolução', target: 'adv-sec-3' },
+          { num: '04', label: 'Inv. 04: Capitalismo', target: 'adv-sec-4' },
+          { num: '05', label: 'Inv. 05: Totalitarismo', target: 'adv-sec-5' },
+          { num: '06', label: 'Inv. 06: Ditadura Militar', target: 'adv-sec-6' },
+          { num: '07', label: 'Inv. 07: Japão Fascista?', target: 'adv-sec-7' },
+          { num: '08', label: 'Inv. 08: Paramilitarismo', target: 'adv-sec-8' },
+          { num: '09', label: 'Inv. 09: Resistência Dem.', target: 'adv-sec-9' },
+          { num: '10', label: 'Inv. 10: 2ª Guerra Inevit.?', target: 'adv-sec-10' },
+          { num: '11', label: 'Inv. 11: Luta de Classes', target: 'adv-sec-11' },
+          { num: '12', label: 'Inv. 12: Propaganda', target: 'adv-sec-12' },
+          { num: '13', label: 'Inv. 13: Modernização Aut.', target: 'adv-sec-13' },
+          { num: '14', label: 'Inv. 14: Capitalismo Lib.', target: 'adv-sec-14' },
+          { num: '05', label: '05 — Conclusão Geral', target: 'essay-conclusion-master' },
+          { num: '06', label: '06 — Referências Bib.', target: 'essay-sources-master' },
+          { num: '07', label: '07 — Posicionamento Final', target: 'essay-closing' },
+        ];
+      }
       if (isColecao3 && !essay) {
         return [{ num: 1, label: '2. Ensaio Acadêmico', target: 'em-producao-essay' }];
       }
@@ -1486,6 +1542,22 @@ export const DossierModal: React.FC<DossierModalProps> = ({
           { num: 'ENC', label: 'Encerramento da Aba 3', target: 'cronica-nota' },
         ];
       }
+      if (topic.id === 209) {
+        return [
+          { num: 'CAB', label: 'Cabeçalho da Aba', target: 'cronica-header' },
+          { num: '01', label: '01. Europa Pós-Guerra', target: 'cronica-1' },
+          { num: '02', label: '02. Itália e Camisas-Negras', target: 'cronica-2' },
+          { num: '03', label: '03. Parlamento e Fascismo', target: 'cronica-3' },
+          { num: '04', label: '04. Weimar (1918–1923)', target: 'cronica-4' },
+          { num: '05', label: '05. Crise e Ascensão Nazista', target: 'cronica-5' },
+          { num: '06', label: '06. Incêndio do Reichstag', target: 'cronica-6' },
+          { num: '07', label: '07. Perseguição aos Judeus', target: 'cronica-7' },
+          { num: '08', label: '08. Japão e os Militares', target: 'cronica-8' },
+          { num: '09', label: '09. A Espanha Dividida', target: 'cronica-9' },
+          { num: '10', label: '10. A Paz que Desapareceu', target: 'cronica-10' },
+          { num: 'ENC', label: 'Encerramento das Crônicas', target: 'cronica-nota' },
+        ];
+      }
       if (isColecao3 && chronologies.length === 0 && detailedEpisodes.length === 0 && !GUERRAS_MUNDIAIS_CHRONICLES[topic.id]) {
         return [{ num: 1, label: '3. Crônicas', target: 'em-producao-stories' }];
       }
@@ -1611,6 +1683,33 @@ export const DossierModal: React.FC<DossierModalProps> = ({
           { num: 'PIX', label: 'Parte IX · Bibliografia', target: 'cit-parte-9' },
           { num: 'PX', label: 'Parte X · Acervos Pesquisa', target: 'cit-parte-10' },
           { num: 'SÍN', label: 'Síntese Documental Final', target: 'cit-conclusao' },
+        ];
+      }
+      if (topic.id === 209) {
+        return [
+          { num: 'CAB', label: 'Cabeçalho e Apresentação', target: 'cit-header' },
+          { num: '01', label: 'Doc. 01 · Versalhes', target: 'cit-doc-1' },
+          { num: '02', label: 'Doc. 02 · Const. Weimar', target: 'cit-doc-2' },
+          { num: '03', label: 'Doc. 03 · Fasci Italiani', target: 'cit-doc-3' },
+          { num: '04', label: 'Doc. 04 · Marcha s/ Roma', target: 'cit-doc-4' },
+          { num: '05', label: 'Doc. 05 · Leis Fascistíss.', target: 'cit-doc-5' },
+          { num: '06', label: 'Doc. 06 · Locarno (1925)', target: 'cit-doc-6' },
+          { num: '07', label: 'Doc. 07 · Decr. Reichstag', target: 'cit-doc-7' },
+          { num: '08', label: 'Doc. 08 · Plenos Poderes', target: 'cit-doc-8' },
+          { num: '09', label: 'Doc. 09 · Serviço Público', target: 'cit-doc-9' },
+          { num: '10', label: 'Doc. 10 · Leis Nuremberg', target: 'cit-doc-10' },
+          { num: '11', label: 'Doc. 11 · Relat. Lytton', target: 'cit-doc-11' },
+          { num: '12', label: 'Doc. 12 · Anticomintern', target: 'cit-doc-12' },
+          { num: '13', label: 'Doc. 13 · Guerra Espanha', target: 'cit-doc-13' },
+          { num: '14', label: 'Doc. 14 · Acordo Munique', target: 'cit-doc-14' },
+          { num: '15', label: 'Doc. 15 · Pacto Germ.-Sov.', target: 'cit-doc-15' },
+          { num: '16', label: 'Doc. 16 · Discursos Hitler', target: 'cit-doc-16' },
+          { num: '17', label: 'Doc. 17 · Noite Cristais', target: 'cit-doc-17' },
+          { num: '18', label: 'Doc. 18 · Propaganda', target: 'cit-doc-18' },
+          { num: 'COL', label: 'Coleções Documentais', target: 'cit-colecoes' },
+          { num: 'REF', label: 'Referências Historiogr.', target: 'cit-referencias' },
+          { num: 'MET', label: 'Orientação Metodológica', target: 'cit-metodologia' },
+          { num: 'CON', label: 'Conclusão do Acervo', target: 'cit-conclusao' },
         ];
       }
       if (isColecao3 && !GUERRAS_MUNDIAIS_CITATIONS[topic.id] && topic.primarySources.length === 0 && !TOPIC_CITATIONS_DATABASE[topic.id]) {
@@ -2686,6 +2785,8 @@ export const DossierModal: React.FC<DossierModalProps> = ({
             <Topic207EssayView getFontSizeClass={getFontSizeClass} />
           ) : topic.id === 208 ? (
             <Topic208EssayView getFontSizeClass={getFontSizeClass} />
+          ) : topic.id === 209 ? (
+            <Topic209EssayView getFontSizeClass={getFontSizeClass} />
           ) : (
             <article className="space-y-12 max-w-4xl mx-auto w-full box-border overflow-hidden">
               {/* SUBSEÇÃO 1: ENSAIO ACADÊMICO */}
@@ -2990,6 +3091,8 @@ export const DossierModal: React.FC<DossierModalProps> = ({
               <Topic207ChroniclesView getFontSizeClass={getFontSizeClass} />
             ) : topic.id === 208 ? (
               <Topic208ChroniclesView getFontSizeClass={getFontSizeClass} />
+            ) : topic.id === 209 ? (
+              <Topic209ChroniclesView getFontSizeClass={getFontSizeClass} />
             ) : (isColecao3 && chronologies.length === 0 && detailedEpisodes.length === 0 && !GUERRAS_MUNDIAIS_CHRONICLES[topic.id]) ? (
               <article id="em-producao-stories" className="max-w-4xl mx-auto w-full box-border">
                 <div className="bg-[#161619] border border-amber-600/50 p-6 sm:p-10 rounded-2xl shadow-xl space-y-4">
@@ -3194,6 +3297,13 @@ export const DossierModal: React.FC<DossierModalProps> = ({
               return (
                 <div className="space-y-8 max-w-4xl mx-auto w-full box-border overflow-hidden">
                   <Topic208CitationsView getFontSizeClass={getFontSizeClass} />
+                </div>
+              );
+            }
+            if (topic.id === 209) {
+              return (
+                <div className="space-y-8 max-w-4xl mx-auto w-full box-border overflow-hidden">
+                  <Topic209CitationsView getFontSizeClass={getFontSizeClass} />
                 </div>
               );
             }

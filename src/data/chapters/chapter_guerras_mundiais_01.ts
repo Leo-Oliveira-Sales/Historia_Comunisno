@@ -1,465 +1,467 @@
-import { AcademicChapter } from '../academicChaptersDatabase';
+import { AcademicChapter } from "../academicChaptersDatabase";
 
 export const CHAPTER_GUERRAS_MUNDIAIS_01: AcademicChapter = {
-  topicId: 201,
-  title: 'AS ORIGENS DA PRIMEIRA GUERRA MUNDIAL',
-  subtitle:
-    'Unificação alemã, rivalidades imperialistas, nacionalismos, corrida armamentista e crise do equilíbrio europeu (1871–1914)',
-  authorCatedra:
-    'COLEÇÃO III — HISTÓRIA DAS GUERRAS MUNDIAIS · Cátedra de História Militar, Diplomática e das Relações Internacionais · Capítulo Histórico Acadêmico nº 01',
-  introduction: `INTRODUÇÃO — A EUROPA ÀS VÉSPERAS DA GUERRA
-
-Em 28 de junho de 1914, o assassinato do arquiduque Francisco Ferdinando, herdeiro do trono austro-húngaro, em Sarajevo, desencadeou uma crise diplomática que, em poucas semanas, conduziria as principais potências europeias à guerra. O acontecimento foi o estopim de um conflito que se transformaria em uma das maiores catástrofes da história contemporânea.
-
-Entretanto, a morte do arquiduque não explica, isoladamente, a dimensão da guerra que começou naquele verão. Para compreender por que uma crise localizada nos Bálcãs se transformou em uma guerra continental e, posteriormente, mundial, é necessário investigar as transformações políticas, econômicas, militares e diplomáticas ocorridas na Europa durante as décadas anteriores.
-
-Entre 1871 e 1914, o continente passou por profundas mudanças. A unificação alemã alterou o equilíbrio de poder estabelecido após as guerras napoleônicas. O crescimento industrial da Alemanha modificou as relações econômicas entre as potências. A expansão colonial intensificou disputas territoriais na África e na Ásia. O nacionalismo fortaleceu reivindicações territoriais e movimentos de independência, enquanto os governos ampliavam seus investimentos militares.
-
-Ao mesmo tempo, a diplomacia europeia desenvolveu um complexo sistema de alianças e acordos destinados a preservar a segurança dos Estados. Paradoxalmente, esses mecanismos, que deveriam evitar guerras, contribuíram para ampliar as consequências de uma crise internacional.
-
-A Primeira Guerra Mundial não foi simplesmente o resultado de uma rivalidade entre Alemanha e França, nem uma consequência automática do sistema de alianças. Seu surgimento envolveu decisões de diferentes governos, disputas imperiais, inseguranças estratégicas, nacionalismos e erros de avaliação política.
-
-Este capítulo examina a formação desse cenário, desde a transformação do equilíbrio europeu após 1871 até a crescente instabilidade internacional que precedeu 1914.`,
-  sections: [
+  "topicId": 201,
+  "title": "AS ORIGENS DA PRIMEIRA GUERRA MUNDIAL",
+  "subtitle": "Unificação alemã, rivalidades imperialistas, nacionalismos, corrida armamentista e crise do equilíbrio europeu (1871–1914)",
+  "authorCatedra": "COLEÇÃO III — HISTÓRIA DAS GUERRAS MUNDIAIS · Cátedra de História Militar, Diplomática e das Relações Internacionais · Capítulo Histórico Acadêmico nº 01",
+  "introduction": "**AS ORIGENS DA PRIMEIRA GUERRA MUNDIAL**\n**Unificação alemã, rivalidades imperialistas, nacionalismos, corrida armamentista e crise do equilíbrio europeu (1871–1914)**\n\n**COLEÇÃO III — HISTÓRIA DAS GUERRAS MUNDIAIS**\n**Cátedra de História Militar, Diplomática e das Relações Internacionais**\n**Capítulo Histórico Acadêmico nº 01**\n\n**INTRODUÇÃO — A EUROPA ÀS VÉSPERAS DA GUERRA**\n\nEm 28 de junho de 1914, o assassinato do arquiduque Francisco Ferdinando, herdeiro do trono austro-húngaro, e de sua esposa, Sofia, em Sarajevo, desencadeou uma crise diplomática que, em pouco mais de cinco semanas, conduziria as principais potências europeias à guerra. O atentado foi o acontecimento imediato que colocou em movimento uma sucessão de decisões políticas e militares cujo resultado ultrapassaria as fronteiras dos Bálcãs e transformaria profundamente a história mundial.\n\nEntretanto, a morte do arquiduque não explica, por si só, por que a Europa entrou em guerra. Um assassinato político, mesmo cometido contra um membro de uma família imperial, não precisava necessariamente produzir um conflito continental. Para compreender a dimensão da catástrofe iniciada em 1914, é preciso recuar várias décadas e examinar a transformação do sistema internacional europeu.\n\nA Europa que chegou a 1914 era muito diferente daquela que havia saído das guerras napoleônicas. Durante o século XIX, a industrialização modificara a economia, o crescimento populacional ampliara os recursos humanos disponíveis aos Estados, as ferrovias transformaram o transporte e a mobilização militar, enquanto novas tecnologias aumentaram a capacidade de produção e destruição dos exércitos. Ao mesmo tempo, o nacionalismo modificou a organização política do continente, contribuindo para a unificação de novos Estados e para o enfraquecimento de impérios multinacionais.\n\nA transformação mais importante para o equilíbrio continental ocorreu em 1871, quando a unificação alemã criou uma nova potência no centro da Europa. A Alemanha não era apenas mais um Estado nacional: reunia uma população numerosa, uma economia industrial em rápida expansão, uma estrutura militar altamente organizada e uma posição geográfica capaz de influenciar diretamente os principais centros de poder do continente.\n\nA ascensão alemã alterou as preocupações estratégicas da França, da Rússia, da Áustria-Hungria e, posteriormente, da Grã-Bretanha. A derrota francesa de 1870–1871 deixou uma questão territorial e política aberta entre Paris e Berlim. A aproximação entre Alemanha e Áustria-Hungria modificou as relações de força na Europa Central. A Rússia, por sua vez, passou a enfrentar dificuldades para conciliar seus interesses nos Bálcãs com sua relação diplomática com os impérios germânicos.\n\nFora da Europa, a expansão imperialista ampliava a competição por territórios, mercados, matérias-primas, rotas comerciais e posições estratégicas. A África e a Ásia tornaram-se espaços de intensa disputa entre as potências. Embora as rivalidades coloniais nem sempre tenham provocado conflitos diretos entre os Estados europeus, elas contribuíram para alimentar desconfianças, disputas diplomáticas e uma crescente competição por prestígio internacional.\n\nA partir do final do século XIX, a política externa alemã assumiu uma orientação mais ambiciosa, enquanto a Grã-Bretanha passou a observar com preocupação o desenvolvimento da Marinha Imperial Alemã. A competição naval tornou-se um dos símbolos mais visíveis da deterioração das relações entre os dois países.\n\nParalelamente, o sistema diplomático europeu foi se reorganizando. A Alemanha procurou preservar sua posição por meio de alianças, enquanto a França buscou superar seu isolamento internacional. A Rússia aproximou-se dos franceses, e a Grã-Bretanha, depois de resolver algumas de suas antigas divergências coloniais, desenvolveu entendimentos diplomáticos com Paris e São Petersburgo.\n\nNos Bálcãs, o enfraquecimento do Império Otomano abriu espaço para movimentos nacionalistas, disputas territoriais e intervenções das grandes potências. A Sérvia cresceu em importância regional, enquanto a Áustria-Hungria passou a considerar a expansão do nacionalismo eslavo meridional uma ameaça à própria sobrevivência do império.\n\nA corrida armamentista, os planos de mobilização e o fortalecimento dos Estados-Maiores acrescentaram outra dimensão à instabilidade. Os governos passaram a organizar suas forças militares para enfrentar conflitos de grande escala, apoiados por sistemas ferroviários, indústrias de armamentos e estruturas administrativas capazes de mobilizar milhões de homens.\n\nNenhum desses fatores, isoladamente, tornou a guerra inevitável. A Europa atravessou diversas crises internacionais antes de 1914 sem chegar a uma guerra geral. O que tornou a situação especialmente perigosa foi a interação entre rivalidades acumuladas, compromissos diplomáticos, percepções de ameaça e decisões políticas tomadas por governos que, em determinadas circunstâncias, consideraram a guerra um risco aceitável.\n\nEste capítulo acompanha esse processo. Seu objetivo não é apresentar uma lista de causas independentes, mas reconstruir historicamente a formação de um sistema internacional cada vez mais instável, no qual a crise de 1914 encontraria condições para se transformar em uma guerra de proporções extraordinárias.",
+  "sections": [
     {
-      number: '1',
-      title: 'A UNIFICAÇÃO ALEMÃ E A TRANSFORMAÇÃO DO EQUILÍBRIO EUROPEU (1871)',
-      content: `Durante grande parte do século XIX, a Europa esteve organizada em torno de um sistema de equilíbrio de poder no qual nenhuma potência deveria alcançar uma superioridade incontestável sobre as demais.
-
-Esse princípio havia sido reforçado pelo Congresso de Viena, em 1814–1815, após a derrota de Napoleão Bonaparte. As principais monarquias europeias procuraram estabelecer uma ordem internacional baseada na contenção de expansões territoriais e na preservação das dinastias tradicionais.
-
-Entretanto, a segunda metade do século XIX modificou profundamente essa estrutura.
-
-A unificação italiana, concluída em 1870, e principalmente a unificação alemã, em 1871, alteraram a distribuição do poder político e militar no continente.
-
-A Alemanha foi unificada sob a liderança do Reino da Prússia, tendo como principal articulador político Otto von Bismarck, ministro-presidente prussiano e posteriormente primeiro chanceler do Império Alemão.
-
-O processo de unificação foi consolidado por uma sequência de conflitos:
-
-- Guerra dos Ducados contra a Dinamarca (1864).
-- Guerra Austro-Prussiana (1866).
-- Guerra Franco-Prussiana (1870–1871).
-
-A vitória sobre a França permitiu a proclamação do Império Alemão em 18 de janeiro de 1871, no Palácio de Versalhes.
-
-A nova Alemanha surgiu como uma potência continental de enorme capacidade militar, industrial e demográfica.
-
-A derrota francesa produziu consequências particularmente importantes. Pelo Tratado de Frankfurt, de 10 de maio de 1871, a França perdeu a Alsácia e parte da Lorena para o recém-formado Império Alemão, além de assumir pesadas indenizações de guerra.
-
-A anexação dos territórios tornou-se uma fonte duradoura de ressentimento francês.
-
-A questão da Alsácia-Lorena passou a ocupar posição importante na política nacionalista francesa, alimentando a percepção de que a derrota de 1870–1871 precisava ser historicamente superada.
-
-A Alemanha, por sua vez, passou a ocupar uma posição central no equilíbrio europeu.
-
-Sua localização geográfica, no centro do continente, permitia influência sobre a Europa Ocidental, Central e Oriental. Seu crescimento econômico e sua capacidade militar também modificaram os cálculos estratégicos das demais potências.
-
-A partir de então, a manutenção da estabilidade europeia dependeria, em grande medida, da maneira como os outros Estados reagiriam à ascensão alemã.`,
-    },
-    {
-      number: '2',
-      title: 'BISMARCK E A DIPLOMACIA DO EQUILÍBRIO EUROPEU (1871–1890)',
-      content: `Após a unificação alemã, Otto von Bismarck compreendeu que a nova posição internacional do país exigia uma política externa cuidadosa.
-
-A Alemanha havia derrotado a França, mas não desejava enfrentar simultaneamente uma coalizão formada pelas demais grandes potências.
-
-O principal objetivo diplomático de Bismarck consistia em preservar a posição alemã, impedir o isolamento internacional e evitar que a França encontrasse aliados capazes de organizar uma guerra de revanche.
-
-Para isso, desenvolveu uma rede de tratados, acordos e entendimentos diplomáticos.
-
-Entre os principais mecanismos estavam:
-
-**Liga dos Três Imperadores (1873)**
-
-A aproximação entre Alemanha, Áustria-Hungria e Rússia procurava estabelecer uma cooperação conservadora entre as monarquias e reduzir as possibilidades de conflitos entre as três potências.
-
-Entretanto, os interesses austríacos e russos nos Bálcãs frequentemente entravam em contradição.
-
-**Congresso de Berlim (1878)**
-
-A crise oriental e as consequências da guerra russo-turca de 1877–1878 produziram disputas sobre a reorganização dos territórios balcânicos.
-
-Bismarck atuou como mediador no Congresso de Berlim, procurando impedir que as divergências entre Rússia e Áustria-Hungria destruíssem o sistema de cooperação europeu.
-
-**Aliança Dual (1879)**
-
-Alemanha e Áustria-Hungria estabeleceram uma aliança defensiva, especialmente direcionada à possibilidade de uma agressão russa.
-
-O acordo aproximou permanentemente os dois impérios e tornou a segurança austríaca um elemento central da política alemã.
-
-**Tríplice Aliança (1882)**
-
-A entrada da Itália na aproximação entre Alemanha e Áustria-Hungria consolidou a chamada Tríplice Aliança.
-
-O acordo estabeleceu obrigações de assistência em determinadas circunstâncias de guerra, embora os interesses dos três países não fossem inteiramente coincidentes.
-
-**Tratado de Resseguro (1887)**
-
-Bismarck também procurou manter relações diplomáticas com a Rússia por meio de um acordo de neutralidade, reduzindo o risco de uma aproximação russo-francesa.
-
-O sistema diplomático bismarckiano não eliminou as rivalidades europeias, mas procurou administrá-las.
-
-Sua lógica dependia de uma combinação de alianças flexíveis, negociações reservadas e equilíbrio estratégico.
-
-Em 1890, entretanto, Bismarck deixou o governo após divergências com o novo imperador alemão, Guilherme II.
-
-Sua saída representou uma transformação importante na condução da política externa alemã.`,
-    },
-    {
-      number: '3',
-      title: 'GUILHERME II E A WELTPOLITIK: A AMBIÇÃO DE UMA POTÊNCIA GLOBAL',
-      content: `Guilherme II assumiu o trono alemão em 1888.
-
-Diferentemente da orientação diplomática prudente associada a Bismarck, o novo imperador passou a defender uma política externa mais ambiciosa, frequentemente identificada pelo conceito de Weltpolitik, expressão alemã que significa política mundial.
-
-A Alemanha pretendia ampliar sua influência internacional, fortalecer sua presença colonial e afirmar-se como uma potência global.
-
-Essa orientação estava relacionada ao crescimento econômico e industrial do país.
-
-No final do século XIX, a Alemanha havia se transformado em uma das principais economias industriais do mundo. Sua produção de aço, produtos químicos, máquinas e equipamentos industriais cresceu consideravelmente.
-
-A expansão econômica fortaleceu setores empresariais, industriais e políticos interessados em uma presença internacional mais ampla.
-
-A política externa alemã passou a apresentar três dimensões importantes:
-
-- Expansão da influência diplomática e econômica.
-- Ampliação da presença colonial.
-- Fortalecimento da capacidade naval e militar.
-
-A Weltpolitik não significava necessariamente que a Alemanha tivesse decidido iniciar uma guerra europeia. Entretanto, sua condução provocou desconfiança entre outras potências, principalmente a Grã-Bretanha.
-
-A substituição de uma diplomacia baseada na preservação do equilíbrio por uma política externa mais assertiva contribuiu para aumentar a instabilidade internacional.`,
-    },
-    {
-      number: '4',
-      title: 'IMPERIALISMO E DISPUTAS COLONIAIS',
-      content: `Durante a segunda metade do século XIX, as potências europeias intensificaram a expansão territorial na África e na Ásia.
-
-Esse processo ficou conhecido como Novo Imperialismo.
-
-A expansão colonial estava relacionada a diferentes fatores:
-
-- Busca por matérias-primas.
-- Acesso a mercados consumidores.
-- Investimentos e oportunidades comerciais.
-- Controle de rotas marítimas e posições estratégicas.
-- Prestígio internacional.
-- Competição política entre as potências.
-
-A Conferência de Berlim de 1884–1885, convocada para estabelecer regras de ocupação territorial na África, simbolizou a intensificação da disputa colonial europeia.
-
-Alemanha, França, Grã-Bretanha, Bélgica, Portugal e outras potências participaram da reorganização colonial do continente africano.
-
-A expansão imperialista produziu conflitos diplomáticos, embora nem todas as disputas coloniais tenham conduzido diretamente à guerra europeia.
-
-A rivalidade entre França e Alemanha tornou-se particularmente visível nas crises do Marrocos.
-
-**Primeira Crise do Marrocos (1905–1906)**
-
-A Alemanha contestou a crescente influência francesa no Marrocos.
-
-Guilherme II realizou uma visita a Tânger, em 1905, manifestando apoio à independência marroquina e questionando a posição francesa.
-
-A crise foi discutida na Conferência de Algeciras, em 1906.
-
-O resultado diplomático foi desfavorável à Alemanha, que percebeu a aproximação entre França e Grã-Bretanha como um obstáculo aos seus objetivos internacionais.
-
-**Segunda Crise do Marrocos (1911)**
-
-A Alemanha enviou a canhoneira Panther ao porto de Agadir, alegando proteger interesses alemães durante a crise política marroquina.
-
-A iniciativa provocou forte reação britânica e francesa.
-
-A crise terminou por meio de negociações territoriais e compensações coloniais, mas aprofundou a desconfiança entre as potências.
-
-As crises marroquinas demonstraram que disputas coloniais podiam adquirir dimensão estratégica e afetar diretamente o equilíbrio europeu.`,
-    },
-    {
-      number: '5',
-      title: 'A CORRIDA NAVAL ANGLO-ALEMÃ',
-      content: `Entre o final do século XIX e o início do século XX, a Grã-Bretanha e a Alemanha passaram a competir pelo desenvolvimento de suas forças navais.
-
-A Marinha britânica era um dos principais instrumentos de sustentação do Império Britânico.
-
-Sua superioridade naval permitia proteger rotas comerciais, manter comunicações entre colônias e impedir que potências rivais ameaçassem diretamente as ilhas britânicas.
-
-A Alemanha, por sua vez, considerava a expansão naval uma condição necessária para alcançar maior influência internacional.
-
-A legislação naval alemã, especialmente as leis de 1898 e 1900, estabeleceu programas de ampliação da frota.
-
-O almirante Alfred von Tirpitz tornou-se uma das figuras centrais dessa política.
-
-A construção de encouraçados modernos e o desenvolvimento de novas tecnologias navais aumentaram a competição entre os dois países.
-
-Um acontecimento decisivo foi o lançamento do HMS Dreadnought, em 1906.
-
-O navio britânico introduziu um novo padrão tecnológico de encouraçado, tornando obsoletas diversas embarcações anteriores e estimulando uma nova fase da competição naval.
-
-A corrida armamentista não se limitou à quantidade de navios. Envolveu também tecnologia, capacidade industrial, treinamento, logística e planejamento estratégico.
-
-Para os britânicos, a expansão naval alemã representava uma ameaça potencial à segurança nacional.
-
-Para os alemães, a superioridade naval britânica limitava suas ambições internacionais.
-
-Essa competição contribuiu para deteriorar as relações entre as duas potências.`,
-    },
-    {
-      number: '6',
-      title: 'A FORMAÇÃO DOS BLOCOS DIPLOMÁTICOS EUROPEUS',
-      content: `A transformação das relações diplomáticas europeias foi um dos fatores mais importantes para compreender o cenário de 1914.
-
-Após a saída de Bismarck, a Alemanha não renovou o Tratado de Resseguro com a Rússia, em 1890.
-
-A decisão contribuiu para o enfraquecimento da antiga aproximação diplomática entre Berlim e São Petersburgo.
-
-A França, que permanecia diplomaticamente isolada desde 1871, encontrou uma oportunidade para desenvolver relações com a Rússia.
-
-**Aliança Franco-Russa (1891–1894)**
-
-França e Rússia estabeleceram progressivamente uma aproximação diplomática e militar.
-
-O acordo procurava equilibrar o poder da Alemanha e de seus aliados.
-
-A aproximação representou uma mudança importante no sistema europeu, pois criou a possibilidade de a Alemanha enfrentar adversários em suas fronteiras ocidental e oriental.
-
-**Entente Cordiale (1904)**
-
-A Grã-Bretanha e a França resolveram importantes disputas coloniais por meio de um entendimento diplomático.
-
-O acordo não constituiu originalmente uma aliança militar formal, mas reduziu as tensões entre os dois países.
-
-**Convenção Anglo-Russa (1907)**
-
-A Grã-Bretanha e a Rússia resolveram parte de suas divergências na Ásia Central, especialmente em relação à Pérsia, ao Afeganistão e ao Tibete.
-
-Com isso, consolidou-se a aproximação entre as três potências que posteriormente seriam conhecidas como Tríplice Entente.
-
-É importante observar que a Tríplice Entente não possuía a mesma estrutura jurídica e militar da Tríplice Aliança.
-
-Seus integrantes mantinham interesses próprios e não estavam automaticamente obrigados a participar de qualquer guerra iniciada por um dos parceiros.
-
-Entretanto, a aproximação diplomática entre França, Rússia e Grã-Bretanha alterou significativamente os cálculos estratégicos alemães.`,
-    },
-    {
-      number: '7',
-      title: 'NACIONALISMO E INSTABILIDADE NOS BÁLCÃS',
-      content: `Se a rivalidade entre as grandes potências constituía uma dimensão fundamental da instabilidade europeia, os Bálcãs representavam uma das regiões mais explosivas do continente.
-
-A região era habitada por diferentes povos, religiões e grupos linguísticos, muitos dos quais reivindicavam autonomia ou independência política.
-
-Durante séculos, grande parte dos territórios balcânicos esteve sob domínio do Império Otomano.
-
-O enfraquecimento progressivo desse império abriu espaço para movimentos nacionalistas e disputas territoriais.
-
-A Sérvia tornou-se um dos principais centros do nacionalismo eslavo meridional.
-
-Seu projeto de expansão e unificação dos povos eslavos do sul entrava em conflito com os interesses do Império Austro-Húngaro.
-
-A monarquia dos Habsburgo governava uma população extremamente diversificada, composta por alemães, húngaros, tchecos, eslovacos, croatas, sérvios, romenos e outros grupos.
-
-O crescimento dos movimentos nacionalistas ameaçava a estabilidade interna do império.
-
-A Rússia, por sua vez, mantinha interesses estratégicos nos Bálcãs e cultivava relações políticas e culturais com povos eslavos da região.
-
-Essa aproximação ficou associada ao chamado pan-eslavismo.
-
-A disputa entre Áustria-Hungria, Rússia e Sérvia transformou os Bálcãs em um espaço de competição internacional.
-
-**Anexação da Bósnia-Herzegovina (1908)**
-
-Em 1908, a Áustria-Hungria anunciou a anexação formal da Bósnia-Herzegovina, território que administrava desde o Congresso de Berlim de 1878.
-
-A decisão provocou indignação na Sérvia, que possuía ambições sobre a região, e gerou uma grave crise diplomática com a Rússia.
-
-A crise evidenciou a dificuldade de conciliar os interesses austro-húngaros e russos.
-
-**Primeira Guerra Balcânica (1912–1913)**
-
-Sérvia, Bulgária, Grécia e Montenegro formaram uma aliança contra o Império Otomano.
-
-A coalizão derrotou as forças otomanas em grande parte dos territórios europeus do império.
-
-**Segunda Guerra Balcânica (1913)**
-
-As divergências sobre a divisão dos territórios conquistados provocaram uma nova guerra entre antigos aliados.
-
-A Sérvia saiu fortalecida territorial e politicamente.
-
-A Áustria-Hungria passou a considerar o crescimento sérvio uma ameaça cada vez mais grave à sua própria estabilidade.
-
-Esses acontecimentos prepararam o ambiente político no qual ocorreria a crise de 1914.`,
-    },
-    {
-      number: '8',
-      title: 'MILITARISMO, PLANOS DE GUERRA E A ILUSÃO DA VITÓRIA RÁPIDA',
-      content: `A modernização militar europeia ocorreu paralelamente às transformações industriais e tecnológicas.
-
-Os Estados ampliaram seus exércitos permanentes, desenvolveram sistemas de recrutamento obrigatório e investiram em armamentos modernos.
-
-Entre as principais transformações estavam:
-
-- Expansão da artilharia pesada.
-- Modernização dos fuzis e das metralhadoras.
-- Ampliação das ferrovias militares.
-- Desenvolvimento de explosivos e munições.
-- Aperfeiçoamento das comunicações.
-- Planejamento de mobilizações em larga escala.
-
-A ferrovia tornou-se particularmente importante.
-
-A capacidade de transportar milhões de soldados e grandes quantidades de equipamentos em prazos relativamente curtos modificou o planejamento militar.
-
-Os governos passaram a desenvolver cronogramas detalhados de mobilização.
-
-Entretanto, esses planos criavam dificuldades políticas.
-
-Uma mobilização militar poderia ser interpretada pelos adversários como preparação imediata para uma ofensiva, aumentando a pressão por respostas rápidas.
-
-O planejamento alemão é frequentemente associado ao chamado Plano Schlieffen.
-
-Elaborado inicialmente sob a direção do chefe do Estado-Maior Alfred von Schlieffen, o planejamento procurava enfrentar a possibilidade de uma guerra simultânea contra França e Rússia.
-
-A ideia central consistia em derrotar rapidamente a França por meio de uma ofensiva pelo território belga, antes que a Rússia conseguisse mobilizar completamente suas forças.
-
-O planejamento foi posteriormente modificado por Helmuth von Moltke, o Jovem.
-
-Sua execução em 1914 demonstraria os riscos de planos militares rígidos e de expectativas excessivamente otimistas.
-
-A França também possuía planos ofensivos, particularmente associados ao Plano XVII, que previa operações contra a Alemanha na região da Alsácia-Lorena.
-
-A Rússia desenvolveu seus próprios planos de mobilização e operações contra as Potências Centrais.
-
-É importante evitar a interpretação de que os planos militares, isoladamente, tornaram a guerra inevitável.
-
-Eles condicionaram as decisões dos governos, mas não eliminaram a possibilidade de negociações diplomáticas ou de mudanças nas estratégias políticas.`,
-    },
-    {
-      number: '9',
-      title: 'A EUROPA EM 1914: UM SISTEMA INTERNACIONAL SOB PRESSÃO',
-      content: `Às vésperas da Primeira Guerra Mundial, a Europa apresentava uma combinação de fatores potencialmente desestabilizadores.
-
-A Alemanha havia se tornado uma potência industrial e militar de primeira grandeza.
-
-A França procurava preservar sua posição internacional e mantinha ressentimentos relacionados à perda da Alsácia-Lorena.
-
-A Rússia expandia sua influência nos Bálcãs e procurava recuperar sua capacidade militar após a derrota na Guerra Russo-Japonesa de 1904–1905 e a Revolução de 1905.
-
-A Grã-Bretanha buscava preservar sua superioridade naval e a segurança de seu império.
-
-A Áustria-Hungria enfrentava dificuldades internas e temia a expansão do nacionalismo sérvio.
-
-A Sérvia, fortalecida pelas guerras balcânicas, tornou-se um ator regional cada vez mais influente.
-
-O Império Otomano, enfraquecido, perdia territórios e influência na Europa.
-
-Nenhum desses fatores, considerado isoladamente, explica o início da guerra.
-
-O problema central estava na interação entre eles.
-
-Uma crise nos Bálcãs poderia afetar os interesses austríacos e russos. Uma intervenção russa poderia envolver a Alemanha. A participação alemã poderia levar a França a cumprir seus compromissos estratégicos. A invasão da Bélgica, por sua vez, poderia provocar a entrada britânica no conflito.
-
-A estrutura internacional havia se tornado vulnerável a uma escalada.
-
-Entretanto, até 1914, as potências haviam conseguido superar diversas crises sem desencadear uma guerra geral.
-
-Isso demonstra que a guerra não era um resultado inevitável do sistema internacional.
-
-As decisões tomadas durante a crise de julho seriam determinantes para transformar a instabilidade acumulada em conflito armado.`,
-    },
-    {
-      number: '10',
-      title: 'DEBATE HISTORIOGRÁFICO: QUEM FOI RESPONSÁVEL PELA GUERRA?',
-      content: `A interpretação das origens da Primeira Guerra Mundial permanece uma das controvérsias mais importantes da historiografia contemporânea.
-
-Desde 1914, historiadores, diplomatas e governos discutem a responsabilidade pelo início do conflito.`,
-      subsections: [
+      "number": "I",
+      "title": "PARTE I — A TRANSFORMAÇÃO DO EQUILÍBRIO EUROPEU",
+      "content": "",
+      "subsections": [
         {
-          number: '10.1',
-          title: 'A interpretação tradicional da responsabilidade alemã',
-          content: `Após a derrota alemã, o Tratado de Versalhes, assinado em 1919, incluiu o artigo 231, que estabelecia a base jurídica para as reparações relacionadas às perdas e danos sofridos pelos Aliados.
-
-O dispositivo ficou conhecido como cláusula de culpa de guerra.
-
-Durante décadas, diferentes interpretações atribuíram à Alemanha uma responsabilidade especialmente elevada pelo início do conflito.
-
-Essa discussão ganhou novo impulso com o historiador alemão Fritz Fischer.
-
-Em sua obra Griff nach der Weltmacht, publicada em 1961, Fischer argumentou que setores importantes da liderança alemã possuíam objetivos expansionistas e aceitaram conscientemente o risco de uma guerra europeia.
-
-Sua interpretação questionou a narrativa de que a Alemanha teria sido arrastada involuntariamente para o conflito.`,
+          "number": "1.",
+          "title": "A EUROPA DEPOIS DE VIENA E O PROBLEMA DA UNIFICAÇÃO ALEMÃ",
+          "content": "Para compreender a transformação europeia do final do século XIX, é necessário retornar ao período posterior à derrota de Napoleão Bonaparte. Em 1814 e 1815, as principais potências vencedoras reuniram-se no Congresso de Viena para reorganizar o continente e estabelecer uma nova ordem política.\n\nO objetivo central era impedir que uma potência voltasse a dominar a Europa como havia ocorrido durante a expansão napoleônica. A reorganização territorial procurou restaurar dinastias, estabelecer fronteiras e criar mecanismos de cooperação entre as monarquias europeias.\n\nDesse esforço surgiu uma estrutura internacional frequentemente chamada de Concerto Europeu. Áustria, Rússia, Prússia, Grã-Bretanha e, posteriormente, França participaram de diferentes formas de consulta e negociação destinadas a preservar o equilíbrio continental.\n\nA ordem de Viena não eliminou as rivalidades nacionais, os movimentos liberais ou as aspirações de unificação. Ao contrário, durante o século XIX, essas forças ganharam intensidade. Revoluções, movimentos constitucionais e reivindicações nacionalistas desafiaram a organização política estabelecida em 1815.\n\nA questão alemã ocupava posição central nesse processo.\n\nNo início do século XIX, os territórios de língua alemã estavam divididos em numerosos Estados, reinos, ducados e principados. A Confederação Germânica, criada em 1815, reunia 39 unidades políticas sob uma estrutura de coordenação limitada. Não existia um Estado alemão unificado, e duas potências disputavam a liderança do espaço germânico: a Áustria dos Habsburgos e a Prússia dos Hohenzollern.\n\nA Áustria possuía uma posição tradicionalmente dominante na Europa Central, mas era um império multinacional, com interesses que ultrapassavam os territórios germânicos. A Prússia, por outro lado, possuía uma estrutura administrativa e militar eficiente, além de uma economia em crescimento.\n\nA industrialização e a integração econômica favoreceram progressivamente a liderança prussiana. A criação do Zollverein, uma união aduaneira estabelecida em 1834 sob influência da Prússia, facilitou a integração comercial de diversos Estados alemães e fortaleceu os vínculos econômicos entre eles.\n\nA Áustria permaneceu fora dessa união. Com o passar do tempo, a integração econômica conduzida pela Prússia contribuiu para ampliar sua influência política.\n\nA Revolução de 1848 havia demonstrado a força do nacionalismo alemão. Em diferentes cidades e Estados, movimentos liberais e nacionalistas exigiram constituições, direitos políticos e a unificação dos territórios germânicos. A Assembleia de Frankfurt tentou construir uma solução nacional baseada em princípios constitucionais, mas fracassou diante da resistência dos monarcas e da incapacidade dos revolucionários de impor sua autoridade.\n\nO fracasso de 1848 não encerrou a questão alemã. Apenas demonstrou que a unificação dificilmente seria realizada exclusivamente por meio de movimentos liberais e parlamentares.\n\nA partir da década de 1860, a Prússia passou a conduzir o processo de unificação por meio de uma combinação de diplomacia, reformas militares e guerras limitadas contra adversários estratégicos.\n\nA transformação seria liderada por Otto von Bismarck."
         },
         {
-          number: '10.2',
-          title: 'A contribuição de Christopher Clark',
-          content: `Em The Sleepwalkers: How Europe Went to War in 1914, publicado em 2012, Christopher Clark examinou as decisões políticas e diplomáticas das diferentes potências.
-
-O historiador destacou a atuação de governos e lideranças da Sérvia, Áustria-Hungria, Rússia, Alemanha, França e Grã-Bretanha.
-
-Sua interpretação procura compreender como diferentes decisões, percepções de ameaça e erros de cálculo contribuíram para a escalada de 1914.
-
-Clark não elimina a responsabilidade alemã ou austro-húngara, mas rejeita explicações que concentrem toda a causalidade em um único país.`,
+          "number": "2.",
+          "title": "BISMARCK E A UNIFICAÇÃO PELO PODER",
+          "content": "Otto von Bismarck assumiu a liderança do governo prussiano em 1862, em meio a uma disputa entre a Coroa e o Parlamento sobre a reorganização do Exército.\n\nO conflito estava relacionado à necessidade de ampliar a capacidade militar prussiana. O rei Guilherme I e seus ministros desejavam reformar as forças armadas, aumentando o efetivo, reorganizando o sistema de serviço militar e fortalecendo a estrutura de comando. O Parlamento, por sua vez, resistia a conceder os recursos necessários sem maior controle político sobre o governo.\n\nBismarck sustentava que a questão alemã não seria resolvida apenas por discursos e decisões parlamentares. Sua política ficou associada à expressão *Eisen und Blut*, geralmente traduzida como “ferro e sangue”, que sintetizava sua compreensão de que o poder militar seria decisivo para a unificação.\n\nA primeira oportunidade surgiu na disputa pelos ducados de Schleswig e Holstein, territórios de população e vínculos políticos complexos, reivindicados por Dinamarca e pelas potências germânicas.\n\nEm 1864, Prússia e Áustria combateram conjuntamente a Dinamarca na Guerra dos Ducados. A vitória permitiu que as duas potências assumissem o controle dos territórios, mas a administração compartilhada criou novas divergências entre Berlim e Viena.\n\nBismarck utilizou essas tensões para preparar uma confrontação com a Áustria.\n\nEm 1866, a disputa pela administração dos ducados transformou-se em guerra entre Prússia e Áustria. O conflito, conhecido como Guerra Austro-Prussiana ou Guerra das Sete Semanas, terminou com uma vitória decisiva prussiana na Batalha de Königgrätz, também conhecida como Sadowa.\n\nA derrota austríaca encerrou sua participação direta na organização política dos Estados alemães. A Confederação Germânica foi dissolvida, e a Prússia passou a liderar a Confederação da Alemanha do Norte, criada em 1867.\n\nA vitória também demonstrou a importância da modernização militar prussiana, da mobilização ferroviária, da organização do Estado-Maior e da utilização de armamentos modernos.\n\nEntretanto, a unificação ainda não estava completa. Os Estados alemães do sul permaneciam formalmente independentes, embora mantivessem relações econômicas e militares cada vez mais próximas da Prússia.\n\nO último grande obstáculo seria a França.\n\nA disputa pela sucessão ao trono espanhol provocou uma crise diplomática entre Paris e Berlim em 1870. A possibilidade de um príncipe da dinastia Hohenzollern assumir o trono espanhol foi interpretada pelo governo francês como uma ameaça de cerco diplomático.\n\nBismarck percebeu a oportunidade de transformar a crise em uma confrontação capaz de aproximar os Estados alemães do sul da Prússia.\n\nA publicação editada do telegrama de Ems, em julho de 1870, agravou as tensões entre os dois governos. A França declarou guerra à Prússia em 19 de julho de 1870.\n\nA decisão francesa colocou os Estados alemães em uma posição favorável à união militar sob liderança prussiana. A guerra produziu uma rápida aproximação entre os governos germânicos, que passaram a combater contra um adversário comum.\n\nAs forças francesas sofreram derrotas importantes, culminando no cerco de Sedan, em setembro de 1870, quando o imperador Napoleão III foi capturado. A derrota militar provocou a queda do Segundo Império Francês e a proclamação da Terceira República.\n\nA resistência francesa continuou por vários meses, mas o conflito terminou com a vitória alemã.\n\nEm 18 de janeiro de 1871, no Palácio de Versalhes, Guilherme I da Prússia foi proclamado imperador alemão. Nascia oficialmente o Império Alemão.\n\nA escolha de Versalhes possuía significado político evidente. O local era um dos símbolos da monarquia francesa, e a proclamação alemã em território francês representava a dimensão da derrota sofrida por Paris.\n\nA unificação alemã alterou profundamente o equilíbrio europeu. Pela primeira vez, uma grande potência industrial e militar surgia no centro do continente, reunindo numerosos Estados germânicos sob uma autoridade imperial.\n\nA nova Alemanha possuía uma população numerosa, recursos industriais em expansão, uma estrutura administrativa eficiente e um Exército que havia demonstrado grande capacidade operacional.\n\nA transformação do espaço alemão não significava apenas o surgimento de um novo Estado. Significava a reorganização de todo o sistema de poder europeu."
         },
         {
-          number: '10.3',
-          title: 'Hew Strachan e a dimensão internacional da guerra',
-          content: `Hew Strachan, em The First World War, examina a transformação de uma crise europeia em um conflito de dimensões globais.
-
-Sua abordagem evidencia a importância das estruturas militares, das relações internacionais e das transformações políticas que antecederam o conflito.`,
-        },
-        {
-          number: '10.4',
-          title: 'Margaret MacMillan e as decisões políticas',
-          content: `Em The War That Ended Peace, Margaret MacMillan investiga as relações entre as grandes potências, as rivalidades imperiais e as decisões de seus dirigentes.
-
-Sua análise destaca a importância das escolhas humanas e das condições políticas que permitiram que a crise de 1914 evoluísse para uma guerra geral.`,
-        },
-        {
-          number: '10.5',
-          title: 'Síntese historiográfica',
-          content: `A historiografia contemporânea não considera a Primeira Guerra Mundial um acontecimento inevitável.
-
-Existe amplo reconhecimento da importância das rivalidades internacionais, dos nacionalismos, das alianças, dos planos militares e das decisões políticas.
-
-Entretanto, permanecem divergências sobre o peso relativo de cada fator e sobre o grau de responsabilidade de cada governo.
-
-Uma interpretação historicamente consistente precisa considerar simultaneamente as estruturas internacionais e as decisões concretas dos dirigentes.`,
-        },
-      ],
+          "number": "3.",
+          "title": "A DERROTA FRANCESA E A QUESTÃO DA ALSÁCIA-LORENA",
+          "content": "A Guerra Franco-Prussiana deixou consequências que ultrapassaram a derrota militar francesa.\n\nPelo Tratado de Frankfurt, assinado em 10 de maio de 1871, a França cedeu à Alemanha a Alsácia e parte da Lorena, além de assumir uma indenização de guerra de cinco bilhões de francos.\n\nA anexação dos territórios tornou-se uma das principais fontes de ressentimento entre os dois países.\n\nA Alsácia-Lorena possuía uma história política e cultural complexa. Sua população não constituía um bloco homogêneo, e a identidade linguística e cultural da região não pode ser reduzida a uma oposição simples entre franceses e alemães. Ainda assim, a transferência territorial foi percebida na França como uma humilhação nacional.\n\nA perda territorial alimentou o revanchismo francês, movimento político e cultural que defendia a recuperação das regiões anexadas e a superação da derrota de 1870–1871.\n\nO revanchismo não significava que todos os governos franceses estivessem permanentemente dispostos a iniciar uma guerra contra a Alemanha. A política francesa também envolvia preocupações com a estabilidade interna, a consolidação republicana, a economia e a segurança internacional.\n\nEntretanto, a questão territorial permaneceu como um elemento permanente da relação franco-alemã.\n\nPara Berlim, a anexação deveria fortalecer a segurança alemã e impedir que a França recuperasse rapidamente sua capacidade de ameaça. Na prática, produziu um efeito contraditório: em vez de encerrar a rivalidade, tornou a reconciliação entre os dois países muito mais difícil.\n\nA Alemanha havia criado uma situação estratégica favorável, mas também havia produzido um adversário que procuraria, nos anos seguintes, superar seu isolamento diplomático."
+        }
+      ]
     },
+    {
+      "number": "II",
+      "title": "PARTE II — A DIPLOMACIA DE BISMARCK E A REORGANIZAÇÃO DAS ALIANÇAS",
+      "content": "",
+      "subsections": [
+        {
+          "number": "4.",
+          "title": "A ALEMANHA E O PROBLEMA DO ISOLAMENTO FRANCÊS",
+          "content": "Depois de 1871, Bismarck passou a enfrentar uma questão fundamental: como preservar a posição da Alemanha sem provocar uma coalizão internacional contra o novo império?\n\nO chanceler compreendia que a França, mesmo derrotada, continuava sendo uma grande potência. Sua população, economia, capacidade militar e posição geográfica permitiam que o país se recuperasse.\n\nO principal objetivo da política externa alemã passou a ser impedir que a França encontrasse aliados capazes de ameaçar a Alemanha em uma guerra futura.\n\nA preocupação era particularmente importante porque a Alemanha estava situada entre duas grandes potências: França, a oeste, e Rússia, a leste.\n\nUma guerra simultânea contra os dois países representaria um desafio estratégico extremamente perigoso.\n\nBismarck procurou, portanto, manter boas relações com a Rússia e a Áustria-Hungria, ao mesmo tempo que evitava comprometer a Alemanha em disputas que não fossem essenciais à sua segurança.\n\nA diplomacia bismarckiana não era simplesmente pacifista. Bismarck utilizava a ameaça de força, alianças e negociações reservadas para preservar os interesses alemães. Sua principal preocupação era impedir que uma guerra limitada se transformasse em uma coalizão continental contra Berlim.\n\nO sistema diplomático que construiu dependia de uma administração cuidadosa das rivalidades entre as grandes potências."
+        },
+        {
+          "number": "5.",
+          "title": "A LIGA DOS TRÊS IMPERADORES E AS CONTRADIÇÕES ENTRE RÚSSIA E ÁUSTRIA-HUNGRIA",
+          "content": "Em 1873, Alemanha, Áustria-Hungria e Rússia aproximaram-se por meio da Liga dos Três Imperadores.\n\nO entendimento reunia três monarquias conservadoras interessadas em preservar a ordem política europeia e conter movimentos revolucionários e republicanos.\n\nA aproximação, entretanto, possuía uma fragilidade fundamental: os interesses russos e austro-húngaros nos Bálcãs eram frequentemente incompatíveis.\n\nA Rússia procurava ampliar sua influência sobre os povos eslavos e ortodoxos da região, além de buscar maior liberdade de atuação no sudeste europeu. A Áustria-Hungria, por sua vez, temia que o crescimento da influência russa e do nacionalismo eslavo estimulasse movimentos separatistas dentro de seu próprio território.\n\nA rivalidade tornou-se especialmente grave durante a crise oriental da década de 1870.\n\nO enfraquecimento do Império Otomano provocou revoltas e conflitos nos Bálcãs. Em 1877, a Rússia entrou em guerra contra os otomanos, apoiada por uma combinação de interesses estratégicos, religiosos e políticos.\n\nA vitória russa foi consolidada pelo Tratado de San Stefano, em março de 1878, que previa uma reorganização territorial favorável à influência de São Petersburgo.\n\nA perspectiva de uma Bulgária muito ampliada, sob forte influência russa, provocou preocupação entre as demais potências, especialmente a Áustria-Hungria e a Grã-Bretanha.\n\nA possibilidade de uma expansão russa em direção ao Mediterrâneo ameaçava interesses estratégicos britânicos e austro-húngaros.\n\nA crise demonstrou que o equilíbrio balcânico poderia colocar em confronto potências que, formalmente, mantinham relações diplomáticas de cooperação."
+        },
+        {
+          "number": "6.",
+          "title": "O CONGRESSO DE BERLIM DE 1878",
+          "content": "Para evitar que a disputa entre Rússia, Áustria-Hungria e Grã-Bretanha evoluísse para uma guerra de maiores proporções, as potências reuniram-se no Congresso de Berlim, em junho e julho de 1878.\n\nBismarck desempenhou papel central nas negociações, apresentando-se como mediador dos interesses europeus.\n\nO congresso revisou o Tratado de San Stefano e reorganizou parte dos territórios balcânicos.\n\nA Bulgária foi reduzida em relação ao projeto inicialmente estabelecido pela Rússia. A Sérvia, Montenegro e Romênia tiveram sua independência reconhecida internacionalmente, enquanto a Áustria-Hungria recebeu autorização para ocupar e administrar a Bósnia-Herzegovina, embora a região permanecesse formalmente vinculada ao Império Otomano.\n\nA Grã-Bretanha obteve Chipre por meio de um acordo separado com os otomanos.\n\nO Congresso de Berlim evitou uma guerra imediata entre as grandes potências, mas não resolveu as disputas fundamentais da região.\n\nPara a Rússia, o resultado foi percebido como uma redução dos ganhos obtidos na guerra contra os otomanos. Para a Áustria-Hungria, a administração da Bósnia-Herzegovina ampliou sua influência balcânica, mas também colocou o império em contato mais direto com os movimentos nacionalistas eslavos.\n\nA Sérvia, embora reconhecida como independente, permaneceu insatisfeita com a distribuição territorial e continuou a alimentar ambições de expansão.\n\nO congresso foi um exemplo da capacidade diplomática europeia de administrar crises, mas também deixou problemas que se tornariam mais graves nas décadas seguintes."
+        },
+        {
+          "number": "7.",
+          "title": "A ALIANÇA DUAL DE 1879",
+          "content": "A crise oriental contribuiu para aproximar ainda mais Alemanha e Áustria-Hungria.\n\nEm 7 de outubro de 1879, os dois impérios assinaram a Aliança Dual.\n\nO acordo estabelecia uma cooperação defensiva, principalmente diante da possibilidade de uma agressão russa. Caso um dos dois países fosse atacado pela Rússia, o outro deveria prestar assistência militar. Em determinadas circunstâncias de agressão por outra potência, o tratado previa neutralidade ou apoio conforme as condições estabelecidas.\n\nA aliança representou uma mudança importante na política externa alemã.\n\nBismarck havia procurado manter relações com a Rússia, mas agora assumia um compromisso formal com a Áustria-Hungria.\n\nO acordo também fortaleceu a dependência estratégica de Viena em relação a Berlim. A monarquia dos Habsburgos passou a contar com a Alemanha como principal garantia contra uma eventual pressão russa.\n\nA partir de então, uma crise entre Áustria-Hungria e Rússia teria maior capacidade de envolver diretamente a Alemanha.\n\nEsse compromisso não significava que os dois países tivessem interesses idênticos. A Áustria-Hungria estava especialmente preocupada com os Bálcãs, enquanto a Alemanha procurava preservar o equilíbrio continental. Entretanto, a aliança aproximou seus destinos diplomáticos e militares."
+        },
+        {
+          "number": "8.",
+          "title": "A TRÍPLICE ALIANÇA DE 1882",
+          "content": "Em 1882, a Itália aproximou-se de Alemanha e Áustria-Hungria, formando a Tríplice Aliança.\n\nA adesão italiana estava relacionada à busca por maior segurança internacional e ao ressentimento provocado pela ocupação francesa da Tunísia, em 1881, território que também despertava interesse italiano.\n\nA Itália desejava ampliar sua influência no Mediterrâneo e no norte da África, mas ainda possuía divergências importantes com a Áustria-Hungria, especialmente em relação a territórios de população italiana sob domínio dos Habsburgos.\n\nO tratado estabeleceu obrigações defensivas entre os três países, mas não eliminou as diferenças de interesses.\n\nA aliança representava uma estrutura de cooperação estratégica, não uma união política permanente.\n\nA Itália permaneceria como o integrante mais instável do bloco. Sua relação com a Áustria-Hungria era marcada por disputas territoriais, e sua política externa procurava preservar liberdade de ação no Mediterrâneo.\n\nEssa contradição teria grande importância em 1914, quando a Itália não acompanhou imediatamente seus aliados na guerra."
+        },
+        {
+          "number": "9.",
+          "title": "O TRATADO DE RESSEGURO DE 1887",
+          "content": "Apesar da aproximação com a Áustria-Hungria, Bismarck sabia que uma ruptura com a Rússia seria extremamente perigosa.\n\nEm 1887, Alemanha e Rússia assinaram o Tratado de Resseguro, um acordo de neutralidade que procurava impedir que os dois países entrassem em guerra caso um deles enfrentasse uma terceira potência, respeitadas determinadas exceções, especialmente relacionadas a ataques contra a França ou a Áustria-Hungria.\n\nO tratado revelava a natureza complexa da diplomacia bismarckiana.\n\nA Alemanha mantinha uma aliança com a Áustria-Hungria e, simultaneamente, procurava preservar um entendimento com a Rússia. O objetivo era impedir que São Petersburgo se aproximasse da França.\n\nA diplomacia alemã tentava administrar interesses que, em determinados momentos, eram incompatíveis.\n\nO sistema dependia fortemente da habilidade pessoal de Bismarck e de sua capacidade de negociar com governos que possuíam objetivos distintos.\n\nQuando Bismarck deixou o governo, em 1890, essa arquitetura diplomática perdeu seu principal articulador.\n\nA não renovação do Tratado de Resseguro seria uma das decisões mais importantes da política externa alemã no período posterior."
+        }
+      ]
+    },
+    {
+      "number": "III",
+      "title": "PARTE III — A ALEMANHA DE GUILHERME II E A POLÍTICA MUNDIAL",
+      "content": "",
+      "subsections": [
+        {
+          "number": "10.",
+          "title": "A ASCENSÃO DE GUILHERME II E A SAÍDA DE BISMARCK",
+          "content": "Em 1888, Guilherme II assumiu o trono alemão. Seu reinado começou em um momento de crescimento industrial e de ampliação das ambições internacionais do Império.\n\nO novo imperador possuía uma personalidade política diferente daquela de Bismarck e desejava exercer influência mais direta sobre a condução do Estado.\n\nAs divergências entre os dois envolveram questões de política interna, relações com o movimento operário, orientação diplomática e controle da política externa.\n\nBismarck defendia uma política baseada na preservação cuidadosa do equilíbrio europeu. Guilherme II desejava uma Alemanha mais ativa e reconhecida como potência mundial.\n\nEm março de 1890, Bismarck deixou o cargo de chanceler.\n\nSua saída não provocou imediatamente uma ruptura completa com a política anterior, mas abriu espaço para uma orientação internacional mais ambiciosa.\n\nO governo alemão passou a dar maior importância à expansão colonial, à presença naval e à afirmação de influência fora da Europa.\n\nEssa orientação ficou conhecida como *Weltpolitik*."
+        },
+        {
+          "number": "11.",
+          "title": "A WELTPOLITIK E A AMBIÇÃO DE UMA POTÊNCIA GLOBAL",
+          "content": "A palavra *Weltpolitik* significa literalmente “política mundial”. O conceito passou a identificar a ambição alemã de ampliar sua posição internacional para além de sua condição de potência continental.\n\nA Alemanha havia se tornado uma das principais economias industriais do mundo. Sua produção de aço, carvão, produtos químicos, máquinas e equipamentos industriais crescia rapidamente.\n\nO desenvolvimento econômico fortaleceu setores empresariais, industriais e políticos que defendiam maior presença alemã no comércio mundial e na disputa por territórios coloniais.\n\nO crescimento industrial também alimentou a percepção de que o poder econômico deveria ser acompanhado por capacidade naval e influência diplomática.\n\nA política mundial alemã envolvia diferentes objetivos: ampliar o prestígio internacional, garantir mercados, obter posições estratégicas, fortalecer a presença colonial e assegurar que o país fosse reconhecido como uma potência de primeira grandeza.\n\nO problema não estava simplesmente na existência de ambições alemãs. Outras potências também defendiam seus impérios e interesses internacionais.\n\nA dificuldade estava na maneira como essas ambições foram conduzidas e na reação que provocaram.\n\nA Alemanha procurava ampliar sua posição em um sistema internacional no qual a Grã-Bretanha já possuía uma vasta rede imperial e uma Marinha dominante. A França também mantinha um império colonial extenso, enquanto a Rússia buscava expandir sua influência na Ásia e nos Bálcãs.\n\nA Weltpolitik contribuiu para tornar a Alemanha mais visível e mais competitiva no cenário internacional, mas também aumentou a desconfiança de países que antes poderiam ter mantido relações mais cooperativas com Berlim."
+        },
+        {
+          "number": "12.",
+          "title": "A POLÍTICA COLONIAL ALEMÃ",
+          "content": "A Alemanha iniciou sua expansão colonial principalmente na década de 1880, ainda durante o governo de Bismarck, mas a política colonial ganhou maior importância simbólica e estratégica no período de Guilherme II.\n\nO Império Alemão estabeleceu possessões na África, incluindo territórios que posteriormente seriam conhecidos como Togo, Camarões, África Oriental Alemã e África do Sudoeste Alemã. Na Ásia e no Pacífico, adquiriu territórios e posições insulares, além de obter direitos de presença na China, especialmente em Qingdao, na região de Jiaozhou.\n\nEssas possessões eram menores do que os impérios coloniais britânico e francês, mas possuíam importância econômica, diplomática e simbólica.\n\nA expansão colonial alemã também esteve associada ao nacionalismo imperialista. Setores da opinião pública defendiam que uma potência industrial e populacional como a Alemanha não deveria permanecer em posição secundária na distribuição dos territórios ultramarinos.\n\nOrganizações nacionalistas e associações coloniais pressionavam por uma política externa mais agressiva.\n\nEntretanto, é importante compreender que o imperialismo não foi apenas uma competição entre bandeiras europeias. A expansão colonial envolveu conquista militar, expropriação de terras, imposição de administrações estrangeiras, exploração econômica e violência contra as populações locais.\n\nNa África, as potências europeias dividiram territórios sem respeitar as estruturas políticas, sociais e culturais dos povos que os habitavam.\n\nA expansão imperialista produziu consequências profundas para as sociedades colonizadas e contribuiu para a formação de hierarquias raciais e políticas que sustentavam o domínio europeu.\n\nPara as potências metropolitanas, as colônias representavam recursos, prestígio e posições estratégicas. Para os povos submetidos, frequentemente significavam perda de autonomia, exploração e resistência."
+        },
+        {
+          "number": "13.",
+          "title": "O IMPERIALISMO COMO FATOR DE COMPETIÇÃO INTERNACIONAL",
+          "content": "A expansão colonial intensificou-se durante a segunda metade do século XIX, em um processo conhecido como Novo Imperialismo.\n\nA industrialização criou novas demandas por matérias-primas e mercados, embora não seja correto explicar toda a expansão colonial exclusivamente por interesses econômicos.\n\nO imperialismo também envolvia prestígio nacional, rivalidade estratégica, controle de rotas marítimas, competição entre governos e ideologias que justificavam a dominação europeia.\n\nA África tornou-se o principal espaço de expansão territorial das potências europeias. A Conferência de Berlim, realizada entre 1884 e 1885, estabeleceu princípios diplomáticos para a ocupação e reivindicação de territórios africanos pelas potências participantes.\n\nA conferência não foi uma divisão formal de todo o continente em uma única reunião, mas contribuiu para organizar as regras internacionais da expansão colonial. O princípio da ocupação efetiva passou a ter importância na legitimação das reivindicações territoriais.\n\nA corrida colonial produziu disputas entre França, Grã-Bretanha, Alemanha, Bélgica, Portugal e outras potências.\n\nA Grã-Bretanha procurava preservar suas rotas comerciais e posições estratégicas, enquanto a França ampliava seu império africano e asiático. A Alemanha, que havia chegado mais tarde à competição colonial, procurava garantir territórios e prestígio.\n\nApesar das tensões, as rivalidades imperiais não conduziram automaticamente a uma guerra geral. Em diversas ocasiões, as potências preferiram negociar, realizar acordos e estabelecer compensações territoriais.\n\nO imperialismo foi, portanto, uma fonte importante de rivalidade, mas também um campo no qual a diplomacia europeia conseguiu administrar conflitos durante décadas.\n\nA importância das disputas coloniais para a origem da Primeira Guerra Mundial deve ser compreendida em conjunto com os fatores europeus, e não como uma explicação isolada."
+        }
+      ]
+    },
+    {
+      "number": "IV",
+      "title": "PARTE IV — AS CRISES IMPERIALISTAS E A APROXIMAÇÃO ENTRE FRANÇA E GRÃ-BRETANHA",
+      "content": "",
+      "subsections": [
+        {
+          "number": "14.",
+          "title": "A PRIMEIRA CRISE DO MARROCOS (1905–1906)",
+          "content": "O Marrocos tornou-se um dos principais pontos de tensão entre França e Alemanha no início do século XX.\n\nA França vinha ampliando sua influência política e econômica sobre o país, que ainda mantinha formalmente sua independência. A posição francesa preocupava a Alemanha, que temia a consolidação de um novo domínio colonial sem participação alemã.\n\nEm março de 1905, Guilherme II realizou uma visita a Tânger, no Marrocos. Durante a visita, manifestou apoio à independência marroquina e defendeu que a questão fosse discutida internacionalmente.\n\nA iniciativa alemã procurava questionar a posição francesa e testar a solidez da aproximação entre Paris e Londres.\n\nO governo alemão esperava que a Grã-Bretanha não apoiasse a França de maneira decisiva e que a pressão diplomática obrigasse Paris a recuar.\n\nA crise foi encaminhada à Conferência de Algeciras, realizada em 1906.\n\nAs negociações reconheceram formalmente a independência do sultão marroquino, mas concederam à França e à Espanha posições importantes na organização policial e econômica do país.\n\nA Alemanha não conseguiu alcançar seus principais objetivos.\n\nO episódio teve consequências diplomáticas significativas. A França percebeu que poderia contar com o apoio britânico, enquanto a Alemanha concluiu que sua tentativa de dividir as potências da Entente havia fracassado.\n\nA crise também demonstrou que a diplomacia alemã poderia produzir o efeito contrário ao desejado: em vez de enfraquecer a aproximação franco-britânica, contribuiu para fortalecê-la."
+        },
+        {
+          "number": "15.",
+          "title": "A ENTENTE CORDIALE DE 1904",
+          "content": "A aproximação entre França e Grã-Bretanha não surgiu inicialmente como uma aliança militar contra a Alemanha.\n\nDurante grande parte do século XIX, os dois países haviam disputado posições coloniais e mantido divergências estratégicas em diferentes regiões do mundo.\n\nNo início do século XX, entretanto, ambos perceberam que a manutenção de conflitos coloniais poderia ser prejudicial aos seus interesses.\n\nEm 8 de abril de 1904, França e Grã-Bretanha assinaram a Entente Cordiale.\n\nO acordo solucionou importantes disputas coloniais, especialmente relacionadas ao Egito e ao Marrocos.\n\nA França reconheceu a posição britânica no Egito, enquanto a Grã-Bretanha aceitou a influência francesa no Marrocos, respeitados os compromissos internacionais estabelecidos.\n\nA Entente Cordiale não constituiu, originalmente, uma aliança militar formal. Seu principal objetivo era resolver divergências coloniais e criar condições para uma relação diplomática mais cooperativa.\n\nEntretanto, o entendimento modificou os cálculos estratégicos europeus.\n\nA França deixou de enfrentar a possibilidade de uma crise colonial simultânea com a Grã-Bretanha e a Alemanha. Londres, por sua vez, passou a considerar a estabilidade das relações com Paris um elemento importante para a segurança europeia.\n\nA aproximação não eliminou todas as divergências entre os dois países, mas criou uma base política que seria aprofundada nos anos seguintes."
+        },
+        {
+          "number": "16.",
+          "title": "A SEGUNDA CRISE DO MARROCOS (1911)",
+          "content": "Em 1911, uma nova crise colocou Alemanha e França em confronto diplomático.\n\nA instabilidade política no Marrocos levou a França a enviar tropas para diferentes regiões do país, alegando a necessidade de proteger cidadãos e restaurar a ordem.\n\nA Alemanha interpretou a presença francesa como uma expansão de sua influência e decidiu enviar a canhoneira Panther ao porto de Agadir, em julho de 1911.\n\nO episódio ficou conhecido como Crise de Agadir.\n\nA presença do navio alemão provocou preocupação na França e na Grã-Bretanha. O governo britânico temia que a Alemanha estivesse tentando obter uma posição estratégica na costa atlântica africana.\n\nA crise foi resolvida por meio de negociações. A Alemanha reconheceu a posição francesa no Marrocos e recebeu compensações territoriais na África Equatorial Francesa, ampliando parte de suas possessões no território que ficou conhecido como Neukamerun.\n\nA França estabeleceu posteriormente seu protetorado sobre o Marrocos, em 1912.\n\nEmbora a crise tenha terminado sem guerra, suas consequências diplomáticas foram negativas para a Alemanha.\n\nA Grã-Bretanha interpretou a iniciativa alemã como uma demonstração de que Berlim estava disposta a utilizar pressão militar para modificar acordos internacionais. A França, por sua vez, percebeu que a segurança de suas posições coloniais dependia de uma cooperação mais estreita com Londres.\n\nAs crises marroquinas demonstraram que a competição imperialista estava conectada ao equilíbrio europeu. Uma disputa colonial podia produzir consequências estratégicas muito além do território em questão."
+        }
+      ]
+    },
+    {
+      "number": "V",
+      "title": "PARTE V — A CORRIDA NAVAL ANGLO-ALEMÃ",
+      "content": "",
+      "subsections": [
+        {
+          "number": "17.",
+          "title": "O PODER MARÍTIMO E A SEGURANÇA DO IMPÉRIO BRITÂNICO",
+          "content": "A Grã-Bretanha era uma potência cuja segurança dependia profundamente do controle dos mares.\n\nSeu império se estendia por diferentes continentes e dependia de rotas marítimas para transportar mercadorias, tropas, matérias-primas e recursos administrativos.\n\nA Marinha Real Britânica era o principal instrumento de proteção desse sistema.\n\nA superioridade naval permitia à Grã-Bretanha defender suas ilhas, proteger suas colônias, controlar rotas comerciais e dificultar a projeção de poder de adversários.\n\nA tradição estratégica britânica sustentava que a Marinha deveria permanecer suficientemente forte para enfrentar as principais forças navais rivais.\n\nEssa preocupação tornou-se mais importante com o crescimento da Marinha Imperial Alemã."
+        },
+        {
+          "number": "18.",
+          "title": "TIRPITZ E A CONSTRUÇÃO DA MARINHA ALEMÃ",
+          "content": "O almirante Alfred von Tirpitz foi uma das figuras centrais da política naval alemã.\n\nTirpitz defendia que a Alemanha precisava construir uma frota capaz de ameaçar a superioridade britânica. Sua estratégia estava associada à chamada teoria do risco: uma Marinha alemã suficientemente poderosa poderia tornar qualquer guerra contra a Alemanha excessivamente custosa para a Grã-Bretanha.\n\nA ideia era que Londres, diante do risco de perder parte de sua frota, preferiria evitar uma confrontação direta e reconheceria a Alemanha como potência naval.\n\nAs Leis Navais de 1898 e 1900 estabeleceram programas de expansão da frota alemã.\n\nA política naval ganhou apoio de setores nacionalistas, industriais e militares. A construção de navios de guerra estimulava a indústria siderúrgica, os estaleiros e diferentes segmentos da economia.\n\nEntretanto, o programa naval também exigia enormes investimentos financeiros.\n\nA Alemanha procurava construir uma frota de alto custo em um momento no qual a Grã-Bretanha já possuía uma estrutura naval mundial consolidada.\n\nA competição naval não era apenas uma disputa pelo número de navios. Envolvia capacidade industrial, tecnologia, treinamento, logística, bases navais e planejamento estratégico."
+        },
+        {
+          "number": "19.",
+          "title": "O HMS DREADNOUGHT E A REVOLUÇÃO TECNOLÓGICA NAVAL",
+          "content": "Em 1906, a Grã-Bretanha lançou o HMS Dreadnought, um encouraçado que modificou profundamente os padrões da guerra naval.\n\nA embarcação possuía uma bateria principal composta por canhões de grande calibre, além de propulsão por turbinas a vapor, o que lhe proporcionava maior velocidade em comparação com muitos navios anteriores.\n\nA introdução do Dreadnought tornou obsoletas diversas classes de encouraçados e inaugurou uma nova fase da competição naval.\n\nO desenvolvimento tecnológico teve um efeito paradoxal.\n\nA Grã-Bretanha possuía uma vantagem inicial por ter lançado o novo modelo, mas a inovação também permitiu que outras potências construíssem frotas modernas sem precisar competir diretamente com todas as classes antigas de navios britânicos.\n\nA Alemanha intensificou seus próprios programas de construção naval, enquanto a Grã-Bretanha ampliava a produção de novos encouraçados.\n\nO resultado foi uma corrida tecnológica e financeira.\n\nA competição tornou-se um dos principais símbolos da rivalidade anglo-alemã, embora não tenha sido a única causa da deterioração das relações entre os dois países.\n\nA Grã-Bretanha também observava com preocupação o crescimento econômico alemão, sua política externa e sua influência sobre a Europa Central.\n\nPara Berlim, a expansão naval era uma demonstração de poder e uma tentativa de conquistar maior autonomia estratégica.\n\nA política, entretanto, não produziu o resultado esperado. Em vez de afastar a Grã-Bretanha da França e da Rússia, contribuiu para aproximá-la diplomaticamente de ambas."
+        },
+        {
+          "number": "20.",
+          "title": "A RIVALIDADE NAVAL E OS LIMITES DA POLÍTICA ALEMÃ",
+          "content": "A construção naval alemã representava um desafio à posição britânica, mas também criava dificuldades para a própria Alemanha.\n\nO país precisava financiar simultaneamente um Exército terrestre de grande dimensão e uma Marinha capaz de competir com a Royal Navy.\n\nA concentração de recursos na frota naval limitava investimentos em outras áreas e criava tensões entre as prioridades militares.\n\nAlém disso, a geografia favorecia a Grã-Bretanha. A Alemanha possuía acesso ao Mar do Norte e ao Báltico, mas sua frota principal operava relativamente próxima das bases britânicas.\n\nA Marinha Real podia utilizar sua posição geográfica e sua rede de bases para exercer pressão sobre os navios alemães.\n\nA competição naval, portanto, não se desenvolveu em condições iguais.\n\nEm 1914, a Grã-Bretanha ainda mantinha uma superioridade naval global, enquanto a Alemanha possuía uma frota moderna e poderosa, mas concentrada principalmente em águas europeias.\n\nA corrida naval contribuiu para a deterioração das relações políticas, mas não tornou a guerra inevitável. Sua importância está em ter reforçado a percepção britânica de que a Alemanha poderia se tornar um adversário estratégico de longo prazo."
+        }
+      ]
+    },
+    {
+      "number": "VI",
+      "title": "PARTE VI — A FORMAÇÃO DOS BLOCOS DIPLOMÁTICOS",
+      "content": "",
+      "subsections": [
+        {
+          "number": "21.",
+          "title": "O FIM DO ENTENDIMENTO ENTRE ALEMANHA E RÚSSIA",
+          "content": "A saída de Bismarck, em 1890, alterou profundamente a política externa alemã.\n\nO novo governo decidiu não renovar o Tratado de Resseguro com a Rússia, encerrando um dos principais mecanismos que haviam impedido a aproximação entre São Petersburgo e Paris.\n\nA decisão estava relacionada a uma mudança de orientação diplomática e à dificuldade de conciliar o acordo com a aliança austro-alemã.\n\nA Rússia interpretou o encerramento do tratado como sinal de que a Alemanha não pretendia mais preservar o mesmo nível de entendimento bilateral.\n\nO país precisava, portanto, procurar novos parceiros diplomáticos.\n\nA França, que permanecia isolada desde a derrota de 1871, encontrou uma oportunidade para construir uma relação estratégica com São Petersburgo."
+        },
+        {
+          "number": "22.",
+          "title": "A ALIANÇA FRANCO-RUSSA (1891–1894)",
+          "content": "A aproximação entre França e Rússia desenvolveu-se gradualmente.\n\nEm 1891, os dois países estabeleceram um entendimento político. Em 1892, foi elaborada uma convenção militar, posteriormente formalizada e ratificada em 1893–1894.\n\nA aliança previa cooperação militar em determinadas circunstâncias de agressão por parte das potências da Tríplice Aliança.\n\nA aproximação tinha importância estratégica para os dois países.\n\nA França desejava impedir que a Alemanha pudesse concentrar todas as suas forças contra o território francês sem enfrentar uma ameaça no leste.\n\nA Rússia, por sua vez, precisava de financiamento e investimentos estrangeiros para desenvolver sua economia e modernizar sua infraestrutura.\n\nOs capitais franceses contribuíram para o desenvolvimento ferroviário e industrial russo, fortalecendo a relação entre os dois Estados.\n\nA aliança modificou o equilíbrio continental.\n\nA Alemanha passou a considerar a possibilidade de enfrentar uma guerra em duas frentes: contra a França no oeste e contra a Rússia no leste.\n\nEssa preocupação influenciaria profundamente o planejamento militar alemão nas décadas seguintes."
+        },
+        {
+          "number": "23.",
+          "title": "A CONVENÇÃO ANGLO-RUSSA DE 1907",
+          "content": "Durante o século XIX, Grã-Bretanha e Rússia haviam disputado influência na Ásia Central.\n\nA competição ficou conhecida como Grande Jogo e envolveu interesses estratégicos relacionados à Pérsia, ao Afeganistão, ao Tibete e à segurança das fronteiras do Império Britânico na Índia.\n\nAs divergências produziram crises diplomáticas e alimentaram receios de uma expansão russa em direção às áreas de interesse britânico.\n\nNo início do século XX, entretanto, os dois países passaram a perceber que a manutenção dessas disputas poderia ser prejudicial diante das mudanças no equilíbrio europeu.\n\nEm 31 de agosto de 1907, Grã-Bretanha e Rússia assinaram uma convenção que estabeleceu entendimentos sobre a Pérsia, o Afeganistão e o Tibete.\n\nO acordo reduziu parte das tensões na Ásia Central e abriu espaço para uma aproximação diplomática mais ampla.\n\nCom a aliança franco-russa e a Entente Cordiale, a convenção anglo-russa completou a estrutura diplomática que ficaria conhecida como Tríplice Entente."
+        },
+        {
+          "number": "24.",
+          "title": "A TRÍPLICE ENTENTE E A TRÍPLICE ALIANÇA",
+          "content": "No início do século XX, a Europa passou a apresentar dois grandes agrupamentos diplomáticos.\n\nDe um lado estava a Tríplice Aliança, formada por Alemanha, Áustria-Hungria e Itália.\n\nDo outro, a aproximação entre França, Rússia e Grã-Bretanha, conhecida como Tríplice Entente.\n\nEntretanto, os dois blocos não possuíam a mesma natureza jurídica.\n\nA Tríplice Aliança era sustentada por tratados militares formais, embora a Itália mantivesse interesses próprios e divergências com a Áustria-Hungria.\n\nA Tríplice Entente, por sua vez, era uma combinação de acordos e entendimentos diplomáticos de natureza diferente. A Entente Cordiale e a convenção anglo-russa não constituíam, por si mesmas, uma obrigação automática de participação britânica em qualquer guerra iniciada por França ou Rússia.\n\nA estrutura europeia, portanto, não era composta por dois blocos militares perfeitamente rígidos.\n\nOs governos mantinham liberdade de ação, interesses nacionais e diferentes interpretações sobre suas obrigações.\n\nAinda assim, a aproximação entre as potências criou expectativas de apoio mútuo. Uma crise envolvendo um dos integrantes poderia afetar a posição dos demais e provocar uma escalada internacional.\n\nO sistema de alianças não tornou a guerra inevitável, mas aumentou o número de Estados potencialmente envolvidos em uma crise."
+        }
+      ]
+    },
+    {
+      "number": "VII",
+      "title": "PARTE VII — NACIONALISMO, IMPÉRIOS MULTINACIONAIS E A QUESTÃO DOS BÁLCÃS",
+      "content": "",
+      "subsections": [
+        {
+          "number": "25.",
+          "title": "O NACIONALISMO COMO FORÇA DE TRANSFORMAÇÃO POLÍTICA",
+          "content": "Durante o século XIX, o nacionalismo tornou-se uma das forças mais importantes da política europeia.\n\nO princípio de que uma comunidade definida por língua, cultura, história ou identidade comum deveria possuir uma organização política própria influenciou movimentos de unificação e independência.\n\nO nacionalismo teve papel fundamental na formação da Itália e da Alemanha, mas também contribuiu para a contestação de impérios multinacionais.\n\nA Europa Central e Oriental era marcada pela presença de grandes estruturas imperiais que governavam povos de diferentes línguas e tradições.\n\nO Império Austro-Húngaro reunia alemães, húngaros, tchecos, eslovacos, poloneses, rutenos, croatas, sérvios, eslovenos, romenos e italianos, entre outros grupos.\n\nO Império Russo também governava uma população extremamente diversa, incluindo poloneses, finlandeses, bálticos, ucranianos e povos do Cáucaso e da Ásia Central.\n\nO Império Otomano, por sua vez, reunia populações turcas, árabes, gregas, armênias, albanesas, búlgaras, sérvias e outras comunidades.\n\nO crescimento dos movimentos nacionalistas criava desafios à autoridade central desses impérios.\n\nEm determinadas regiões, o nacionalismo assumia caráter cultural e constitucional. Em outras, transformava-se em movimento separatista, reivindicação territorial ou projeto de unificação com Estados vizinhos.\n\nO problema era especialmente grave quando as fronteiras políticas não coincidiam com as identidades nacionais.\n\nUma comunidade podia estar dividida entre diferentes Estados, enquanto um mesmo império podia reunir diversos povos com projetos políticos incompatíveis.\n\nA questão nacional tornou-se, assim, uma das principais fontes de instabilidade do continente."
+        },
+        {
+          "number": "26.",
+          "title": "A ÁUSTRIA-HUNGRIA E A FRAGILIDADE DA MONARQUIA DOS HABSBURGOS",
+          "content": "O Império Austro-Húngaro era uma das estruturas políticas mais complexas da Europa.\n\nApós o Compromisso de 1867, conhecido como *Ausgleich*, a monarquia foi reorganizada em uma estrutura dual. A Áustria e a Hungria passaram a possuir governos e parlamentos próprios, mantendo um mesmo monarca e instituições comuns para assuntos como política externa, Exército e determinadas questões financeiras.\n\nA reorganização fortaleceu a posição política das elites alemãs austríacas e magiares húngaras, mas não resolveu as reivindicações de outros povos.\n\nTchecos, eslovacos, croatas, sérvios, romenos, eslovenos e outras comunidades continuavam a reivindicar maior autonomia ou reconhecimento político.\n\nA monarquia enfrentava, portanto, um problema estrutural: precisava preservar a unidade de um Estado multinacional em um período no qual o nacionalismo ganhava força.\n\nA expansão do nacionalismo sérvio preocupava particularmente Viena.\n\nA Sérvia defendia a união de diferentes comunidades eslavas meridionais em uma estrutura política mais ampla. Parte dessas populações vivia dentro dos territórios austro-húngaros.\n\nPara os dirigentes de Viena, o fortalecimento sérvio poderia estimular movimentos separatistas e enfraquecer a autoridade imperial.\n\nA questão sérvia deixou de ser percebida apenas como um problema de política externa. Passou a ser interpretada como uma ameaça à estabilidade interna da monarquia."
+        },
+        {
+          "number": "27.",
+          "title": "O PAN-ESLAVISMO E OS INTERESSES RUSSOS",
+          "content": "O pan-eslavismo era uma corrente política e cultural que defendia a aproximação ou solidariedade entre os povos eslavos.\n\nA Rússia, por sua dimensão e posição internacional, passou a ser considerada por diferentes movimentos eslavos como uma possível protetora.\n\nEntretanto, o pan-eslavismo não era uma política uniforme nem significava que todos os povos eslavos desejassem subordinar-se a São Petersburgo.\n\nHavia diferenças religiosas, culturais, linguísticas e políticas entre os grupos da região.\n\nA política russa nos Bálcãs combinava solidariedade eslava, influência religiosa ortodoxa e interesses estratégicos.\n\nA Rússia desejava preservar sua presença no sudeste europeu e impedir que a Áustria-Hungria ampliasse excessivamente seu poder na região.\n\nA Sérvia tornou-se um dos principais parceiros dessa política.\n\nA relação entre Rússia e Sérvia possuía importância estratégica, mas também estava sujeita aos cálculos do governo russo. São Petersburgo não desejava necessariamente uma guerra geral por qualquer conflito envolvendo Belgrado.\n\nA dificuldade estava em que uma derrota sérvia poderia representar uma perda significativa de prestígio e influência russa."
+        },
+        {
+          "number": "28.",
+          "title": "O DECLÍNIO OTOMANO E A QUESTÃO ORIENTAL",
+          "content": "O Império Otomano havia sido uma das principais potências do mundo durante séculos, mas enfrentava dificuldades políticas, administrativas, econômicas e militares ao longo do século XIX.\n\nA perda de territórios, as intervenções estrangeiras, os movimentos nacionalistas e as dificuldades de modernização enfraqueceram progressivamente a autoridade otomana sobre suas possessões europeias.\n\nA chamada Questão Oriental correspondia ao conjunto de problemas diplomáticos e estratégicos provocados pelo enfraquecimento do Império Otomano e pela disputa sobre o futuro de seus territórios.\n\nA Rússia procurava ampliar sua influência nos Bálcãs e no acesso aos estreitos que ligavam o Mar Negro ao Mediterrâneo.\n\nA Áustria-Hungria desejava impedir que a Rússia dominasse a região e procurava ampliar sua própria presença territorial.\n\nA Grã-Bretanha buscava preservar as rotas estratégicas que conectavam o Mediterrâneo, o Oriente Médio e a Índia.\n\nA França também possuía interesses econômicos e diplomáticos no Mediterrâneo oriental.\n\nO declínio otomano não produziu apenas oportunidades de expansão. Criou também um ambiente no qual diferentes nacionalismos e projetos territoriais entravam em conflito.\n\nOs Bálcãs tornaram-se o espaço mais sensível dessa disputa."
+        },
+        {
+          "number": "29.",
+          "title": "A ANEXAÇÃO DA BÓSNIA-HERZEGOVINA EM 1908",
+          "content": "Em 1878, o Congresso de Berlim havia autorizado a Áustria-Hungria a ocupar e administrar a Bósnia-Herzegovina, embora o território permanecesse formalmente sob soberania otomana.\n\nDurante três décadas, a monarquia dos Habsburgos exerceu controle administrativo sobre a região.\n\nEm 1908, a Revolução dos Jovens Turcos no Império Otomano criou uma situação política nova. O movimento procurava reorganizar o Estado otomano e restaurar a Constituição, o que levou Viena a temer mudanças na situação jurídica da Bósnia-Herzegovina.\n\nA Áustria-Hungria decidiu então anexar formalmente o território.\n\nA medida provocou uma grave crise diplomática.\n\nA Sérvia considerava a Bósnia-Herzegovina uma região de importância nacional e desejava ampliar sua influência sobre os eslavos meridionais.\n\nA Rússia, que se apresentava como protetora de interesses eslavos e ortodoxos, também se opôs à anexação.\n\nA Alemanha apoiou firmemente a Áustria-Hungria, pressionando a Rússia a aceitar a nova situação.\n\nDiante da falta de preparação militar e da possibilidade de enfrentar uma guerra contra Alemanha e Áustria-Hungria, São Petersburgo recuou.\n\nA Sérvia também foi obrigada a aceitar a anexação.\n\nA crise terminou sem guerra, mas suas consequências foram profundas.\n\nA Rússia sentiu-se humilhada e procurou recuperar sua capacidade militar e diplomática. A Sérvia fortaleceu seu ressentimento contra Viena. A Áustria-Hungria tornou-se ainda mais dependente do apoio alemão.\n\nA anexação também demonstrou que uma crise balcânica poderia provocar uma confrontação direta entre as grandes potências."
+        },
+        {
+          "number": "30.",
+          "title": "A GUERRA COMERCIAL ENTRE ÁUSTRIA-HUNGRIA E SÉRVIA",
+          "content": "A rivalidade austro-sérvia não se limitava à questão territorial.\n\nDurante grande parte do século XIX, a economia sérvia dependia consideravelmente do comércio com a Áustria-Hungria, especialmente para a exportação de produtos agrícolas e pecuários.\n\nA partir do início do século XX, o governo sérvio procurou reduzir essa dependência e ampliar suas relações comerciais com outros países.\n\nEm 1906, a Áustria-Hungria impôs restrições às importações sérvias de determinados produtos, especialmente animais e produtos agrícolas.\n\nO conflito comercial ficou conhecido como Guerra dos Porcos.\n\nO episódio recebeu esse nome porque a exportação de suínos era uma das atividades importantes da economia sérvia.\n\nA disputa comercial provocou prejuízos imediatos, mas também estimulou Belgrado a procurar novos mercados e reduzir sua dependência econômica em relação a Viena.\n\nA Sérvia ampliou seus vínculos comerciais com a França e outros países.\n\nA crise econômica, portanto, contribuiu para uma transformação política. A tentativa austro-húngara de pressionar a Sérvia acabou estimulando sua autonomia econômica e aproximando-a de parceiros que poderiam oferecer apoio diplomático.\n\nA rivalidade entre os dois países passou a envolver comércio, território, nacionalismo e segurança estratégica."
+        },
+        {
+          "number": "31.",
+          "title": "AS GUERRAS BALCÂNICAS DE 1912 E 1913",
+          "content": "A situação nos Bálcãs deteriorou-se ainda mais no início da década de 1910.\n\nO Império Otomano continuava enfraquecido, enquanto os Estados balcânicos desejavam ampliar seus territórios.\n\nEm 1912, Sérvia, Bulgária, Grécia e Montenegro formaram a Liga Balcânica, uma coalizão destinada a combater o Império Otomano.\n\nA Primeira Guerra Balcânica começou em outubro de 1912.\n\nAs forças aliadas obtiveram vitórias importantes e conquistaram grande parte dos territórios otomanos na Europa. O avanço militar provocou a retirada otomana de extensas áreas e alterou profundamente o mapa político da região.\n\nO resultado, entretanto, criou uma nova disputa: como dividir os territórios conquistados?\n\nA Sérvia desejava ampliar sua presença na região e obter acesso ao Adriático, mas a Áustria-Hungria opôs-se à criação de uma posição sérvia no litoral.\n\nCom apoio de outras potências, foi criado o Estado da Albânia em 1912–1913, bloqueando a expansão sérvia até o Adriático.\n\nA decisão provocou grande insatisfação em Belgrado.\n\nA Bulgária, por sua vez, considerava que havia recebido uma parcela insuficiente dos territórios conquistados.\n\nEm junho de 1913, a Bulgária atacou antigos aliados, desencadeando a Segunda Guerra Balcânica.\n\nSérvia, Grécia, Romênia e Montenegro combateram contra os búlgaros, enquanto o Império Otomano também aproveitou a situação para recuperar parte dos territórios perdidos.\n\nA Bulgária foi derrotada e obrigada a aceitar uma nova distribuição territorial.\n\nA Sérvia saiu fortalecida, ampliando sua área e sua população.\n\nA vitória sérvia intensificou a preocupação austro-húngara. Para Viena, o fortalecimento de Belgrado representava um perigo crescente, especialmente porque o nacionalismo sérvio poderia estimular movimentos semelhantes entre os povos eslavos do império.\n\nAs Guerras Balcânicas demonstraram que a região já estava submetida a uma dinâmica de guerra e reorganização territorial antes de 1914.\n\nPara os habitantes dos Bálcãs, a Primeira Guerra Mundial não começou simplesmente em agosto de 1914. A região havia experimentado conflitos sucessivos, deslocamentos populacionais, violência e mudanças de fronteira durante anos.\n\nAs guerras de 1912 e 1913 foram, portanto, uma das principais etapas da crise que precedeu o conflito mundial."
+        }
+      ]
+    },
+    {
+      "number": "VIII",
+      "title": "PARTE VIII — A INDUSTRIALIZAÇÃO, A CORRIDA ARMAMENTISTA E A TRANSFORMAÇÃO DA GUERRA",
+      "content": "",
+      "subsections": [
+        {
+          "number": "32.",
+          "title": "A SEGUNDA REVOLUÇÃO INDUSTRIAL E O PODER DOS ESTADOS",
+          "content": "A Europa que se preparava para a guerra em 1914 era profundamente industrializada.\n\nA Segunda Revolução Industrial havia ampliado a produção de aço, produtos químicos, máquinas, eletricidade e equipamentos de transporte.\n\nA industrialização não transformou apenas a economia. Também modificou a capacidade militar dos Estados.\n\nA produção em larga escala permitia fabricar armas, munições, locomotivas, navios, explosivos e equipamentos em quantidades muito superiores às disponíveis em guerras anteriores.\n\nA indústria química desenvolveu novos explosivos, propelentes, fertilizantes e materiais que poderiam ser utilizados tanto na economia civil quanto na produção militar.\n\nA siderurgia permitiu construir canhões mais resistentes, navios encouraçados e estruturas ferroviárias capazes de transportar grandes cargas.\n\nA eletricidade e as telecomunicações ampliaram as possibilidades de comunicação e organização administrativa.\n\nO poder militar passou a depender cada vez mais da capacidade industrial de uma sociedade.\n\nUm país podia possuir um Exército numeroso, mas sua capacidade de sustentar uma guerra prolongada dependeria de sua indústria, de seus transportes, de suas reservas financeiras e de sua organização administrativa.\n\nA guerra moderna estava se tornando uma atividade que exigia a mobilização de toda a estrutura econômica do Estado."
+        },
+        {
+          "number": "33.",
+          "title": "O CRESCIMENTO DOS EXÉRCITOS E O SERVIÇO MILITAR OBRIGATÓRIO",
+          "content": "Durante o século XIX, as principais potências europeias desenvolveram sistemas de recrutamento militar baseados no serviço obrigatório.\n\nA Prússia havia demonstrado a eficiência de um sistema de conscrição associado a reservas organizadas e a uma estrutura profissional de oficiais.\n\nOutros países adotaram modelos semelhantes, adaptados às suas condições políticas e sociais.\n\nO sistema permitia manter um Exército permanente relativamente limitado e, em caso de guerra, mobilizar grandes contingentes de reservistas.\n\nA Alemanha, a França, a Rússia e a Áustria-Hungria desenvolveram estruturas de recrutamento capazes de incorporar milhões de homens em períodos de mobilização.\n\nO crescimento dos efetivos militares modificou a escala dos conflitos.\n\nA guerra deixou de ser uma atividade conduzida exclusivamente por pequenos exércitos profissionais. Passou a depender da mobilização de parcelas expressivas da população masculina adulta.\n\nO serviço militar também possuía uma dimensão política. Para muitos governos, o Exército era um instrumento de integração nacional, disciplina social e formação de lealdade ao Estado.\n\nEntretanto, o aumento dos efetivos militares não significava que todos os soldados possuíssem o mesmo treinamento ou a mesma preparação.\n\nOs exércitos mantinham diferenças de equipamento, organização, doutrina e capacidade logística."
+        },
+        {
+          "number": "34.",
+          "title": "A FERROVIA E A MOBILIZAÇÃO MILITAR",
+          "content": "A expansão ferroviária foi uma das transformações mais importantes da guerra moderna.\n\nDurante o século XIX, os governos perceberam que as ferrovias podiam transportar grandes contingentes de soldados, cavalos, artilharia, munições e equipamentos em prazos muito menores do que os deslocamentos por estrada.\n\nA Prússia utilizou amplamente o transporte ferroviário nas guerras de unificação.\n\nA experiência demonstrou que a mobilização não dependia apenas da quantidade de soldados, mas também da capacidade de transportá-los e concentrá-los em posições estratégicas.\n\nOs Estados-Maiores passaram a elaborar cronogramas detalhados de mobilização, com horários de trens, rotas, pontos de concentração e prioridades de transporte.\n\nA ferrovia tornou-se parte central do planejamento militar.\n\nEntretanto, esse avanço criou uma nova dificuldade política.\n\nA mobilização de um grande Exército exigia tempo e planejamento. Uma vez iniciada, sua interrupção poderia provocar desorganização, custos e dificuldades operacionais.\n\nOs governos passaram a interpretar a mobilização adversária como possível preparação para uma ofensiva.\n\nIsso aumentou a pressão por respostas rápidas.\n\nA existência de planos ferroviários rígidos não tornava a guerra inevitável, mas reduzia a margem de flexibilidade dos governos durante crises internacionais."
+        },
+        {
+          "number": "35.",
+          "title": "A MODERNIZAÇÃO DOS ARMAMENTOS",
+          "content": "A modernização militar europeia envolveu uma série de transformações tecnológicas.\n\nOs fuzis de repetição permitiram que soldados disparassem com maior rapidez do que nos sistemas anteriores.\n\nAs metralhadoras tornaram possível concentrar grande volume de fogo em setores relativamente limitados do campo de batalha.\n\nA artilharia moderna ganhou alcance, precisão e capacidade destrutiva. Canhões de campanha e obuses passaram a lançar projéteis explosivos com maior eficiência.\n\nOs explosivos industriais, como a melinita e outros compostos de alto poder, aumentaram a capacidade de destruição das munições.\n\nOs navios de guerra receberam blindagens mais resistentes, canhões de maior calibre e sistemas de propulsão mais eficientes.\n\nA aviação começou a desenvolver-se como uma nova dimensão militar.\n\nO conjunto dessas transformações não significava que os exércitos soubessem utilizar perfeitamente as novas tecnologias. A doutrina militar frequentemente continuava baseada em experiências anteriores, enquanto as armas haviam alterado profundamente as condições do combate.\n\nEssa diferença entre tecnologia e doutrina teria consequências importantes em 1914."
+        },
+        {
+          "number": "36.",
+          "title": "A ARTILHARIA E O NOVO PODER DE FOGO",
+          "content": "A artilharia havia sido importante em guerras anteriores, mas sua capacidade de destruição cresceu significativamente no final do século XIX e início do XX.\n\nA utilização de projéteis explosivos, mecanismos de recuo mais eficientes, sistemas de pontaria aperfeiçoados e novas técnicas de tiro ampliou o poder dos canhões.\n\nA artilharia tornou-se um elemento fundamental para a preparação de ataques, a destruição de fortificações e o apoio à infantaria.\n\nEntretanto, os exércitos ainda enfrentavam dificuldades para coordenar o fogo indireto, identificar posições inimigas e calcular com precisão os efeitos dos bombardeios.\n\nA Primeira Guerra Mundial demonstraria que a quantidade de munições, a observação, a logística e a comunicação eram tão importantes quanto o próprio canhão."
+        },
+        {
+          "number": "37.",
+          "title": "A METRALHADORA E A DEFESA MODERNA",
+          "content": "A metralhadora tornou-se um dos símbolos da guerra industrial.\n\nModelos como a Maxim, a Vickers e a Maschinengewehr 08 permitiam manter fogo contínuo e concentrado contra tropas expostas.\n\nSua eficácia defensiva aumentava quando combinada com posições protegidas, obstáculos e apoio de artilharia.\n\nO desenvolvimento da metralhadora modificou o equilíbrio entre ataque e defesa.\n\nUma força relativamente pequena, bem posicionada e protegida, podia causar grandes perdas a unidades que avançassem em terreno aberto.\n\nEntretanto, seria incorreto atribuir toda a transformação da guerra à metralhadora. A nova realidade militar resultou da combinação entre armas automáticas, fuzis de repetição, artilharia, fortificações, obstáculos e capacidade logística."
+        },
+        {
+          "number": "38.",
+          "title": "A AVIAÇÃO E O INÍCIO DE UMA NOVA DIMENSÃO DA GUERRA",
+          "content": "No início do século XX, o avião ainda era uma tecnologia recente.\n\nOs primeiros aparelhos possuíam autonomia limitada, estruturas frágeis e capacidade de carga reduzida.\n\nApesar dessas limitações, as forças militares perceberam rapidamente seu potencial para observação e reconhecimento.\n\nUm avião podia identificar movimentações de tropas, observar concentrações ferroviárias e auxiliar na correção do fogo de artilharia.\n\nCom o desenvolvimento da guerra, os aparelhos passaram a receber armamentos e a desempenhar funções de combate aéreo.\n\nEm 1914, entretanto, a aviação militar ainda estava em uma fase inicial. Sua importância estratégica cresceria durante o conflito, acompanhando a evolução dos motores, das estruturas e dos sistemas de comunicação.\n\nA aviação seria um dos exemplos mais claros de como a Primeira Guerra Mundial acelerou a transformação tecnológica."
+        }
+      ]
+    },
+    {
+      "number": "IX",
+      "title": "PARTE IX — MILITARISMO, CULTURA POLÍTICA E A POSSIBILIDADE DA GUERRA",
+      "content": "",
+      "subsections": [
+        {
+          "number": "39.",
+          "title": "O MILITARISMO E A INFLUÊNCIA DOS ESTADOS-MAIORES",
+          "content": "O militarismo tornou-se uma característica importante da política europeia no final do século XIX.\n\nEm diferentes países, as instituições militares possuíam influência considerável sobre a organização do Estado, a educação patriótica e a formulação da política externa.\n\nNa Alemanha, o Exército possuía enorme prestígio social e político. A tradição prussiana de organização militar influenciava a administração e a cultura política do império.\n\nNa França, a derrota de 1870–1871 estimulou reformas militares e debates sobre a recuperação da capacidade defensiva.\n\nNa Rússia, a derrota contra o Japão em 1904–1905 revelou graves problemas administrativos, logísticos e militares, levando a um processo de reorganização.\n\nNa Áustria-Hungria, o Exército era um dos principais instrumentos de unidade de uma monarquia multinacional.\n\nA influência militar não significava que os generais controlassem integralmente a política externa. Os governos civis, monarcas, parlamentos e diplomatas continuavam desempenhando papéis decisivos.\n\nEntretanto, os Estados-Maiores passaram a possuir crescente influência sobre a maneira como os governos interpretavam as crises internacionais.\n\nOs planos de mobilização, as avaliações de ameaças e as previsões sobre o equilíbrio militar influenciavam as decisões políticas.\n\nEm determinadas circunstâncias, os dirigentes civis passaram a considerar que uma decisão diplomática precisava ser avaliada também em relação às consequências militares de um atraso ou de uma mobilização adversária."
+        },
+        {
+          "number": "40.",
+          "title": "A CULTURA DA GUERRA E O NACIONALISMO POPULAR",
+          "content": "O final do século XIX foi marcado por uma cultura política que frequentemente exaltava a força militar, o patriotismo e a competição entre nações.\n\nA imprensa, a literatura, a educação e diferentes organizações nacionalistas contribuíam para difundir imagens de grandeza nacional e rivalidade internacional.\n\nEm alguns países, a guerra era apresentada por setores da opinião pública como uma prova de vitalidade nacional ou uma oportunidade de recuperar territórios e prestígio.\n\nEssa cultura não era uniforme.\n\nExistiam também movimentos pacifistas, organizações internacionais, setores religiosos contrários à guerra e movimentos socialistas que defendiam a solidariedade entre trabalhadores de diferentes países.\n\nA Segunda Internacional, fundada em 1889, reunia partidos socialistas e organizações operárias que, em diferentes momentos, condenaram o militarismo e defenderam a oposição a guerras imperialistas.\n\nEntretanto, a capacidade desses movimentos de impedir uma guerra entre grandes potências era limitada.\n\nQuando a crise de 1914 chegou, os partidos socialistas de vários países enfrentaram dificuldades para conciliar o internacionalismo operário com as pressões patrióticas e as decisões de seus governos.\n\nA opinião pública também não deve ser tratada como uma força única. Havia diferenças entre regiões, classes sociais, partidos e grupos religiosos.\n\nO nacionalismo contribuía para legitimar políticas de força, mas não significava que todas as populações desejassem uma guerra."
+        },
+        {
+          "number": "41.",
+          "title": "A PAZ ARMADA",
+          "content": "O período que antecedeu a Primeira Guerra Mundial é frequentemente chamado de Paz Armada.\n\nA expressão descreve uma situação na qual as principais potências europeias mantinham relações diplomáticas sem uma guerra geral, mas ampliavam continuamente seus investimentos militares.\n\nOs governos construíam navios, modernizavam artilharias, ampliavam exércitos, reorganizavam sistemas de mobilização e desenvolviam planos para possíveis conflitos.\n\nA paz existia, mas estava acompanhada de preparação militar intensa.\n\nA expressão não significa que a Europa estivesse permanentemente à beira de uma guerra inevitável. As potências ainda negociavam, estabeleciam acordos e resolviam crises sem recorrer ao conflito armado.\n\nEntretanto, a militarização alterava a maneira como os governos interpretavam os riscos.\n\nO aumento dos efetivos e a complexidade dos planos de mobilização criavam pressões temporais. As crises diplomáticas passaram a ser acompanhadas por cálculos sobre o momento adequado para mobilizar tropas e evitar desvantagens estratégicas.\n\nA paz armada foi, portanto, um período de coexistência entre diplomacia e preparação militar, no qual a confiança entre os Estados se deteriorava progressivamente."
+        }
+      ]
+    },
+    {
+      "number": "X",
+      "title": "PARTE X — AS GRANDES POTÊNCIAS ÀS VÉSPERAS DE 1914",
+      "content": "",
+      "subsections": [
+        {
+          "number": "42.",
+          "title": "A ALEMANHA: PODER INDUSTRIAL E INSEGURANÇA ESTRATÉGICA",
+          "content": "Em 1914, a Alemanha era uma das principais potências industriais e militares do mundo.\n\nSua economia possuía setores altamente desenvolvidos, especialmente na produção de aço, produtos químicos, máquinas, equipamentos elétricos e armamentos.\n\nO país possuía uma administração eficiente, um sistema ferroviário avançado e um Exército profissional de grande capacidade organizacional.\n\nEntretanto, a Alemanha enfrentava uma situação estratégica delicada.\n\nLocalizada no centro da Europa, possuía fronteiras com diversas potências e temia a possibilidade de uma guerra simultânea contra França e Rússia.\n\nA aproximação entre os integrantes da Tríplice Entente alimentava a percepção de cerco.\n\nA política externa alemã procurava ampliar sua influência internacional, mas as iniciativas coloniais e navais haviam contribuído para aumentar a desconfiança de outras potências.\n\nA Alemanha era poderosa, mas seus dirigentes temiam que o equilíbrio estratégico se tornasse progressivamente desfavorável."
+        },
+        {
+          "number": "43.",
+          "title": "A FRANÇA: SEGURANÇA, REVANCHISMO E ALIANÇA RUSSA",
+          "content": "A França havia se recuperado consideravelmente da derrota de 1870–1871.\n\nA Terceira República consolidou suas instituições, desenvolveu sua economia e ampliou seu império colonial.\n\nA perda da Alsácia-Lorena continuava sendo uma questão importante para a política nacional e para a memória da derrota.\n\nEntretanto, a França não possuía condições de enfrentar isoladamente a Alemanha em uma guerra prolongada.\n\nA aliança com a Rússia oferecia uma forma de equilibrar a superioridade alemã.\n\nA aproximação com a Grã-Bretanha, por meio da Entente Cordiale, também reduziu o isolamento diplomático francês.\n\nA política francesa combinava preocupação defensiva, manutenção da posição internacional e preparação militar."
+        },
+        {
+          "number": "44.",
+          "title": "A RÚSSIA: RECONSTRUÇÃO MILITAR E AMBIÇÕES BALCÂNICAS",
+          "content": "A Rússia era um império de dimensões territoriais extraordinárias, mas enfrentava problemas estruturais.\n\nSua economia ainda possuía grandes desigualdades regionais, a população era majoritariamente rural e o sistema político permanecia autocrático.\n\nA derrota na Guerra Russo-Japonesa de 1904–1905 revelou dificuldades militares, administrativas e logísticas.\n\nA Revolução de 1905 expôs a fragilidade do regime czarista e obrigou o governo a realizar concessões políticas limitadas.\n\nNos anos seguintes, a Rússia investiu na modernização militar, na expansão ferroviária e na reorganização de suas forças armadas.\n\nA aliança com a França fornecia recursos financeiros e apoio diplomático.\n\nNos Bálcãs, a Rússia procurava preservar sua influência e impedir que a Áustria-Hungria dominasse a região.\n\nA questão sérvia tornou-se um dos principais pontos de contato entre os interesses russos e as tensões balcânicas."
+        },
+        {
+          "number": "45.",
+          "title": "A GRÃ-BRETANHA: IMPÉRIO, MARINHA E EQUILÍBRIO EUROPEU",
+          "content": "A Grã-Bretanha continuava sendo a principal potência naval do mundo.\n\nSeu império abrangia territórios na África, Ásia, Oceania e América, enquanto suas rotas marítimas conectavam mercados e possessões coloniais.\n\nA segurança britânica dependia da manutenção de uma Marinha superior às principais frotas rivais.\n\nDurante o século XIX, Londres havia procurado evitar compromissos militares permanentes no continente europeu, preservando liberdade de ação.\n\nEntretanto, o crescimento da Alemanha e sua política naval alteraram essa percepção.\n\nA Grã-Bretanha passou a considerar a estabilidade do equilíbrio europeu um elemento importante para a própria segurança.\n\nA aproximação com França e Rússia não eliminou a autonomia britânica, mas reduziu a possibilidade de isolamento diplomático diante de uma crise continental."
+        },
+        {
+          "number": "46.",
+          "title": "A ÁUSTRIA-HUNGRIA: A DEFESA DA UNIDADE IMPERIAL",
+          "content": "A Áustria-Hungria enfrentava dificuldades internas provocadas pela diversidade nacional, pelas disputas políticas e pelo crescimento dos movimentos separatistas.\n\nA Sérvia tornou-se uma preocupação central porque defendia projetos de unificação dos eslavos meridionais.\n\nViena temia que o fortalecimento sérvio estimulasse movimentos nacionalistas dentro da própria monarquia.\n\nA aliança com a Alemanha era essencial para a segurança austro-húngara.\n\nEntretanto, a dependência do apoio alemão também reduzia a liberdade de ação de Viena e tornava uma crise balcânica potencialmente perigosa para toda a Europa."
+        },
+        {
+          "number": "47.",
+          "title": "A SÉRVIA: EXPANSÃO TERRITORIAL E NACIONALISMO",
+          "content": "A Sérvia havia ampliado seu território e sua influência durante as Guerras Balcânicas.\n\nO país possuía ambições de reunir populações eslavas meridionais e ampliar sua posição regional.\n\nO nacionalismo sérvio, entretanto, apresentava diferentes correntes políticas, organizações e projetos.\n\nAlguns defendiam a expansão territorial sob liderança de Belgrado; outros atuavam em movimentos clandestinos e revolucionários.\n\nO crescimento sérvio preocupava diretamente a Áustria-Hungria, que temia a desintegração progressiva de sua autoridade sobre as populações eslavas.\n\nA relação entre os dois países tornou-se cada vez mais hostil."
+        },
+        {
+          "number": "48.",
+          "title": "O IMPÉRIO OTOMANO: A PERDA DE PODER E A CRISE DA ORDEM REGIONAL",
+          "content": "O Império Otomano havia perdido grande parte de suas possessões europeias e enfrentava dificuldades para preservar sua autoridade sobre os territórios restantes.\n\nA Revolução dos Jovens Turcos, em 1908, procurou reorganizar o Estado e restaurar a Constituição, mas não conseguiu resolver rapidamente os problemas políticos e militares.\n\nAs derrotas nas Guerras Balcânicas agravaram a crise.\n\nO enfraquecimento otomano alterou o equilíbrio do sudeste europeu e abriu espaço para novas disputas territoriais.\n\nO império ainda possuía importância estratégica, especialmente em relação aos estreitos, ao Oriente Médio e às rotas que conectavam o Mediterrâneo ao Mar Negro.\n\nSua aproximação com a Alemanha se tornaria mais significativa durante a Primeira Guerra Mundial."
+        }
+      ]
+    },
+    {
+      "number": "XI",
+      "title": "PARTE XI — PLANOS MILITARES E A POSSIBILIDADE DE UMA GUERRA CONTINENTAL",
+      "content": "",
+      "subsections": [
+        {
+          "number": "49.",
+          "title": "O PROBLEMA ALEMÃO DA GUERRA EM DUAS FRENTES",
+          "content": "A localização geográfica da Alemanha constituía um desafio estratégico.\n\nEm caso de guerra contra a Rússia, Berlim precisava considerar a possibilidade de intervenção francesa. A França, por sua vez, possuía uma aliança militar com os russos.\n\nO Estado-Maior alemão considerava extremamente perigoso enfrentar simultaneamente dois grandes adversários.\n\nA solução encontrada pelos planejadores militares consistia em tentar derrotar um inimigo rapidamente antes de concentrar as forças contra o outro.\n\nA Rússia possuía dimensões territoriais enormes e um sistema de mobilização que, segundo as avaliações alemãs, exigiria mais tempo para atingir sua capacidade máxima.\n\nA França, por outro lado, estava geograficamente mais próxima e poderia ser atacada rapidamente.\n\nA estratégia alemã passou a considerar uma ofensiva inicial contra a França, seguida pela transferência de forças para o leste."
+        },
+        {
+          "number": "50.",
+          "title": "O PLANO SCHLIEFFEN",
+          "content": "O planejamento associado ao chamado Plano Schlieffen foi desenvolvido durante o período em que Alfred von Schlieffen ocupava a chefia do Estado-Maior alemão.\n\nA concepção estratégica procurava enfrentar uma possível guerra simultânea contra França e Rússia.\n\nO plano previa concentrar a maior parte das forças alemãs no oeste, utilizando uma ampla manobra através da Bélgica e de Luxemburgo para contornar as principais defesas francesas.\n\nA intenção era avançar rapidamente em direção ao território francês, derrotar o Exército inimigo e, posteriormente, transferir forças para a frente oriental.\n\nA neutralidade belga era um obstáculo diplomático importante, pois o território havia sido reconhecido internacionalmente como neutro.\n\nA estratégia militar, entretanto, considerava que a passagem pela Bélgica era necessária para obter vantagem operacional.\n\nO planejamento também dependia de uma série de pressupostos: rapidez da mobilização, eficiência ferroviária, capacidade de manter as linhas de abastecimento, resistência francesa e velocidade da reação russa.\n\nA ideia de uma vitória rápida era fundamental.\n\nUma guerra prolongada contra França e Rússia poderia favorecer os adversários alemães, especialmente se a Grã-Bretanha também entrasse no conflito.\n\nO plano foi posteriormente modificado por Helmuth von Moltke, o Jovem, que assumiu a chefia do Estado-Maior em 1906.\n\nA versão executada em 1914 não correspondeu exatamente ao projeto original de Schlieffen.\n\nO plano também não deve ser interpretado como uma decisão automática de iniciar uma guerra. Era uma estrutura de planejamento militar destinada a responder a uma determinada situação estratégica.\n\nEntretanto, sua rigidez e a necessidade de executar movimentos coordenados em prazos curtos contribuiriam para reduzir a flexibilidade das decisões alemãs durante a crise de julho."
+        },
+        {
+          "number": "51.",
+          "title": "O PLANO XVII FRANCÊS",
+          "content": "A França também desenvolveu planos militares para enfrentar a Alemanha.\n\nO Plano XVII, aprovado em 1913, estabelecia uma estrutura de mobilização e operações que previa uma ofensiva francesa em direção às regiões da Alsácia e da Lorena.\n\nO plano estava relacionado à necessidade de responder rapidamente a uma possível invasão alemã e recuperar a iniciativa militar.\n\nA doutrina francesa valorizava a ofensiva e a determinação moral das tropas.\n\nEntretanto, o planejamento francês não correspondia a uma simples tentativa de recuperar imediatamente os territórios perdidos. Tratava-se de uma estratégia militar mais ampla, condicionada pela mobilização, pela localização dos exércitos e pela expectativa de uma guerra contra a Alemanha.\n\nO Plano XVII demonstrava que a França também estava preparada para operações ofensivas."
+        },
+        {
+          "number": "52.",
+          "title": "A MOBILIZAÇÃO RUSSA",
+          "content": "A Rússia desenvolveu planos para mobilizar suas forças contra a Alemanha e a Áustria-Hungria.\n\nA dimensão territorial do império tornava a mobilização especialmente complexa.\n\nO transporte de tropas dependia de uma rede ferroviária em expansão, mas ainda inferior, em diversos aspectos, à estrutura alemã.\n\nOs planejadores russos precisavam considerar as distâncias, a distribuição das unidades, os estoques de munição e a capacidade de deslocamento.\n\nA mobilização russa possuía, portanto, um componente estratégico e político.\n\nUma decisão de mobilizar poderia ser interpretada pelas demais potências como preparação para a guerra, mesmo quando o objetivo declarado fosse pressionar diplomaticamente um adversário."
+        },
+        {
+          "number": "53.",
+          "title": "A ILUSÃO DA GUERRA CURTA",
+          "content": "No início do século XX, muitos planejadores militares acreditavam que uma guerra europeia seria decidida por campanhas rápidas.\n\nEssa expectativa estava relacionada à experiência das guerras de unificação alemã, nas quais operações relativamente curtas haviam produzido resultados políticos decisivos.\n\nA capacidade ferroviária, a mobilização de grandes exércitos e a concentração de forças pareciam permitir campanhas rápidas e decisivas.\n\nEntretanto, as transformações tecnológicas haviam aumentado consideravelmente o poder defensivo.\n\nMetralhadoras, artilharia moderna, fuzis de repetição, obstáculos e fortificações tornavam muito mais difícil romper posições preparadas.\n\nOs planejadores ainda não compreendiam plenamente as consequências dessa combinação.\n\nA expectativa de uma guerra curta era reforçada por cálculos estratégicos, mas não correspondia necessariamente à realidade militar que surgiria em 1914.\n\nA Primeira Guerra Mundial demonstraria que a capacidade de mobilizar milhões de soldados não significava que os Estados possuíssem meios de derrotar rapidamente seus adversários."
+        }
+      ]
+    },
+    {
+      "number": "XII",
+      "title": "PARTE XII — A EUROPA EM CRISE: 1908–1914",
+      "content": "",
+      "subsections": [
+        {
+          "number": "54.",
+          "title": "O ACÚMULO DE CRISES INTERNACIONAIS",
+          "content": "Entre 1908 e 1914, a Europa atravessou uma sequência de crises que aumentaram a desconfiança entre as grandes potências.\n\nA anexação da Bósnia-Herzegovina demonstrou a possibilidade de uma confrontação entre Rússia e Áustria-Hungria.\n\nAs crises do Marrocos aproximaram França e Grã-Bretanha e ampliaram a desconfiança em relação à Alemanha.\n\nAs Guerras Balcânicas alteraram o equilíbrio regional e fortaleceram a Sérvia.\n\nA corrida naval continuou alimentando a rivalidade anglo-alemã.\n\nNenhuma dessas crises, isoladamente, provocou uma guerra geral.\n\nEm diferentes momentos, os governos aceitaram negociar, recuar ou realizar concessões.\n\nEntretanto, cada crise produziu consequências para a percepção de segurança dos Estados.\n\nA Rússia passou a considerar necessário recuperar sua capacidade de influência nos Bálcãs. A Áustria-Hungria tornou-se mais preocupada com a expansão sérvia. A Alemanha passou a temer o fortalecimento da aproximação entre França, Rússia e Grã-Bretanha. A França procurava preservar suas alianças e sua posição internacional.\n\nA Europa estava submetida a um sistema de desconfiança crescente."
+        },
+        {
+          "number": "55.",
+          "title": "O EQUILÍBRIO DE PODER E A PERCEPÇÃO DE CERCO",
+          "content": "O conceito de equilíbrio de poder ocupava posição central na diplomacia europeia.\n\nOs governos procuravam impedir que um Estado alcançasse uma superioridade capaz de ameaçar os demais.\n\nEntretanto, o próprio esforço para preservar o equilíbrio podia produzir novas tensões.\n\nQuando um país ampliava seus armamentos, os adversários podiam interpretar a decisão como uma ameaça e responder com novos investimentos militares.\n\nEsse processo contribuía para alimentar uma dinâmica de competição.\n\nA Alemanha considerava a aproximação entre França, Rússia e Grã-Bretanha uma ameaça potencial.\n\nA França interpretava o poder alemão como risco à sua segurança.\n\nA Rússia temia perder influência nos Bálcãs.\n\nA Áustria-Hungria temia a expansão do nacionalismo sérvio.\n\nA Grã-Bretanha preocupava-se com a segurança marítima e com a possibilidade de uma potência continental dominar a Europa.\n\nCada governo interpretava suas próprias medidas como defensivas, enquanto frequentemente percebia as medidas adversárias como ofensivas.\n\nEssa assimetria de percepções era uma das características mais perigosas do sistema internacional."
+        },
+        {
+          "number": "56.",
+          "title": "A AUSÊNCIA DE UMA GUERRA INEVITÁVEL",
+          "content": "Apesar da instabilidade, a guerra geral não era um resultado inevitável.\n\nAs potências haviam demonstrado capacidade de resolver crises por meio de negociações diplomáticas.\n\nA existência de alianças não eliminava a autonomia dos governos. Os planos militares não obrigavam automaticamente os dirigentes a iniciar uma guerra. A competição colonial também não impedia acordos.\n\nA Europa possuía mecanismos diplomáticos que poderiam ter sido utilizados para conter novas crises.\n\nO problema era que esses mecanismos dependiam da vontade política dos governos.\n\nA estabilidade internacional exigia que as lideranças aceitassem compromissos, tolerassem determinadas perdas de prestígio e reconhecessem os interesses legítimos de outros Estados.\n\nEm 1914, essa disposição seria submetida a uma pressão extraordinária.\n\nA morte de Francisco Ferdinando desencadearia uma crise em que as decisões dos governos se tornariam mais importantes do que as estruturas diplomáticas que haviam sustentado a paz nas décadas anteriores."
+        }
+      ]
+    },
+    {
+      "number": "XIII",
+      "title": "PARTE XIII — A HISTORIOGRAFIA DAS ORIGENS DA PRIMEIRA GUERRA MUNDIAL",
+      "content": "",
+      "subsections": [
+        {
+          "number": "57.",
+          "title": "O PROBLEMA DA RESPONSABILIDADE HISTÓRICA",
+          "content": "Desde 1914, a questão das responsabilidades pelo início da Primeira Guerra Mundial tem sido objeto de intensos debates.\n\nA pergunta parece simples: quem provocou a guerra?\n\nEntretanto, a resposta exige distinguir diferentes níveis de responsabilidade.\n\nUma coisa é investigar as causas estruturais do conflito, como nacionalismo, imperialismo, militarismo e rivalidades entre potências.\n\nOutra é examinar as decisões específicas tomadas durante a crise de julho de 1914.\n\nTambém é necessário distinguir a responsabilidade pela criação de condições de instabilidade da responsabilidade por decisões que efetivamente ampliaram uma crise regional até transformá-la em guerra continental.\n\nA historiografia desenvolveu diferentes interpretações para explicar esse processo."
+        },
+        {
+          "number": "58.",
+          "title": "FRITZ FISCHER E A RESPONSABILIDADE ALEMÃ",
+          "content": "O historiador alemão Fritz Fischer provocou uma das maiores controvérsias historiográficas do século XX com a publicação de *Griff nach der Weltmacht*, em 1961, posteriormente conhecido em inglês como *Germany's Aims in the First World War*.\n\nFischer argumentou que setores importantes da liderança alemã possuíam objetivos expansionistas e estavam dispostos a aceitar o risco de uma guerra europeia para ampliar a posição internacional do país.\n\nSua interpretação enfatizou a continuidade entre os objetivos de poder alemães antes de 1914 e as ambições territoriais manifestadas durante a guerra.\n\nO autor também questionou a narrativa segundo a qual a Alemanha teria sido simplesmente arrastada para o conflito por decisões de outras potências.\n\nA tese de Fischer provocou debates intensos na Alemanha Ocidental, pois questionava interpretações tradicionais sobre o papel do país na origem da guerra.\n\nA controvérsia também estimulou novas pesquisas sobre documentos diplomáticos, decisões governamentais e relações entre política externa e grupos de interesse.\n\nA importância de Fischer está não apenas em sua conclusão, mas em ter reaberto a investigação sobre a responsabilidade da liderança alemã."
+        },
+        {
+          "number": "59.",
+          "title": "ANNIKA MOMBAUER E A RESPONSABILIDADE DAS LIDERANÇAS",
+          "content": "Annika Mombauer investigou as origens da Primeira Guerra Mundial e as controvérsias relacionadas à responsabilidade dos governos.\n\nSua abordagem examina a importância dos dirigentes políticos e militares, as interpretações da crise internacional e a relação entre as decisões tomadas antes de 1914 e a escalada de julho.\n\nMombauer destaca que a responsabilidade não pode ser analisada apenas por meio de declarações públicas. É necessário examinar documentos diplomáticos, correspondências, planos militares e decisões internas dos governos.\n\nA historiadora também contribui para compreender a evolução da controvérsia historiográfica, especialmente o debate sobre a participação alemã e austro-húngara na transformação da crise balcânica em guerra geral."
+        },
+        {
+          "number": "60.",
+          "title": "CHRISTOPHER CLARK E OS SONÂMBULOS",
+          "content": "Em *The Sleepwalkers: How Europe Went to War in 1914*, publicado em 2012, Christopher Clark apresentou uma análise comparativa das decisões tomadas pelas principais potências.\n\nO historiador investigou as relações entre Sérvia, Áustria-Hungria, Rússia, Alemanha, França e Grã-Bretanha.\n\nA expressão “sonâmbulos” não significa que os dirigentes estivessem completamente inconscientes de suas ações. Ela representa a maneira como diferentes governos avançaram em direção à guerra sem compreender plenamente as consequências de suas decisões.\n\nClark enfatiza a interação entre percepções de ameaça, erros de cálculo, rivalidades políticas e escolhas individuais.\n\nSua abordagem devolve importância à contingência histórica: a guerra não era um resultado inevitável, e os dirigentes poderiam ter escolhido caminhos diferentes.\n\nIsso não significa que todos os governos possuíssem a mesma responsabilidade. A proposta é compreender como decisões tomadas em diferentes capitais se combinaram e produziram um resultado que ultrapassou as intenções de muitos de seus protagonistas."
+        },
+        {
+          "number": "61.",
+          "title": "T. G. OTTE E A CRISE DIPLOMÁTICA",
+          "content": "T. G. Otte, em *July Crisis: The World's Descent into War, Summer 1914*, examina detalhadamente a sequência diplomática que conduziu ao conflito.\n\nSua análise destaca a importância das negociações, dos compromissos entre aliados, das percepções estratégicas e dos erros de avaliação dos governos.\n\nOtte demonstra como a crise de julho não pode ser compreendida apenas como resultado de rivalidades de longo prazo.\n\nAs decisões tomadas durante aquelas semanas tiveram importância própria e determinaram a maneira pela qual as tensões anteriores se transformaram em guerra."
+        },
+        {
+          "number": "62.",
+          "title": "MARGARET MACMILLAN E A PAZ QUE NÃO SOBREVIVEU",
+          "content": "Em *The War That Ended Peace: The Road to 1914*, Margaret MacMillan examina a formação do ambiente político e diplomático que antecedeu a guerra.\n\nSua abordagem considera as relações entre as grandes potências, as disputas imperiais, a cultura política, o nacionalismo e as decisões das lideranças.\n\nMacMillan destaca que a paz europeia não foi destruída por uma única força impessoal. Ela foi enfraquecida por escolhas políticas, rivalidades e pela incapacidade de alguns governos de administrar suas diferenças.\n\nSua análise também demonstra a importância de compreender o período anterior a 1914 como uma história de possibilidades alternativas, e não apenas como uma sequência inevitável de acontecimentos que conduziria à guerra."
+        },
+        {
+          "number": "63.",
+          "title": "HEW STRACHAN E A DIMENSÃO INTERNACIONAL DO CONFLITO",
+          "content": "Hew Strachan, em *The First World War*, analisa a Primeira Guerra Mundial como um acontecimento que ultrapassou a dimensão militar europeia.\n\nSua interpretação considera as relações entre política, economia, diplomacia, estratégia e sociedade.\n\nStrachan também chama atenção para os limites das explicações deterministas. A existência de rivalidades e estruturas militares não significa que a guerra fosse inevitável.\n\nAo mesmo tempo, o historiador ressalta que a análise das origens precisa considerar o lugar da guerra nas relações internacionais do período, evitando tratar a violência como uma anomalia completamente separada da política das grandes potências."
+        },
+        {
+          "number": "64.",
+          "title": "UMA SÍNTESE DAS INTERPRETAÇÕES HISTORIOGRÁFICAS",
+          "content": "As interpretações contemporâneas não formam um consenso absoluto sobre o peso relativo de cada causa.\n\nAlguns historiadores atribuem maior importância às decisões da Alemanha e da Áustria-Hungria. Outros enfatizam a atuação da Rússia, da Sérvia, da França ou as dificuldades diplomáticas britânicas.\n\nHá também interpretações que privilegiam as estruturas do sistema internacional, a cultura política, os interesses econômicos, a organização militar e as percepções de ameaça.\n\nUma síntese historicamente consistente precisa evitar dois extremos.\n\nO primeiro consiste em afirmar que a guerra foi inevitável por causa de nacionalismos, alianças e armamentos. Essa interpretação elimina a importância das decisões políticas e transforma a história em um processo automático.\n\nO segundo consiste em explicar tudo por uma única decisão ou por um único governo, ignorando as condições internacionais que tornaram a crise possível.\n\nA guerra foi resultado da interação entre estruturas de longo prazo e decisões de curto prazo. As rivalidades criaram um ambiente instável, mas foram as escolhas concretas dos governos que transformaram a crise de 1914 em uma guerra geral.\n\nA historiografia contemporânea tem enfatizado justamente essa combinação entre contexto estrutural, responsabilidade política e contingência histórica."
+        }
+      ]
+    }
   ],
-  conclusion: `CONCLUSÃO — A PAZ QUE NÃO CONSEGUIU SOBREVIVER
-
-Entre 1871 e 1914, a Europa passou por uma transformação profunda.
-
-A unificação alemã alterou o equilíbrio de poder continental. O imperialismo ampliou as disputas internacionais. A corrida armamentista fortaleceu a capacidade destrutiva dos Estados. O nacionalismo alimentou reivindicações territoriais e conflitos internos, enquanto o sistema de alianças aproximou diplomaticamente potências que possuíam interesses estratégicos diferentes.
-
-Os Bálcãs tornaram-se uma região de tensão permanente, especialmente em razão das disputas entre Sérvia, Áustria-Hungria e Rússia.
-
-Entretanto, a guerra não resultou automaticamente dessas condições.
-
-Durante décadas, as potências conseguiram administrar crises internacionais sem recorrer a um conflito geral. A ruptura ocorreu quando decisões políticas e diplomáticas tomadas em 1914 transformaram uma crise regional em uma guerra de proporções continentais.
-
-O estudo das origens da Primeira Guerra Mundial demonstra que grandes conflitos não surgem apenas da existência de rivalidades. Eles dependem da maneira como governos, instituições e lideranças interpretam ameaças, calculam riscos e escolhem entre negociação e confronto.
-
-Em 1914, o sistema europeu não conseguiu impedir que essas decisões produzissem uma catástrofe internacional.
-
-A compreensão desse processo é fundamental para estudar os acontecimentos que serão examinados nos próximos capítulos: o assassinato de Francisco Ferdinando, a crise de julho, as declarações de guerra e o início da Grande Guerra.`,
-  bibliographicReferences: [
-    'FONTES PRIMÁRIAS E DOCUMENTOS HISTÓRICOS',
-    'EUROPEAN CONCERT. Treaty of Frankfurt. 10 May 1871.',
-    'GERMAN EMPIRE. Naval Laws of 1898 and 1900.',
-    'GREAT BRITAIN; FRANCE. Entente Cordiale. 8 April 1904.',
-    'GREAT BRITAIN; RUSSIA. Anglo-Russian Convention. 31 August 1907.',
-    'GERMANY; AUSTRIA-HUNGARY. Dual Alliance. 7 October 1879.',
-    'GERMANY; AUSTRIA-HUNGARY; ITALY. Triple Alliance. 20 May 1882.',
-    'CONFERENCE OF BERLIN. General Act of the Berlin Conference. 1885.',
-    'HISTORIOGRAFIA E ESTUDOS ESPECIALIZADOS',
-    'CLARK, Christopher. The Sleepwalkers: How Europe Went to War in 1914. London: Allen Lane, 2012.',
-    "FISCHER, Fritz. Germany's Aims in the First World War. New York: W. W. Norton, 1967.",
-    'MACMILLAN, Margaret. The War That Ended Peace: The Road to 1914. New York: Random House, 2013.',
-    'MULLIGAN, William. The Origins of the First World War. Cambridge: Cambridge University Press, 2010.',
-    'STEVENSON, David. Armaments and the Coming of War: Europe, 1904–1914. Oxford: Clarendon Press, 1996.',
-    'STRACHAN, Hew. The First World War. Oxford: Oxford University Press, 2001.',
-    'MOMBAUER, Annika. The Origins of the First World War: Controversies and Consensus. London: Longman, 2002.',
-  ],
+  "conclusion": "**CONCLUSÃO — A PAZ QUE NÃO CONSEGUIU SOBREVIVER**\n\nEntre 1871 e 1914, a Europa passou por uma transformação política, econômica, militar e diplomática de enormes proporções.\n\nA unificação alemã modificou o equilíbrio continental e criou uma potência industrial e militar no centro da Europa. A derrota francesa de 1870–1871 deixou uma rivalidade territorial que influenciaria as relações entre Paris e Berlim durante décadas.\n\nA diplomacia de Bismarck procurou preservar a posição alemã por meio de uma complexa rede de acordos e alianças. Sua saída do governo, em 1890, abriu espaço para uma política externa mais ambiciosa, associada à Weltpolitik e à tentativa de transformar a Alemanha em uma potência mundial.\n\nO imperialismo ampliou a competição entre os Estados europeus. A expansão colonial envolveu disputas por mercados, recursos, territórios e posições estratégicas, além de produzir consequências devastadoras para as sociedades submetidas ao domínio europeu.\n\nAs crises do Marrocos demonstraram como conflitos coloniais podiam afetar diretamente as relações diplomáticas entre as grandes potências. A corrida naval anglo-alemã, por sua vez, transformou a competição tecnológica e militar em uma das principais fontes de desconfiança internacional.\n\nO sistema de alianças também se reorganizou. A Alemanha aproximou-se da Áustria-Hungria, enquanto a França construiu uma aliança com a Rússia. A Grã-Bretanha resolveu antigas divergências com franceses e russos, formando a estrutura diplomática conhecida como Tríplice Entente.\n\nNos Bálcãs, o enfraquecimento otomano, o crescimento do nacionalismo e as disputas territoriais transformaram a região em um dos principais pontos de instabilidade europeia. A anexação da Bósnia-Herzegovina e as Guerras Balcânicas aprofundaram a rivalidade entre Sérvia e Áustria-Hungria.\n\nParalelamente, a industrialização modificou a natureza da guerra. Os Estados ampliaram seus exércitos, desenvolveram armamentos modernos, expandiram suas redes ferroviárias e criaram sistemas de mobilização capazes de colocar milhões de soldados em movimento.\n\nA Europa entrou no século XX com uma capacidade militar muito superior àquela existente algumas décadas antes.\n\nEntretanto, o aumento do poder militar não foi acompanhado por mecanismos igualmente eficientes de controle das crises internacionais.\n\nOs governos continuavam negociando, estabelecendo acordos e preservando relações diplomáticas, mas a confiança entre as potências havia se deteriorado.\n\nCada Estado procurava proteger sua segurança, enquanto interpretava as medidas dos adversários como possíveis ameaças. A busca por equilíbrio frequentemente produzia novas formas de competição.\n\nA guerra, porém, não estava predeterminada.\n\nAs rivalidades, os nacionalismos, o imperialismo, o militarismo e as alianças criaram as condições estruturais da crise, mas não obrigavam os governos a iniciar um conflito geral.\n\nA ruptura ocorreria em 1914, quando o assassinato de Francisco Ferdinando desencadeou uma crise diplomática que colocaria à prova todo o sistema internacional construído nas décadas anteriores.\n\nO atentado de Sarajevo não criou as rivalidades europeias. Ele atingiu um sistema já profundamente tensionado.\n\nCompreender as origens da Primeira Guerra Mundial significa, portanto, compreender como uma ordem internacional pode se tornar progressivamente instável, como rivalidades regionais podem adquirir dimensões continentais e como decisões políticas tomadas em momentos de crise podem produzir consequências muito superiores às inicialmente imaginadas por seus protagonistas.\n\nA Europa de 1914 não era um continente condenado inevitavelmente à guerra. Era um continente no qual a paz ainda existia, mas dependia de um equilíbrio diplomático cada vez mais difícil de preservar.\n\n**CRONOLOGIA ESSENCIAL — 1871–1914**\n\n| Ano | Acontecimento | Importância histórica |\n|---|---|---|\n| 1871 | Proclamação do Império Alemão | Criação de uma nova grande potência continental. |\n| 1871 | Tratado de Frankfurt | Cessão da Alsácia e de parte da Lorena à Alemanha. |\n| 1873 | Liga dos Três Imperadores | Aproximação entre Alemanha, Áustria-Hungria e Rússia. |\n| 1878 | Congresso de Berlim | Reorganização dos Bálcãs e ocupação austro-húngara da Bósnia-Herzegovina. |\n| 1879 | Aliança Dual | Aproximação militar formal entre Alemanha e Áustria-Hungria. |\n| 1882 | Tríplice Aliança | Entrada da Itália no bloco formado por Alemanha e Áustria-Hungria. |\n| 1884–1885 | Conferência de Berlim | Organização das regras da expansão colonial europeia na África. |\n| 1887 | Tratado de Resseguro | Entendimento de neutralidade entre Alemanha e Rússia. |\n| 1888 | Ascensão de Guilherme II | Início do reinado do novo imperador alemão. |\n| 1890 | Saída de Bismarck | Mudança na condução da política externa alemã. |\n| 1891–1894 | Aliança Franco-Russa | Formação de uma aproximação estratégica contra a pressão alemã. |\n| 1898 | Primeira Lei Naval alemã | Início de um programa de expansão da Marinha Imperial. |\n| 1900 | Segunda Lei Naval alemã | Ampliação dos objetivos de construção naval. |\n| 1904 | Entente Cordiale | Aproximação diplomática entre França e Grã-Bretanha. |\n| 1904–1905 | Guerra Russo-Japonesa | Derrota russa e exposição das fragilidades militares do império. |\n| 1905–1906 | Primeira Crise do Marrocos | Confronto diplomático entre Alemanha e França. |\n| 1906 | Lançamento do HMS Dreadnought | Nova etapa tecnológica da corrida naval. |\n| 1907 | Convenção Anglo-Russa | Redução das divergências entre Grã-Bretanha e Rússia. |\n| 1908 | Anexação da Bósnia-Herzegovina | Agravamento das tensões entre Áustria-Hungria, Sérvia e Rússia. |\n| 1911 | Segunda Crise do Marrocos | Nova confrontação diplomática entre Alemanha e França. |\n| 1912 | Primeira Guerra Balcânica | Derrota otomana e reorganização territorial dos Bálcãs. |\n| 1913 | Segunda Guerra Balcânica | Fortalecimento sérvio e aumento da instabilidade regional. |\n| 1913 | Plano XVII francês | Organização do planejamento militar francês. |\n| 1914 | Assassinato de Francisco Ferdinando | Início da crise diplomática que conduziria à guerra. |\n\n**GLOSSÁRIO HISTÓRICO**\n\n**Ausgleich:** Compromisso político de 1867 que reorganizou a monarquia dos Habsburgos na estrutura dual austro-húngara.\n\n**Bálcãs:** Região do sudeste europeu marcada por diversidade étnica, religiosa e linguística, além de disputas territoriais e rivalidades entre grandes potências.\n\n**Concerto Europeu:** Sistema de cooperação diplomática entre as grandes potências estabelecido após o Congresso de Viena.\n\n**Entente:** Entendimento diplomático entre Estados. Não significa necessariamente uma aliança militar formal.\n\n**Equilíbrio de poder:** Princípio segundo o qual a distribuição de forças entre os Estados deve impedir que uma potência alcance superioridade capaz de dominar as demais.\n\n**Imperialismo:** Política de expansão e dominação econômica, territorial ou política de um Estado sobre outros povos e regiões.\n\n**Militarismo:** Valorização da força militar e influência das instituições armadas na organização política e na condução do Estado.\n\n**Pan-eslavismo:** Movimento político e cultural que defendia a solidariedade ou aproximação entre os povos eslavos.\n\n**Paz Armada:** Período anterior a 1914 caracterizado pela ausência de uma guerra geral na Europa, mas acompanhado de intensa preparação militar e competição armamentista.\n\n**Plano Schlieffen:** Planejamento estratégico alemão destinado a enfrentar uma possível guerra em duas frentes, com uma ofensiva inicial contra a França.\n\n**Revanchismo:** Movimento político e nacionalista que defendia a recuperação de territórios perdidos e a superação de uma derrota nacional.\n\n**Tríplice Aliança:** Acordo entre Alemanha, Áustria-Hungria e Itália, formalizado em 1882.\n\n**Tríplice Entente:** Aproximação diplomática entre França, Rússia e Grã-Bretanha, consolidada por acordos entre 1891 e 1907.\n\n**Weltpolitik:** Orientação da política externa alemã que defendia maior influência internacional, presença colonial e capacidade naval.\n\n**Questão Oriental:** Conjunto de disputas políticas e estratégicas relacionadas ao enfraquecimento do Império Otomano e ao futuro de seus territórios.",
+  "bibliographicReferences": [
+    "**REFERÊNCIAS BIBLIOGRÁFICAS**",
+    "**1. Historiografia essencial**",
+    "**CLARK, Christopher.** *The Sleepwalkers: How Europe Went to War in 1914*. London: Allen Lane, 2012.",
+    "**FISCHER, Fritz.** *Germany's Aims in the First World War*. New York: W. W. Norton, 1967.",
+    "**MACMILLAN, Margaret.** *The War That Ended Peace: The Road to 1914*. New York: Random House, 2013.",
+    "**MOMBAUER, Annika.** *The Origins of the First World War: Controversies and Consensus*. London: Longman, 2002.",
+    "**MULLIGAN, William.** *The Origins of the First World War*. Cambridge: Cambridge University Press, 2010.",
+    "**OTTE, T. G.** *July Crisis: The World's Descent into War, Summer 1914*. Cambridge: Cambridge University Press, 2014.",
+    "**STEVENSON, David.** *Armaments and the Coming of War: Europe, 1904–1914*. Oxford: Clarendon Press, 1996.",
+    "**STRACHAN, Hew.** *The First World War*. Oxford: Oxford University Press, 2001.",
+    "**AFFLERBACH, Holger; STEVENSON, David (org.).** *An Improbable War? The Outbreak of World War I and European Political Culture Before 1914*. New York: Berghahn Books, 2007.",
+    "**2. Estudos sobre a Alemanha, o imperialismo e a corrida armamentista**",
+    "**BERGHAHN, Volker R.** *Germany and the Approach of War in 1914*. London: Macmillan, 1973.",
+    "**KENNEDY, Paul M.** *The Rise of the Anglo-German Antagonism, 1860–1914*. London: Allen & Unwin, 1980.",
+    "**SELIGMANN, Matthew S.** *The Royal Navy and the German Threat, 1901–1914*. Oxford: Oxford University Press, 2012.",
+    "**STEVENSON, David.** *Armaments and the Coming of War: Europe, 1904–1914*. Oxford: Clarendon Press, 1996.",
+    "**3. Estudos sobre os Bálcãs e a Europa Oriental**",
+    "**HALL, Richard C.** *The Balkan Wars, 1912–1913: Prelude to the First World War*. London: Routledge, 2000.",
+    "**JELAVICH, Barbara.** *History of the Balkans: Twentieth Century*. Cambridge: Cambridge University Press, 1983.",
+    "**CLARK, Christopher.** *The Sleepwalkers: How Europe Went to War in 1914*. London: Allen Lane, 2012.",
+    "**4. Fontes documentais e repositórios históricos**",
+    "- **1914–1918 Online: International Encyclopedia of the First World War** — estudos acadêmicos sobre as origens do conflito, imperialismo, alianças, nacionalismo, militarismo e diplomacia.",
+    "- **The National Archives (Reino Unido)** — documentos diplomáticos e militares britânicos.",
+    "- **Österreichisches Staatsarchiv (Áustria)** — documentação histórica da monarquia dos Habsburgos.",
+    "- **Politisches Archiv des Auswärtigen Amts (Alemanha)** — documentos da política externa alemã.",
+    "- **Archives diplomatiques (França)** — documentação da diplomacia francesa.",
+    "- **The National Archives of Serbia (Sérvia)** — documentação política e diplomática sérvia.",
+    "- **British Parliamentary Papers** — registros parlamentares e documentos oficiais britânicos.",
+    "**5. Documentos históricos de referência**",
+    "- Tratado de Frankfurt, 10 de maio de 1871.",
+    "- Tratado de Berlim, 13 de julho de 1878.",
+    "- Aliança Dual entre Alemanha e Áustria-Hungria, 7 de outubro de 1879.",
+    "- Tratado da Tríplice Aliança, 20 de maio de 1882.",
+    "- Tratado de Resseguro entre Alemanha e Rússia, 18 de junho de 1887.",
+    "- Leis Navais Alemãs de 1898 e 1900.",
+    "- Convenção militar franco-russa, 1892–1894.",
+    "- Entente Cordiale, 8 de abril de 1904.",
+    "- Convenção Anglo-Russa, 31 de agosto de 1907.",
+    "- Documentação diplomática da Crise da Bósnia, 1908–1909.",
+    "- Documentação da Primeira e da Segunda Crises do Marrocos, 1905–1906 e 1911.",
+    "- Tratados de Londres e Bucareste, relacionados às Guerras Balcânicas, 1913.",
+    "**FIM DO CAPÍTULO HISTÓRICO ACADÊMICO Nº 01**"
+  ]
 };

@@ -1,425 +1,216 @@
-import { AcademicChapter } from '../academicChaptersDatabase';
+import { AcademicChapter } from "../academicChaptersDatabase";
 
 export const CHAPTER_GUERRAS_MUNDIAIS_02: AcademicChapter = {
-  topicId: 202,
-  title: "O ESTOPIM DE 1914 E A CRISE DE JULHO",
-  subtitle: "Do assassinato de Francisco Ferdinando à entrada das grandes potências na guerra (28 de junho – 4 de agosto de 1914)",
-  authorCatedra: "COLEÇÃO III — HISTÓRIA DAS GUERRAS MUNDIAIS · Capítulo Histórico Acadêmico nº 02",
-  introduction: `Em 28 de junho de 1914, o assassinato do arquiduque Francisco Ferdinando, herdeiro do trono austro-húngaro, e de sua esposa, Sofia, em Sarajevo, desencadeou uma crise diplomática que, em pouco mais de cinco semanas, conduziu as principais potências europeias à guerra.
-
-O atentado foi o acontecimento imediato que precipitou a crise, mas não explica, isoladamente, a dimensão que ela alcançou. A transformação de um assassinato político nos Bálcãs em uma guerra entre grandes potências resultou de uma sequência de decisões governamentais, cálculos estratégicos, compromissos diplomáticos, receios militares e oportunidades políticas.
-
-Entre 28 de junho e 4 de agosto, governos de Viena, Berlim, São Petersburgo, Paris e Londres precisaram decidir como reagir aos acontecimentos. A Áustria-Hungria buscou impor uma solução à questão sérvia; a Alemanha ofereceu apoio ao seu aliado; a Rússia procurou impedir a derrota política e estratégica da Sérvia; a França apoiou sua aliada russa; e o Reino Unido tentou, inicialmente, preservar a possibilidade de mediação.
-
-O resultado não foi consequência automática de um mecanismo de alianças. Embora os compromissos diplomáticos e os planos militares tenham condicionado as escolhas, os governos conservaram, em diferentes momentos, possibilidades de negociação e contenção.
-
-Este capítulo examina a sequência dos acontecimentos, os interesses dos principais Estados, as decisões políticas e militares e os mecanismos pelos quais a crise regional se converteu em guerra europeia.`,
-  sections: [
+  "topicId": 202,
+  "title": "O ESTOPIM DE 1914 E A CRISE DE JULHO",
+  "subtitle": "Do assassinato de Francisco Ferdinando à entrada das grandes potências na guerra (28 de junho – 4 de agosto de 1914)",
+  "authorCatedra": "COLEÇÃO III — HISTÓRIA DAS GUERRAS MUNDIAIS · Bloco I — Primeira Guerra Mundial (1914–1918) · Capítulo Histórico Acadêmico nº 02",
+  "introduction": "**O ESTOPIM DE 1914 E A CRISE DE JULHO**\n**Do assassinato de Francisco Ferdinando à entrada das grandes potências na guerra**\n**28 de junho – 4 de agosto de 1914**\n\n**COLEÇÃO III — HISTÓRIA DAS GUERRAS MUNDIAIS**\n**Capítulo Histórico Acadêmico nº 02**\n\n**INTRODUÇÃO — O CAMINHO ENTRE SARAJEVO E A GUERRA EUROPEIA**\n\nEm 28 de junho de 1914, o assassinato do arquiduque Francisco Ferdinando, herdeiro do trono austro-húngaro, e de sua esposa, Sofia, em Sarajevo, desencadeou uma crise diplomática que, em pouco mais de cinco semanas, conduziu as principais potências europeias à guerra. O acontecimento, aparentemente localizado nos Bálcãs, transformou-se em uma ruptura de proporções continentais. O que começou como uma questão envolvendo a Áustria-Hungria e a Sérvia terminou por colocar em confronto Alemanha, Rússia, França e Reino Unido, arrastando consigo impérios, colônias e territórios de diferentes partes do mundo.\n\nA distância entre o atentado e a guerra, entretanto, não foi percorrida automaticamente. O assassinato não continha, por si só, a inevitabilidade de um conflito europeu. Entre o disparo de Gavrilo Princip e a declaração britânica de guerra à Alemanha, em 4 de agosto, houve reuniões ministeriais, consultas entre imperadores, negociações diplomáticas, ultimatos, mobilizações militares, propostas de mediação e decisões tomadas por governos que conheciam os riscos de uma guerra generalizada.\n\nA chamada **Crise de Julho** foi precisamente esse processo: uma sequência de acontecimentos e decisões por meio da qual uma crise balcânica ultrapassou os limites regionais e atingiu o sistema internacional europeu.\n\nPara compreender sua dimensão, é necessário observar duas temporalidades distintas. A primeira corresponde às tensões acumuladas ao longo das décadas anteriores: rivalidades imperiais, nacionalismos, disputas territoriais, competição militar, alianças diplomáticas e receios sobre o equilíbrio de poder. A segunda diz respeito às escolhas realizadas durante o verão europeu de 1914, quando os governos precisaram decidir se aceitariam compromissos, se recuariam diante das pressões ou se recorreriam à força.\n\nEssas duas dimensões se combinaram. As estruturas internacionais condicionaram as decisões, mas não as determinaram integralmente. Os tratados não obrigavam todos os governos a agir de maneira idêntica, e os planos militares não eliminavam completamente as alternativas diplomáticas. Ainda assim, as alianças, os cronogramas de mobilização e as concepções estratégicas tornaram cada recuo politicamente mais difícil e cada decisão militar potencialmente mais perigosa.\n\nA crise também revelou uma característica fundamental da política europeia anterior a 1914: os governos frequentemente interpretavam os movimentos de seus adversários como ameaças à própria segurança. A mobilização de um país, mesmo apresentada como medida defensiva, podia ser interpretada por outro como preparação para um ataque. A tentativa de demonstrar determinação podia ser recebida como provocação. E a busca por uma solução local podia desencadear reações internacionais que seus responsáveis não conseguiam controlar.\n\nO atentado de Sarajevo foi, portanto, o estopim de uma crise que encontrou um continente politicamente dividido, militarmente preparado e diplomaticamente desconfiado. Para entender como a Europa chegou à guerra, é preciso acompanhar os acontecimentos desde a questão sérvia até a entrada britânica no conflito.",
+  "sections": [
     {
-      number: "1",
-      title: "O CONTEXTO IMEDIATO: A QUESTÃO SÉRVIA E A MONARQUIA DOS HABSBURGOS",
-      content: `No início do século XX, a Áustria-Hungria enfrentava dificuldades estruturais para preservar sua unidade política. O Império Austro-Húngaro era uma monarquia multinacional, composta por diferentes povos, idiomas, tradições e movimentos nacionalistas.
-
-A expansão do nacionalismo entre os povos eslavos do sul representava um problema particularmente delicado para Viena. Sérvios, croatas, eslovenos e outros grupos estavam inseridos em um espaço político marcado por disputas territoriais e identitárias.
-
-A Sérvia, independente desde o século XIX, havia se tornado um importante centro de atração para movimentos nacionalistas eslavos. Parte de sua elite política defendia a união dos povos eslavos do sul em uma estrutura estatal mais ampla, projeto que ameaçava os interesses territoriais e a estabilidade interna da monarquia.
-
-A anexação austro-húngara da Bósnia-Herzegovina, em 1908, agravou essas tensões. A região possuía população eslava e mantinha vínculos culturais e políticos com a Sérvia. A incorporação definitiva ao Império foi considerada uma derrota pelos nacionalistas sérvios.
-
-A crise de 1908–1909 não provocou uma guerra, mas aprofundou a rivalidade entre os dois países. A Sérvia precisou recuar diante da pressão diplomática austro-húngara, apoiada pela Alemanha. O ressentimento político, entretanto, permaneceu.
-
-As Guerras Balcânicas de 1912 e 1913 ampliaram o poder regional sérvio. A Sérvia expandiu seu território e sua influência, enquanto a Áustria-Hungria passou a considerar o fortalecimento de Belgrado uma ameaça crescente à sua posição nos Bálcãs.
-
-Para setores da liderança austro-húngara, a questão sérvia havia deixado de ser apenas um problema diplomático. Era percebida como uma ameaça à sobrevivência política da própria monarquia.
-
-Essa percepção ajuda a explicar por que o assassinato de Francisco Ferdinando foi interpretado em Viena como uma oportunidade para resolver, pela força, uma rivalidade que se prolongava havia anos.`,
+      "number": "1",
+      "title": "O IMPÉRIO DOS HABSBURGOS E A QUESTÃO SÉRVIA",
+      "content": "No início do século XX, a Áustria-Hungria era uma das principais potências da Europa Central. Governada pela dinastia dos Habsburgos, constituía uma monarquia multinacional cuja unidade dependia da administração de territórios habitados por diferentes povos, línguas e tradições políticas. Alemães austríacos, húngaros, tchecos, eslovacos, poloneses, ucranianos, croatas, sérvios, eslovenos, romenos e italianos viviam sob estruturas políticas que não correspondiam necessariamente às suas identidades nacionais.\n\nO Império Austro-Húngaro havia sido reorganizado em 1867, por meio do Compromisso Austro-Húngaro, que estabeleceu a chamada Monarquia Dual. A partir daí, Áustria e Hungria passaram a compartilhar o mesmo monarca e determinadas instituições, especialmente os ministérios responsáveis pelas Relações Exteriores, pela Guerra e pelas Finanças comuns. Entretanto, cada metade do império possuía seu próprio governo e parlamento.\n\nEssa organização permitia preservar a posição privilegiada das elites austríacas e húngaras, mas também criava dificuldades para administrar os demais grupos nacionais. As reivindicações de autonomia, reconhecimento linguístico, participação política e reorganização territorial colocavam em questão a própria estrutura imperial.\n\nO nacionalismo sérvio representava um desafio particularmente sensível.\n\nA Sérvia havia conquistado autonomia em relação ao Império Otomano durante o século XIX e alcançado independência internacionalmente reconhecida em 1878. Seu desenvolvimento como Estado nacional foi acompanhado por projetos de expansão territorial e pela ideia de reunir populações eslavas do sul em uma unidade política mais ampla.\n\nEsse projeto era conhecido, em diferentes formulações, como uma aspiração de união dos eslavos meridionais. Não existia, contudo, uma única versão desse nacionalismo. Alguns defendiam a expansão territorial da Sérvia; outros imaginavam uma federação dos povos eslavos do sul; havia também correntes revolucionárias que consideravam a violência política um instrumento legítimo contra a dominação imperial.\n\nA existência de uma Sérvia independente e nacionalista constituía uma dificuldade estratégica para Viena. O problema não era apenas a possibilidade de perda de territórios. A monarquia temia que o exemplo sérvio estimulasse movimentos semelhantes entre os eslavos que já viviam dentro de suas fronteiras.\n\nSe os sérvios da Bósnia, da Croácia e de outras regiões passassem a considerar Belgrado como centro de referência política, a autoridade dos Habsburgos poderia ser progressivamente enfraquecida.\n\nA questão sérvia, portanto, ultrapassava os limites de uma disputa territorial. Estava relacionada à sobrevivência política de um império cuja unidade dependia do equilíbrio entre nacionalidades diferentes.",
+      "subsections": [
+        {
+          "number": "1.1.",
+          "title": "A anexação da Bósnia-Herzegovina e a crise de 1908",
+          "content": "A Bósnia-Herzegovina ocupava posição central nessa rivalidade. A região havia permanecido formalmente sob soberania otomana, mas desde o Congresso de Berlim de 1878 estava sob administração austro-húngara.\n\nDurante três décadas, Viena exerceu controle administrativo e militar sobre o território. Em 1908, decidiu anexá-lo formalmente, incorporando-o definitivamente à monarquia.\n\nA medida provocou uma crise internacional. A Sérvia protestou porque considerava a Bósnia uma região de importância histórica, cultural e nacional. A Rússia também demonstrou insatisfação, embora naquele momento não estivesse em condições de enfrentar militarmente a Alemanha e a Áustria-Hungria.\n\nA crise terminou com o reconhecimento internacional da anexação, em 1909, depois de forte pressão diplomática alemã sobre São Petersburgo e Belgrado.\n\nA Sérvia precisou recuar. O episódio, entretanto, deixou um ressentimento profundo entre os nacionalistas sérvios. A anexação foi interpretada como uma derrota e como demonstração de que Viena estava disposta a utilizar sua força para impedir a expansão da influência sérvia.\n\nPara a Áustria-Hungria, a anexação representava a consolidação de sua presença nos Bálcãs. Para os nacionalistas sérvios, significava a apropriação definitiva de uma região cuja população incluía importantes comunidades eslavas do sul.\n\nO conflito político entre os dois países tornou-se mais intenso."
+        },
+        {
+          "number": "1.2.",
+          "title": "As Guerras Balcânicas e o fortalecimento da Sérvia",
+          "content": "A situação se agravou novamente entre 1912 e 1913, durante as Guerras Balcânicas.\n\nNa Primeira Guerra Balcânica, Sérvia, Bulgária, Grécia e Montenegro formaram uma coalizão contra o Império Otomano. O objetivo era expulsar os otomanos de grande parte de seus territórios europeus e dividir as áreas conquistadas.\n\nA campanha militar foi bem-sucedida para os Estados balcânicos. O Império Otomano perdeu grande parte de suas possessões na Europa, enquanto a Sérvia ampliou consideravelmente sua área territorial e sua influência regional.\n\nA expansão sérvia provocou preocupação em Viena. O governo austro-húngaro temia que a Sérvia, fortalecida militarmente e politicamente, se tornasse um centro de atração para os movimentos nacionalistas existentes dentro do império.\n\nA Áustria-Hungria também se opôs à possibilidade de a Sérvia conquistar uma saída para o mar Adriático. Para impedir essa expansão, apoiou a criação de um Estado albanês independente, que funcionaria como barreira territorial entre os sérvios e o litoral adriático.\n\nA Segunda Guerra Balcânica, em 1913, colocou antigos aliados em confronto. A Bulgária atacou a Sérvia e a Grécia em razão de disputas sobre a divisão dos territórios conquistados. A Sérvia saiu novamente fortalecida.\n\nAo final das guerras, Belgrado possuía maior território, maior prestígio nacional e uma posição militar mais relevante.\n\nA monarquia dos Habsburgos, por sua vez, sentia que sua influência na região estava sendo progressivamente contestada. O problema era agravado pela incapacidade de encontrar uma solução política duradoura para as tensões nacionais internas.\n\nFoi nesse ambiente que o assassinato de Francisco Ferdinando ocorreu."
+        }
+      ]
     },
     {
-      number: "2",
-      title: "O ASSASSINATO DE FRANCISCO FERDINANDO — 28 DE JUNHO DE 1914",
-      content: `Em junho de 1914, o arquiduque Francisco Ferdinando visitou Sarajevo, capital da Bósnia-Herzegovina, território anexado pela Áustria-Hungria em 1908.
-
-A visita possuía significado político e militar. O arquiduque era herdeiro do trono e havia demonstrado interesse em reformas que poderiam reorganizar as relações entre os diferentes povos da monarquia.
-
-Sua presença em Sarajevo ocorreu em um ambiente de tensão nacionalista. Organizações clandestinas e círculos radicais sérvios e bósnios defendiam diferentes formas de resistência à dominação austro-húngara.
-
-Entre os participantes da conspiração estava Gavrilo Princip, jovem nacionalista bósnio de origem sérvia, ligado ao movimento revolucionário conhecido como Jovem Bósnia.
-
-A organização clandestina sérvia Mão Negra, associada a setores da inteligência militar sérvia, também aparece na investigação histórica sobre a preparação do atentado. Entretanto, a extensão exata do envolvimento de seus integrantes, assim como o grau de conhecimento e responsabilidade do governo sérvio, continua sendo objeto de debate historiográfico.
-
-Na manhã de 28 de junho, o cortejo oficial atravessou Sarajevo. Uma primeira tentativa de atentado fracassou quando uma bomba foi lançada contra o veículo do arquiduque, ferindo integrantes da comitiva e outras pessoas.
-
-Após cumprir parte da programação oficial, Francisco Ferdinando decidiu visitar os feridos. Durante o deslocamento, ocorreu um erro no percurso do automóvel, que acabou parando nas proximidades de onde se encontrava Gavrilo Princip.
-
-Princip aproximou-se do veículo e disparou contra o arquiduque e Sofia. Ambos morreram em consequência dos ferimentos.
-
-O assassinato provocou uma crise política de grandes proporções. Entretanto, a reação austro-húngara não foi imediata. Nas semanas seguintes, os dirigentes de Viena avaliaram como utilizar o acontecimento para impor uma solução à Sérvia.
-
-A questão central deixou de ser somente a identificação dos responsáveis pelo atentado. Passou a envolver a decisão política sobre como punir a Sérvia e quais riscos a monarquia estaria disposta a assumir.`,
+      "number": "2",
+      "title": "FRANCISCO FERDINANDO: O HERDEIRO E O FUTURO DA MONARQUIA",
+      "content": "Francisco Ferdinando não era apenas um membro da família imperial. Como herdeiro do trono, ocupava uma posição central no futuro político da Áustria-Hungria.\n\nNascido em 1863, tornou-se herdeiro depois de uma sucessão de acontecimentos que alteraram a linha sucessória dos Habsburgos. Seu tio, o imperador Francisco José, governava desde 1848, e a morte do príncipe herdeiro Rodolfo, em 1889, havia modificado a sucessão imperial. Posteriormente, a morte do arquiduque Carlos Luís, pai de Francisco Ferdinando, consolidou sua posição como sucessor.\n\nO arquiduque tinha uma relação complexa com a estrutura política do império. Embora fosse conservador em diversos aspectos, compreendia que a monarquia precisava enfrentar os problemas relacionados à diversidade nacional.\n\nEntre as possibilidades discutidas em seus círculos estava uma reorganização que ampliasse a participação dos eslavos do sul na estrutura imperial. Uma das propostas associadas a esse ambiente era a transformação da Monarquia Dual em uma estrutura mais ampla, que reduzisse a predominância política de austríacos e húngaros.\n\nA possibilidade de uma reorganização desse tipo produzia reações contraditórias. Para alguns, poderia fortalecer o império ao oferecer maior reconhecimento às nacionalidades. Para setores da elite húngara, representava uma ameaça aos privilégios existentes. Para nacionalistas sérvios que desejavam a separação das populações eslavas da monarquia, qualquer reforma que mantivesse esses povos sob o domínio dos Habsburgos continuaria sendo inaceitável.\n\nFrancisco Ferdinando também mantinha posições pessoais e políticas que o colocavam em conflito com diferentes setores da corte. Seu casamento com Sofia Chotek, de origem aristocrática, mas sem posição dinástica equivalente à dos Habsburgos, havia sido objeto de resistência e exigido uma renúncia formal de direitos sucessórios para seus descendentes.\n\nA visita do arquiduque à Bósnia, em junho de 1914, possuía, portanto, significado político e militar. Ela ocorria durante exercícios militares austro-húngaros na região e simbolizava a autoridade imperial sobre um território cuja incorporação ainda era contestada por nacionalistas sérvios.\n\nA escolha de 28 de junho também possuía uma dimensão simbólica. A data correspondia ao Vidovdan, celebrado na tradição sérvia como o Dia de São Vito, associado à memória da Batalha do Kosovo de 1389 e a elementos importantes da identidade nacional sérvia.\n\nA visita, assim, reunia elementos que poderiam ser interpretados como provocação por grupos nacionalistas radicais.",
+      "subsections": []
     },
     {
-      number: "3",
-      title: "A INVESTIGAÇÃO E A RESPONSABILIDADE SÉRVIA",
-      content: `Após o atentado, as autoridades austro-húngaras iniciaram investigações para identificar os responsáveis e reconstruir as conexões da conspiração.
-
-As investigações apontaram vínculos entre os jovens envolvidos no assassinato e indivíduos relacionados a redes nacionalistas sérvias. Entre os nomes investigados estavam integrantes de organizações clandestinas e militares que possuíam contatos com os conspiradores.
-
-Um dos personagens mais relevantes nesse contexto foi Dragutin Dimitrijević, conhecido como Apis, chefe da inteligência militar sérvia e figura associada à Mão Negra.
-
-A existência de contatos entre conspiradores e indivíduos ligados à estrutura militar sérvia é historicamente relevante. Contudo, é necessário distinguir três questões diferentes:
-
-1. A participação de indivíduos sérvios na preparação do atentado.
-2. O possível envolvimento de integrantes da inteligência militar sérvia.
-3. A responsabilidade institucional do governo sérvio pela operação.
-
-Essas três dimensões não são equivalentes.
-
-A historiografia não considera demonstrado que o governo sérvio, como instituição, tenha ordenado o assassinato. Há evidências de que pessoas ligadas a setores militares e nacionalistas contribuíram para a preparação da conspiração, mas a extensão do conhecimento e da participação das autoridades civis permanece discutida.
-
-A liderança austro-húngara, entretanto, passou a tratar o atentado como uma oportunidade para confrontar diretamente o Estado sérvio.
-
-A investigação, portanto, foi incorporada a uma estratégia política mais ampla. Em vez de limitar a resposta à responsabilização judicial dos envolvidos, setores do governo de Viena defenderam uma ação capaz de enfraquecer decisivamente a Sérvia.`,
+      "number": "3",
+      "title": "O ATENTADO DE SARAJEVO — 28 DE JUNHO DE 1914",
+      "content": "Na manhã de 28 de junho de 1914, Francisco Ferdinando e Sofia chegaram a Sarajevo para cumprir uma programação oficial. A capital da Bósnia-Herzegovina havia sido incorporada formalmente à Áustria-Hungria seis anos antes e permanecia marcada por tensões políticas e nacionais.\n\nO arquiduque percorreu as ruas da cidade em uma comitiva oficial. Ao longo do trajeto, vários conspiradores posicionados em diferentes pontos aguardavam uma oportunidade para atacar.\n\nOs conspiradores estavam ligados ao ambiente nacionalista revolucionário da Jovem Bósnia, movimento heterogêneo que reunia jovens contrários à dominação austro-húngara. Entre eles estavam indivíduos de origem sérvia e bósnia, influenciados por ideias nacionalistas, revolucionárias e antiautoritárias.\n\nA operação também possuía conexões com redes clandestinas sérvias. A organização conhecida como Mão Negra, cujo nome formal era União ou Morte, reunia oficiais e nacionalistas que defendiam a expansão da influência sérvia e a união dos eslavos do sul.\n\nO envolvimento de integrantes dessas redes na preparação do atentado é um dos aspectos mais importantes da investigação histórica. Entretanto, é necessário distinguir as organizações clandestinas, os militares que atuavam nelas e o governo sérvio como instituição. A existência de contatos e auxílio prestado por indivíduos ligados à estrutura militar não demonstra automaticamente que o gabinete sérvio tenha ordenado a operação.\n\nA primeira tentativa de atentado ocorreu quando um dos conspiradores lançou uma bomba contra o veículo do arquiduque. O artefato atingiu outro automóvel da comitiva, ferindo pessoas, mas não matou Francisco Ferdinando.\n\nO cortejo prosseguiu e o arquiduque realizou parte de sua programação. Depois, decidiu visitar os feridos no hospital. Durante o deslocamento, houve uma alteração equivocada no percurso dos veículos. O automóvel que transportava o casal acabou parando nas proximidades de Gavrilo Princip, um dos integrantes da conspiração.\n\nPrincip aproximou-se e disparou contra Francisco Ferdinando e Sofia. Os dois morreram em consequência dos ferimentos.\n\nO assassinato provocou indignação na corte austro-húngara e repercutiu rapidamente nas capitais europeias. O herdeiro de uma das mais antigas dinastias do continente havia sido morto em território imperial, por indivíduos vinculados a um movimento nacionalista hostil à monarquia.\n\nA notícia, porém, não levou imediatamente à guerra. O governo de Viena precisou avaliar a natureza da resposta, as condições militares e, sobretudo, a possibilidade de uma intervenção russa.\n\nO atentado havia criado uma oportunidade política, mas a decisão de transformar essa oportunidade em guerra ainda precisava ser tomada.",
+      "subsections": []
     },
     {
-      number: "4",
-      title: "VIENA DECIDE AGIR: O CAMINHO PARA O CONFRONTO",
-      content: `A morte de Francisco Ferdinando produziu forte indignação na corte austro-húngara. Contudo, a decisão de iniciar uma confrontação militar não foi uma reação puramente emocional.
-
-O ministro das Relações Exteriores, conde Leopold Berchtold, e o chefe do Estado-Maior, Franz Conrad von Hötzendorf, estavam entre os principais defensores de uma política mais agressiva contra a Sérvia.
-
-Conrad havia defendido anteriormente ações militares contra Belgrado. Para ele, a expansão da influência sérvia ameaçava a posição da monarquia nos Bálcãs.
-
-A crise de Sarajevo ofereceu a oportunidade política que setores belicistas aguardavam.
-
-O governo precisava, entretanto, considerar um risco fundamental: a possibilidade de a Rússia intervir em defesa da Sérvia.
-
-Uma guerra austro-sérvia poderia transformar-se em um conflito muito maior caso São Petersburgo decidisse apoiar militarmente Belgrado.
-
-Por essa razão, Viena procurou obter garantias de Berlim antes de tomar uma decisão definitiva.
-
-A liderança austro-húngara desejava agir com rapidez, evitando que outras potências tivessem tempo para organizar uma resposta diplomática ou pressionar pela mediação.
-
-A escolha de confrontar a Sérvia foi, portanto, resultado de uma combinação de interesses estratégicos, receios sobre a estabilidade imperial e avaliação das oportunidades oferecidas pela conjuntura internacional.`,
+      "number": "4",
+      "title": "A INVESTIGAÇÃO, A MÃO NEGRA E O PROBLEMA DA RESPONSABILIDADE SÉRVIA",
+      "content": "Depois do assassinato, as autoridades austro-húngaras iniciaram investigações para identificar os participantes da conspiração e reconstruir as conexões que permitiram a preparação do atentado.\n\nOs jovens envolvidos foram presos e interrogados. As investigações apontaram que armas e outros recursos haviam chegado aos conspiradores por meio de redes clandestinas que atravessavam a fronteira entre a Sérvia e a Bósnia.\n\nEntre os personagens mais importantes desse universo estava Dragutin Dimitrijević, conhecido como Apis. Oficial do Exército sérvio e chefe da inteligência militar, Dimitrijević estava associado à organização Mão Negra e possuía influência sobre setores nacionalistas.\n\nA relação entre a Mão Negra, a inteligência militar sérvia e o atentado é historicamente complexa. Alguns integrantes da rede participaram de atividades que facilitaram a circulação de armas e o deslocamento dos conspiradores. Outros possuíam contatos com os responsáveis pela operação.\n\nO problema está em determinar até que ponto essas ações eram conhecidas e autorizadas pelas autoridades civis sérvias.\n\nO governo de Nikola Pašić enfrentava uma situação delicada. A Sérvia possuía grupos nacionalistas radicais e setores militares que, em determinados momentos, agiam com autonomia considerável. O poder civil nem sempre controlava integralmente essas redes.\n\nIsso não elimina a responsabilidade de indivíduos ligados ao aparato sérvio, mas impede que se trate automaticamente a ação de determinados oficiais como uma decisão oficial do Estado.\n\nA investigação histórica exige, portanto, a separação de três níveis de responsabilidade.\n\nO primeiro é a responsabilidade direta dos conspiradores que participaram da preparação e execução do assassinato.\n\nO segundo corresponde à responsabilidade de indivíduos e redes clandestinas que facilitaram a operação, incluindo integrantes associados à inteligência militar sérvia.\n\nO terceiro diz respeito à responsabilidade institucional do governo sérvio. Nesse ponto, a documentação disponível não permite afirmar de maneira simples que o gabinete de Belgrado tenha ordenado o assassinato.\n\nA liderança austro-húngara, entretanto, passou a interpretar o atentado como uma oportunidade para confrontar diretamente a Sérvia. O objetivo deixou de ser apenas esclarecer a participação dos conspiradores e passou a envolver a redução do poder político e militar de Belgrado.\n\nA investigação, dessa maneira, foi incorporada a uma disputa estratégica que já existia havia anos.",
+      "subsections": []
     },
     {
-      number: "5",
-      title: "O CHEQUE EM BRANCO ALEMÃO — 5 E 6 DE JULHO",
-      content: `A Alemanha era a principal aliada da Áustria-Hungria. A relação entre os dois impérios constituía um dos pilares da política externa alemã.
-
-Após o atentado, representantes austro-húngaros procuraram o governo de Berlim para verificar se poderiam contar com apoio alemão em uma eventual ação contra a Sérvia.
-
-Nos dias 5 e 6 de julho de 1914, o imperador Guilherme II e o chanceler Theobald von Bethmann Hollweg transmitiram garantias de apoio ao aliado.
-
-Essa garantia ficou conhecida na historiografia como cheque em branco.
-
-O compromisso significava que a Alemanha apoiaria a Áustria-Hungria mesmo diante da possibilidade de uma escalada internacional. O governo alemão considerava importante preservar a credibilidade de sua aliança e impedir que a monarquia dos Habsburgos sofresse uma derrota política diante da Sérvia.
-
-A decisão também estava relacionada à percepção alemã de que a posição estratégica do país se deteriorava. O fortalecimento russo, a aproximação franco-russa e o entendimento entre Londres, Paris e São Petersburgo alimentavam receios de isolamento.
-
-Alguns dirigentes alemães acreditavam que uma confrontação futura com a Rússia seria cada vez mais desfavorável. Nesse contexto, uma ação contra a Sérvia poderia ser considerada uma oportunidade de fortalecer a posição austro-húngara antes que o equilíbrio estratégico se alterasse ainda mais.
-
-Entretanto, a garantia alemã teve consequências graves.
-
-Ao assegurar apoio a Viena, Berlim reduziu os incentivos para que o governo austro-húngaro aceitasse uma solução moderada. A decisão aumentou a confiança dos dirigentes que defendiam uma política de confronto.
-
-O cheque em branco não determinou automaticamente a guerra europeia, mas modificou significativamente o cálculo político de Viena e contribuiu para a escalada da crise.`,
+      "number": "5",
+      "title": "VIENA E A DECISÃO DE ENFRENTAR A SÉRVIA",
+      "content": "A morte de Francisco Ferdinando atingiu profundamente a monarquia. O imperador Francisco José, já idoso, havia perdido o herdeiro que deveria sucedê-lo. A corte enfrentava uma situação emocional e política delicada.\n\nEntretanto, a decisão de iniciar uma guerra contra a Sérvia não foi simplesmente uma reação de indignação.\n\nO ministro das Relações Exteriores, Leopold Berchtold, o chefe do Estado-Maior, Franz Conrad von Hötzendorf, e outros integrantes da liderança austro-húngara defendiam uma política mais dura contra Belgrado.\n\nConrad, em particular, havia defendido anteriormente a necessidade de uma ação militar contra a Sérvia. Para ele, o crescimento do poder sérvio representava uma ameaça progressiva à posição da monarquia nos Bálcãs.\n\nA morte do arquiduque oferecia uma justificativa política para enfrentar um adversário que Viena considerava cada vez mais perigoso.\n\nHavia, contudo, um obstáculo fundamental: a Rússia.\n\nA Rússia era a principal potência eslava e mantinha interesses estratégicos nos Bálcãs. Sua relação com a Sérvia não se limitava a afinidades culturais ou religiosas. A região era importante para a influência russa no sudeste europeu e para sua posição diplomática diante da Áustria-Hungria.\n\nUma guerra entre Viena e Belgrado poderia, portanto, provocar uma intervenção russa.\n\nA liderança austro-húngara sabia que não possuía condições seguras para enfrentar simultaneamente a Sérvia e a Rússia. Por isso, antes de agir, procurou saber se poderia contar com apoio alemão.\n\nA questão decisiva era determinar se Berlim sustentaria seu aliado mesmo diante da possibilidade de uma guerra mais ampla.",
+      "subsections": []
     },
     {
-      number: "6",
-      title: "A DECISÃO AUSTRO-HÚNGARA E A ELABORAÇÃO DO ULTIMATO",
-      content: `Em 7 de julho de 1914, o Conselho Ministerial austro-húngaro discutiu a resposta à Sérvia.
-
-A reunião revelou que a liderança política não pretendia simplesmente exigir uma investigação internacional ou uma punição limitada dos envolvidos.
-
-Havia uma orientação favorável a apresentar exigências que restringissem a autonomia política sérvia e permitissem à Áustria-Hungria intervir diretamente em assuntos internos do país.
-
-O objetivo era obrigar Belgrado a aceitar condições extremamente severas. Caso a Sérvia recusasse, Viena teria justificativa política para iniciar uma ação militar.
-
-A elaboração do ultimato foi acompanhada por uma preocupação diplomática: evitar que a França e a Rússia tivessem tempo suficiente para coordenar uma resposta.
-
-Por isso, a entrega do documento foi adiada até o retorno da visita oficial do presidente francês Raymond Poincaré e do primeiro-ministro René Viviani à Rússia.
-
-A escolha da data não foi um detalhe administrativo. Representou parte da estratégia austro-húngara para limitar a capacidade de reação diplomática dos aliados da Sérvia.`,
+      "number": "6",
+      "title": "O CHEQUE EM BRANCO — A GARANTIA ALEMÃ DE 5 E 6 DE JULHO",
+      "content": "A Alemanha era o principal aliado da Áustria-Hungria. Desde a formação da aliança entre os dois impérios, a segurança alemã estava profundamente relacionada à preservação da posição austro-húngara na Europa Central e nos Bálcãs.\n\nA visita do enviado austro-húngaro Alexander Hoyos a Berlim, no início de julho, teve como objetivo obter uma garantia clara de apoio alemão.\n\nNos dias 5 e 6 de julho de 1914, o imperador Guilherme II e o chanceler Theobald von Bethmann Hollweg transmitiram aos representantes austro-húngaros a garantia de que a Alemanha apoiaria seu aliado mesmo diante de uma eventual intervenção russa.\n\nEssa promessa ficou conhecida como **cheque em branco**.\n\nA expressão descreve a amplitude do apoio alemão. Berlim não apresentou uma garantia limitada a uma situação específica. Transmitiu a Viena a confiança de que poderia agir contra a Sérvia sem recear o abandono alemão.\n\nA decisão possuía diferentes motivações.\n\nEm primeiro lugar, a Alemanha desejava preservar a credibilidade de sua aliança. Se a Áustria-Hungria fosse humilhada pela Sérvia, a posição alemã na Europa Central também seria enfraquecida.\n\nEm segundo lugar, setores da liderança alemã consideravam que o equilíbrio estratégico estava se tornando progressivamente desfavorável. A Rússia ampliava sua capacidade militar, a França permanecia aliada aos russos e o entendimento diplomático entre França, Rússia e Reino Unido aumentava a preocupação alemã com um possível cerco estratégico.\n\nEm terceiro lugar, alguns dirigentes acreditavam que uma confrontação com a Rússia poderia tornar-se mais difícil no futuro, à medida que o poder militar russo crescesse. Essa percepção alimentou a ideia de que uma crise em 1914 poderia representar uma oportunidade de resolver problemas estratégicos antes que as condições se deteriorassem ainda mais.\n\nO cheque em branco teve consequências imediatas sobre o comportamento de Viena.\n\nAo receber a garantia alemã, os dirigentes austro-húngaros passaram a considerar menos provável que uma ação contra a Sérvia resultasse em isolamento diplomático. A possibilidade de uma intervenção russa continuava existindo, mas a presença alemã alterava radicalmente o cálculo.\n\nIsso não significa que Berlim tivesse decidido formalmente iniciar uma guerra europeia naquele momento. Alguns dirigentes alemães esperavam que a Rússia recuasse ou que o conflito permanecesse limitado aos Bálcãs. Entretanto, ao oferecer apoio amplo, a Alemanha contribuiu para reduzir os incentivos de Viena à moderação.\n\nO cheque em branco foi, assim, um dos momentos decisivos da crise. Não tornou a guerra inevitável, mas fortaleceu a disposição austro-húngara para adotar uma política de confronto.",
+      "subsections": []
     },
     {
-      number: "7",
-      title: "O ULTIMATO DE 23 DE JULHO DE 1914",
-      content: `Às 18 horas de 23 de julho, o representante austro-húngaro em Belgrado entregou ao governo sérvio um ultimato com prazo de 48 horas.
-
-O documento continha dez exigências.
-
-Entre elas estavam:
-
-- Reprimir publicações consideradas hostis à Áustria-Hungria.
-- Dissolver organizações nacionalistas consideradas subversivas.
-- Eliminar materiais de propaganda antiaustro-húngara.
-- Afastar funcionários e oficiais envolvidos em atividades contra a monarquia.
-- Colaborar na investigação e repressão de movimentos considerados subversivos.
-- Permitir a participação de representantes austro-húngaros em determinadas medidas investigativas realizadas em território sérvio.
-
-A exigência mais controversa envolvia a participação de autoridades austro-húngaras em procedimentos de investigação dentro da própria Sérvia.
-
-A aceitação integral dessa condição significaria uma limitação significativa da soberania sérvia.
-
-O prazo de apenas 48 horas também reduzia o espaço para negociações.
-
-O ultimato foi elaborado de maneira a criar um dilema para Belgrado: aceitá-lo integralmente significaria comprometer sua autonomia; recusá-lo ofereceria a Viena uma justificativa para iniciar a guerra.
-
-A severidade do documento é um dos elementos centrais para compreender a responsabilidade austro-húngara na escalada da crise.`,
+      "number": "7",
+      "title": "A REUNIÃO DE 7 DE JULHO E A ELABORAÇÃO DE UMA POLÍTICA DE CONFRONTO",
+      "content": "Em 7 de julho de 1914, o Conselho Ministerial austro-húngaro reuniu-se para discutir a resposta ao atentado.\n\nA reunião revelou divergências sobre a forma de agir. Alguns representantes demonstravam preocupação com as consequências internacionais de uma guerra contra a Sérvia. Outros defendiam que uma resposta exclusivamente diplomática seria insuficiente.\n\nA posição favorável à confrontação prevaleceu.\n\nO objetivo passou a ser a elaboração de exigências que o governo sérvio dificilmente pudesse aceitar integralmente. Caso Belgrado recusasse as condições, Viena teria uma justificativa diplomática para iniciar a guerra.\n\nA decisão era particularmente importante porque o governo austro-húngaro não pretendia apenas exigir a punição dos participantes do atentado. Desejava enfraquecer as estruturas nacionalistas sérvias e limitar a capacidade de Belgrado de apoiar movimentos contrários à monarquia.\n\nO ultimato deveria atingir a autonomia política do Estado sérvio.\n\nA preparação do documento também foi influenciada pelo calendário diplomático. O presidente francês Raymond Poincaré e o primeiro-ministro René Viviani estavam prestes a realizar uma visita oficial à Rússia. Viena considerou conveniente apresentar suas exigências quando os dirigentes franceses estivessem afastados de Paris, dificultando a coordenação imediata entre França e Rússia.\n\nO adiamento da entrega do ultimato não foi, portanto, uma simples questão administrativa. Fez parte de uma estratégia diplomática destinada a reduzir a capacidade de reação dos aliados da Sérvia.\n\nDurante os dias seguintes, o governo austro-húngaro procurou construir uma justificativa política e documental para a ação. A preparação das exigências avançou enquanto as demais potências ainda não conheciam plenamente a decisão de Viena.",
+      "subsections": []
     },
     {
-      number: "8",
-      title: "A RESPOSTA SÉRVIA — 25 DE JULHO DE 1914",
-      content: `O governo sérvio, liderado pelo primeiro-ministro Nikola Pašić, precisava decidir como responder às exigências austro-húngaras.
-
-Belgrado reconhecia que uma guerra contra a Áustria-Hungria seria extremamente perigosa. A Sérvia havia enfrentado conflitos recentes e não possuía condições de sustentar facilmente uma guerra prolongada contra uma grande potência.
-
-Em 25 de julho, o governo apresentou sua resposta.
-
-A Sérvia aceitou a maior parte das exigências, mas apresentou reservas quanto aos pontos que considerava incompatíveis com sua Constituição e com sua soberania.
-
-A principal divergência dizia respeito à participação de autoridades austro-húngaras em investigações e procedimentos judiciais realizados em território sérvio.
-
-O governo de Belgrado afirmou que poderia colaborar com a investigação, mas não aceitaria que agentes estrangeiros exercessem diretamente funções dentro de sua estrutura jurídica e administrativa.
-
-A resposta foi considerada conciliatória por diversos observadores, pois a Sérvia havia aceitado grande parte das exigências.
-
-Entretanto, Viena não a considerou suficiente.
-
-O representante austro-húngaro rompeu as relações diplomáticas e deixou Belgrado.
-
-A decisão demonstrou que o objetivo do governo austro-húngaro não era apenas obter concessões. A liderança de Viena estava disposta a avançar para uma confrontação militar.`,
+      "number": "8",
+      "title": "O ULTIMATO DE 23 DE JULHO DE 1914",
+      "content": "Às 18 horas de 23 de julho, o representante austro-húngaro em Belgrado, Wladimir Giesl, entregou ao governo sérvio um ultimato com prazo de apenas 48 horas.\n\nO documento apresentava dez exigências e acusava a Sérvia de permitir a existência de movimentos hostis à monarquia dos Habsburgos.\n\nEntre as exigências estavam a repressão de publicações consideradas contrárias à Áustria-Hungria, a dissolução de organizações nacionalistas, a eliminação de materiais de propaganda antiaustro-húngara e o afastamento de funcionários e oficiais envolvidos em atividades consideradas subversivas.\n\nTambém se exigia a colaboração das autoridades sérvias na investigação e repressão dos movimentos nacionalistas.\n\nO ponto mais controverso dizia respeito à participação de representantes austro-húngaros em determinadas medidas investigativas realizadas em território sérvio.\n\nEssa condição atingia diretamente a soberania do país. A presença de autoridades estrangeiras em procedimentos internos poderia representar uma forma de intervenção na administração judicial e policial sérvia.\n\nO documento não se limitava a exigir cooperação diplomática. Procurava impor uma participação direta de agentes austro-húngaros em atividades que deveriam estar sob a autoridade do Estado sérvio.\n\nO prazo de 48 horas agravava a situação. O governo sérvio tinha pouco tempo para analisar as exigências, consultar seus representantes e avaliar as consequências jurídicas e políticas de uma resposta.\n\nO ultimato foi construído de maneira a colocar Belgrado diante de um dilema: aceitar integralmente as condições significaria comprometer aspectos importantes de sua autonomia; recusá-las permitiria que Viena apresentasse a rejeição como justificativa para uma ação militar.\n\nA severidade do documento tornou-se um dos principais elementos para avaliar a responsabilidade austro-húngara na escalada.\n\nA partir daquele momento, a crise deixou de ser uma questão restrita aos governos de Viena e Belgrado. As demais potências precisavam decidir como reagir.",
+      "subsections": []
     },
     {
-      number: "9",
-      title: "A TENTATIVA DE MEDIAÇÃO INTERNACIONAL",
-      content: `Enquanto a crise se agravava, outras potências tentavam impedir que o confronto se transformasse em uma guerra europeia.
-
-O secretário britânico das Relações Exteriores, Edward Grey, procurou promover uma solução diplomática.
-
-O Reino Unido não possuía uma obrigação automática de entrar em guerra em defesa da França ou da Rússia. Seus compromissos com essas potências eram diferentes de uma aliança militar formal.
-
-Grey propôs mecanismos de mediação e conferência internacional, buscando aproximar as posições de Viena e São Petersburgo.
-
-A Alemanha, entretanto, não apoiou de maneira efetiva a proposta britânica naquele momento. O governo alemão continuava defendendo que a crise deveria ser tratada principalmente entre Áustria-Hungria e Sérvia.
-
-A Rússia, por sua vez, considerava inaceitável que a Sérvia fosse humilhada ou submetida à intervenção austro-húngara.
-
-A França apoiava a posição russa, embora também procurasse evitar que a crise evoluísse para uma guerra geral.
-
-As iniciativas diplomáticas não foram suficientes para interromper a escalada.
-
-A crise demonstrava que a preservação da paz dependia não apenas da existência de canais diplomáticos, mas da disposição política dos governos em utilizá-los.`,
+      "number": "9",
+      "title": "A RESPOSTA SÉRVIA — 25 DE JULHO DE 1914",
+      "content": "O primeiro-ministro sérvio, Nikola Pašić, compreendia que uma guerra contra a Áustria-Hungria seria extremamente perigosa.\n\nA Sérvia havia participado de duas guerras balcânicas em um período muito curto. Embora tivesse ampliado seu território e sua influência, suas forças militares estavam cansadas e o país precisava reorganizar sua administração, suas finanças e suas estruturas de defesa.\n\nUma nova guerra contra uma potência muito superior em recursos materiais representava um risco existencial.\n\nO governo sérvio procurou, portanto, evitar uma ruptura imediata. Em 25 de julho, apresentou sua resposta ao ultimato.\n\nBelgrado aceitou grande parte das exigências austro-húngaras. Comprometeu-se a reprimir atividades nacionalistas, dissolver organizações consideradas subversivas, combater a propaganda hostil à monarquia e adotar medidas contra indivíduos envolvidos em ações contra os interesses austro-húngaros.\n\nEntretanto, apresentou reservas quanto às condições que considerava incompatíveis com sua Constituição e com a soberania nacional.\n\nA principal divergência estava relacionada à participação direta de representantes austro-húngaros em procedimentos investigativos dentro da Sérvia.\n\nO governo sérvio afirmou que poderia colaborar com a investigação, fornecer informações e permitir que as autoridades austro-húngaras recebessem os resultados das diligências. Não aceitaria, porém, que agentes estrangeiros exercessem diretamente funções de investigação em território sérvio.\n\nBelgrado também demonstrou disposição para submeter determinadas questões à arbitragem internacional.\n\nA resposta foi considerada conciliatória por vários observadores. O governo sérvio havia aceitado a maior parte das exigências e procurado construir uma solução que evitasse a guerra.\n\nA reação de Viena, entretanto, foi negativa.\n\nO representante austro-húngaro rompeu as relações diplomáticas e deixou Belgrado. A decisão indicava que o governo imperial não estava disposto a considerar as concessões sérvias como base suficiente para uma solução negociada.\n\nO episódio é central para a compreensão da crise. A Sérvia não aceitou integralmente o ultimato, mas tampouco o rejeitou de maneira geral. A resposta abriu possibilidades de negociação que não foram aproveitadas de forma efetiva pela liderança austro-húngara.\n\nA questão passou a ser se as demais potências conseguiriam impedir que a decisão de Viena produzisse uma guerra mais ampla.",
+      "subsections": []
     },
     {
-      number: "10",
-      title: "A DECLARAÇÃO DE GUERRA À SÉRVIA — 28 DE JULHO",
-      content: `Em 28 de julho de 1914, a Áustria-Hungria declarou guerra à Sérvia.
-
-O governo de Viena havia decidido transformar a crise diplomática em uma operação militar.
-
-A declaração de guerra marcou a passagem definitiva da confrontação política para o conflito armado.
-
-Belgrado foi bombardeada pelas forças austro-húngaras, enquanto o governo sérvio procurava organizar sua defesa.
-
-A Rússia passou a enfrentar uma decisão estratégica cada vez mais difícil.
-
-Se permanecesse passiva, poderia permitir a derrota da Sérvia e o fortalecimento da influência austro-húngara nos Bálcãs. Se interviesse militarmente, correria o risco de enfrentar a Alemanha.
-
-A crise regional começava a ameaçar diretamente o equilíbrio europeu.`,
+      "number": "10",
+      "title": "A DIPLOMACIA EUROPEIA E A TENTATIVA DE MEDIAÇÃO",
+      "content": "O governo britânico acompanhava a crise com crescente preocupação.\n\nO secretário das Relações Exteriores, Edward Grey, compreendia que uma guerra entre Áustria-Hungria e Sérvia poderia provocar uma reação russa e, consequentemente, uma confrontação entre os grandes Estados europeus.\n\nO Reino Unido não possuía uma obrigação automática de entrar em guerra em defesa da Sérvia. Seus compromissos com França e Rússia eram diferentes de uma aliança militar formal que determinasse uma intervenção imediata em qualquer conflito continental.\n\nLondres mantinha, entretanto, interesses estratégicos importantes. A preservação do equilíbrio europeu, a segurança das rotas marítimas e a manutenção da Bélgica como Estado neutro eram elementos fundamentais de sua política externa.\n\nGrey procurou promover uma solução diplomática por meio de conversações entre as potências.\n\nA proposta britânica consistia em reunir representantes de diferentes Estados para mediar a disputa e impedir que a crise austro-sérvia se transformasse em uma guerra geral.\n\nA iniciativa encontrou dificuldades.\n\nViena não desejava que as demais potências limitassem sua liberdade de ação contra a Sérvia. Berlim, por sua vez, insistia inicialmente que a questão deveria ser resolvida diretamente entre a Áustria-Hungria e Belgrado.\n\nA Rússia considerava inaceitável uma derrota sérvia que fortalecesse a posição austro-húngara nos Bálcãs. A França, ligada à Rússia por uma aliança militar, procurava preservar a posição de seu aliado sem provocar uma ruptura diplomática prematura.\n\nO problema era que cada governo interpretava a crise a partir de seus próprios interesses estratégicos.\n\nPara Viena, aceitar uma mediação internacional poderia significar perder a oportunidade de enfraquecer a Sérvia.\n\nPara Berlim, pressionar excessivamente a Áustria-Hungria poderia comprometer a aliança entre os dois impérios.\n\nPara São Petersburgo, abandonar Belgrado significaria uma perda de prestígio e influência regional.\n\nPara Paris, permitir que a Rússia fosse isolada poderia comprometer a segurança francesa diante da Alemanha.\n\nPara Londres, o desafio consistia em impedir que o sistema europeu fosse destruído por uma disputa que ainda poderia ser negociada.\n\nAs propostas de mediação não conseguiram interromper o processo. A diplomacia continuava funcionando, mas já não conseguia produzir um compromisso aceito pelos principais participantes.",
+      "subsections": []
     },
     {
-      number: "11",
-      title: "A RÚSSIA E A ESCALADA DA MOBILIZAÇÃO",
-      content: `A Rússia possuía interesses estratégicos nos Bálcãs e mantinha relações políticas e culturais com a Sérvia.
-
-A derrota sérvia poderia representar uma perda significativa de influência russa na região.
-
-O ministro das Relações Exteriores, Sergei Sazonov, defendia que a Rússia não deveria aceitar passivamente uma ação austro-húngara capaz de alterar o equilíbrio balcânico.
-
-Nos últimos dias de julho, o governo russo passou a considerar medidas militares de mobilização.
-
-Em 29 de julho, ocorreu uma mobilização parcial em determinados distritos militares russos. A medida tinha como objetivo pressionar a Áustria-Hungria e demonstrar que a Rússia não permaneceria indiferente ao conflito.
-
-Entretanto, a mobilização parcial apresentava dificuldades operacionais. Os planos militares russos estavam vinculados a estruturas mais amplas de mobilização e preparação contra os adversários potenciais.
-
-Em 30 de julho, o czar Nicolau II autorizou a mobilização geral russa, que seria executada a partir do dia seguinte.
-
-Essa decisão teve consequências decisivas.
-
-A Alemanha interpretou a mobilização russa como uma ameaça direta à sua segurança. Como a estratégia militar alemã considerava a possibilidade de uma guerra simultânea contra Rússia e França, o tempo passou a ser visto como um fator fundamental.
-
-A mobilização russa não foi o único elemento responsável pela guerra, mas contribuiu diretamente para a aceleração da crise.`,
+      "number": "11",
+      "title": "A DECLARAÇÃO DE GUERRA À SÉRVIA — 28 DE JULHO",
+      "content": "Em 28 de julho de 1914, a Áustria-Hungria declarou guerra à Sérvia.\n\nA decisão transformou a crise diplomática em conflito armado. A partir daquele momento, as forças austro-húngaras passaram a conduzir operações militares contra o Estado sérvio.\n\nA guerra começou em uma região que já havia sido palco de conflitos recentes. Os Bálcãs estavam marcados por disputas territoriais, rivalidades nacionais e pela retração do Império Otomano.\n\nBelgrado, situada próxima à fronteira austro-húngara, tornou-se um dos primeiros alvos das operações militares. O bombardeio da cidade começou na madrugada de 29 de julho.\n\nO governo sérvio procurou organizar sua defesa e preservar a capacidade de resistência. Entretanto, a dimensão do conflito já não dependia apenas dos dois países.\n\nA Rússia precisava decidir se aceitaria a derrota sérvia ou se adotaria medidas militares para impedir a expansão da influência austro-húngara.\n\nA guerra austro-sérvia havia criado exatamente o problema que Viena desejava resolver pela força: a possibilidade de uma intervenção russa.\n\nO governo russo passou a considerar que sua credibilidade internacional estava em jogo. Se permitisse que a Sérvia fosse derrotada sem reação, poderia perder influência nos Bálcãs e transmitir a impressão de que não tinha capacidade ou disposição para defender seus interesses.\n\nA crise entrou em uma nova fase.",
+      "subsections": []
     },
     {
-      number: "12",
-      title: "A ALEMANHA E A LÓGICA DA GUERRA EM DUAS FRENTES",
-      content: `A posição geográfica alemã representava um problema estratégico.
-
-Em caso de guerra contra a Rússia, a Alemanha também precisava considerar a possibilidade de intervenção francesa.
-
-O planejamento militar alemão estava organizado em torno da necessidade de evitar uma guerra prolongada em duas frentes.
-
-O planejamento associado ao chamado Plano Schlieffen previa concentrar inicialmente o esforço militar contra a França, buscando derrotá-la rapidamente antes de transferir forças para o leste.
-
-A execução do plano dependia de uma ofensiva através da Bélgica, país cuja neutralidade havia sido reconhecida internacionalmente.
-
-A lógica militar produziu uma situação perigosa: a mobilização russa poderia desencadear uma sequência de decisões alemãs que tornariam provável a guerra contra a França.
-
-A liderança política alemã enfrentava, portanto, uma escolha entre continuar tentando limitar a crise ou adotar medidas militares que poderiam ampliar o conflito.
-
-Em 1º de agosto, a Alemanha declarou guerra à Rússia.
-
-No mesmo dia, iniciou sua mobilização geral. A França também adotou medidas de mobilização.
-
-A crise havia ultrapassado definitivamente o conflito austro-sérvio.`,
+      "number": "12",
+      "title": "A RÚSSIA, OS BÁLCÃS E O PROBLEMA DA MOBILIZAÇÃO",
+      "content": "A Rússia era um império de enormes dimensões territoriais e possuía interesses estratégicos que se estendiam da Europa Oriental ao Mediterrâneo.\n\nNos Bálcãs, sua influência estava relacionada a fatores diplomáticos, religiosos, culturais e geopolíticos. A Rússia apresentava-se como defensora de interesses eslavos e ortodoxos, embora suas decisões fossem guiadas também por objetivos de poder e segurança.\n\nA Sérvia ocupava posição importante nessa política.\n\nA derrota sérvia poderia permitir que a Áustria-Hungria consolidasse sua influência regional e enfraquecesse a posição russa. Para São Petersburgo, aceitar passivamente a ação de Viena significaria uma derrota diplomática que poderia repercutir em outras áreas da política internacional.\n\nO ministro das Relações Exteriores, Sergei Sazonov, defendia que a Rússia precisava demonstrar firmeza.\n\nO problema era militar.\n\nA mobilização de um grande exército imperial exigia tempo, transporte ferroviário, concentração de tropas, distribuição de equipamentos e preparação de unidades. A Rússia não podia simplesmente deslocar todas as suas forças de um dia para o outro.\n\nOs planos de mobilização também estavam relacionados à possibilidade de uma guerra contra a Alemanha. A preparação contra um adversário podia interferir diretamente na organização das operações contra o outro.\n\nNos dias 29 e 30 de julho, o governo russo avançou de medidas parciais para a decisão de mobilização geral. A sequência foi marcada por ordens, hesitações e mudanças de orientação entre o czar Nicolau II e seus ministros e comandantes militares.\n\nA mobilização parcial havia sido concebida como uma forma de pressionar a Áustria-Hungria sem provocar imediatamente uma guerra com a Alemanha. Entretanto, os responsáveis pelo planejamento militar argumentavam que uma mobilização limitada poderia criar dificuldades operacionais caso o conflito se ampliasse.\n\nEm 30 de julho, Nicolau II autorizou a mobilização geral. A ordem foi executada a partir do dia seguinte.\n\nA decisão foi interpretada em Berlim como uma ameaça direta.\n\nPara os alemães, a mobilização russa não era apenas uma demonstração diplomática. Representava o início de um processo militar que poderia colocar em risco a segurança do país.\n\nA partir daí, a crise passou a ser dominada pela relação entre mobilização, tempo e estratégia.",
+      "subsections": []
     },
     {
-      number: "13",
-      title: "A FRANÇA E O COMPROMISSO COM A RÚSSIA",
-      content: `A França possuía uma aliança militar com a Rússia desde a década de 1890.
-
-Essa relação tinha como objetivo principal evitar o isolamento francês diante do poder alemão.
-
-A França havia perdido a Alsácia-Lorena após a Guerra Franco-Prussiana de 1870–1871 e considerava a Alemanha sua principal ameaça estratégica no continente.
-
-Em julho de 1914, o presidente Raymond Poincaré e o primeiro-ministro René Viviani encontravam-se em visita oficial à Rússia.
-
-A presença dos dirigentes franceses em São Petersburgo durante parte da crise dificultou a comunicação diplomática direta com Paris, embora não tenha impedido a atuação dos representantes franceses.
-
-A França procurou preservar a aliança com a Rússia e evitar que o governo russo recuasse diante das pressões austro-alemãs.
-
-Em 1º de agosto, a França iniciou sua mobilização geral.
-
-A Alemanha declarou guerra à França em 3 de agosto.
-
-A participação francesa demonstrou que a crise não poderia mais ser compreendida apenas como uma disputa entre Viena e Belgrado.`,
+      "number": "13",
+      "title": "A ALEMANHA E O MEDO DA GUERRA EM DUAS FRENTES",
+      "content": "A posição geográfica da Alemanha representava um desafio estratégico. O país estava situado entre duas grandes potências militares: França, a oeste, e Rússia, a leste.\n\nUma guerra simultânea contra os dois Estados era considerada um dos piores cenários possíveis pelo Estado-Maior alemão.\n\nA Rússia possuía um território vasto e uma população numerosa, mas precisava de tempo para mobilizar suas forças. A França, por outro lado, possuía um exército organizado e uma aliança militar com os russos.\n\nA estratégia alemã procurava evitar que os dois adversários conseguissem coordenar suas operações durante um período prolongado.\n\nO planejamento militar associado ao Plano Schlieffen previa concentrar inicialmente a maior parte do esforço contra a França, procurando derrotá-la rapidamente antes de deslocar forças para o leste.\n\nA ideia era evitar uma guerra prolongada em duas frentes.\n\nO plano estava associado à necessidade de uma ofensiva rápida através de Luxemburgo e da Bélgica, contornando parte das fortificações francesas e avançando em direção ao território francês.\n\nA estratégia possuía implicações políticas graves. A Bélgica era um Estado neutro cuja neutralidade havia sido reconhecida internacionalmente, inclusive pela Alemanha.\n\nA invasão de seu território poderia provocar a entrada britânica na guerra.\n\nMesmo assim, a lógica do planejamento militar alemão considerava que a rapidez operacional era fundamental. A mobilização russa, interpretada como ameaça imediata, aumentava a pressão para que Berlim tomasse decisões rapidamente.\n\nA liderança alemã enfrentava uma situação perigosa: permitir que a Rússia completasse sua mobilização poderia significar enfrentar um adversário cada vez mais preparado; agir contra a Rússia poderia desencadear a entrada francesa; e atacar a França exigiria atravessar territórios neutros.\n\nO planejamento militar começou a reduzir o espaço de manobra diplomática.\n\nEm 1º de agosto de 1914, a Alemanha declarou guerra à Rússia.\n\nA decisão marcou a passagem definitiva de uma crise balcânica para uma guerra entre grandes potências.",
+      "subsections": []
     },
     {
-      number: "14",
-      title: "A BÉLGICA E A ENTRADA BRITÂNICA",
-      content: `A entrada britânica na guerra esteve diretamente relacionada à invasão alemã da Bélgica.
-
-Desde o Tratado de Londres de 1839, a neutralidade belga possuía reconhecimento internacional e garantia das potências signatárias.
-
-O território belga tinha importância estratégica para o planejamento militar alemão.
-
-A ofensiva alemã contra a França deveria atravessar a Bélgica, permitindo contornar parte das defesas francesas e avançar em direção ao território francês.
-
-Em 2 de agosto, a Alemanha apresentou exigências à Bélgica, solicitando passagem de suas tropas pelo território belga.
-
-O governo belga recusou a proposta e afirmou que defenderia sua neutralidade.
-
-Em 3 de agosto, a Alemanha declarou guerra à França.
-
-Na madrugada de 4 de agosto, tropas alemãs atravessaram a fronteira belga.
-
-A invasão representou uma violação da neutralidade do país e alterou decisivamente a posição britânica.
-
-O Reino Unido havia mantido debates internos sobre sua participação em uma eventual guerra continental. Entretanto, a invasão da Bélgica fortaleceu os argumentos daqueles que defendiam a intervenção.
-
-Em 4 de agosto, o governo britânico declarou guerra à Alemanha.
-
-A entrada britânica ampliou significativamente a dimensão internacional do conflito.`,
+      "number": "14",
+      "title": "A FRANÇA E A ALIANÇA COM A RÚSSIA",
+      "content": "A França acompanhava a crise com preocupação crescente.\n\nDesde a derrota na Guerra Franco-Prussiana de 1870–1871, o país mantinha uma relação de rivalidade estratégica com a Alemanha. A perda da Alsácia-Lorena havia se transformado em uma questão importante da política francesa, embora a recuperação desses territórios não fosse a única motivação da política externa de Paris.\n\nA França procurava evitar o isolamento diplomático e militar.\n\nA aliança com a Rússia, estabelecida na década de 1890, representava um elemento fundamental de sua segurança. O entendimento permitia que os dois países coordenassem suas posições diante da Alemanha e criava a possibilidade de uma pressão militar simultânea sobre as forças alemãs.\n\nEm julho de 1914, o presidente francês Raymond Poincaré e o primeiro-ministro René Viviani estavam em visita oficial à Rússia.\n\nA presença dos dirigentes franceses em São Petersburgo durante parte da crise dificultou a comunicação direta com Paris, mas não impediu a atuação dos representantes diplomáticos franceses.\n\nA França precisava preservar a aliança com a Rússia sem transmitir a impressão de que desejava uma guerra imediata.\n\nO governo francês procurou demonstrar apoio ao aliado russo, ao mesmo tempo que defendia a manutenção da calma e a possibilidade de uma solução diplomática.\n\nEntretanto, quando a mobilização geral russa foi anunciada, a França passou a considerar que a guerra contra a Alemanha era uma possibilidade concreta.\n\nEm 1º de agosto, a França iniciou sua mobilização geral. A Alemanha declarou guerra à França em 3 de agosto.\n\nA aliança franco-russa, concebida como mecanismo de segurança, passou a funcionar dentro de uma crise na qual os compromissos estratégicos e as decisões militares estavam cada vez mais interligados.",
+      "subsections": []
     },
     {
-      number: "15",
-      title: "4 DE AGOSTO DE 1914: A CRISE SE TRANSFORMA EM GUERRA EUROPEIA",
-      content: `Quando o Reino Unido declarou guerra à Alemanha, a crise iniciada em Sarajevo havia se transformado em um conflito entre as principais potências europeias.
-
-A sequência de acontecimentos revelou como decisões políticas tomadas em diferentes capitais se combinaram para produzir uma escalada internacional.
-
-A Áustria-Hungria havia decidido confrontar a Sérvia.
-
-A Alemanha oferecera apoio ao aliado e posteriormente entrou em guerra contra Rússia e França.
-
-A Rússia mobilizara suas forças para preservar sua posição nos Bálcãs e apoiar a Sérvia.
-
-A França cumprira seus compromissos estratégicos com a Rússia.
-
-O Reino Unido, após tentar promover a mediação, entrou na guerra diante da invasão alemã da Bélgica e da ameaça ao equilíbrio europeu.
-
-O conflito ainda não havia alcançado todas as regiões do mundo, mas sua estrutura inicial já estava estabelecida.
-
-Em poucas semanas, uma crise regional havia provocado uma guerra entre grandes potências.`,
+      "number": "15",
+      "title": "O REINO UNIDO E A INCERTEZA SOBRE A INTERVENÇÃO",
+      "content": "O Reino Unido ocupava uma posição particular no sistema europeu.\n\nEra uma potência naval e imperial, possuía interesses globais e procurava preservar o equilíbrio de poder no continente. Diferentemente da aliança franco-russa, seu relacionamento com França e Rússia não correspondia a um compromisso militar automático de intervenção em qualquer guerra.\n\nA aproximação britânica com a França havia se desenvolvido por meio da Entente Cordiale, de 1904. Em 1907, o entendimento anglo-russo contribuiu para a formação de um sistema diplomático que aproximava as três potências.\n\nEsses acordos, contudo, não constituíam uma aliança militar tripla nos mesmos termos de uma obrigação formal de guerra.\n\nO governo britânico estava dividido.\n\nAlguns ministros consideravam que o Reino Unido deveria evitar uma guerra continental. Outros entendiam que a Alemanha não poderia obter uma posição dominante na Europa Ocidental, pois isso ameaçaria os interesses britânicos e o equilíbrio estratégico.\n\nO secretário Edward Grey procurava preservar a possibilidade de mediação. A posição britânica também era influenciada por questões internas, incluindo divergências políticas sobre a Irlanda e a distribuição de prioridades governamentais.\n\nA entrada na guerra não estava decidida desde o início da crise.\n\nA situação mudou progressivamente à medida que a possibilidade de uma guerra entre Alemanha e França se tornou concreta e, sobretudo, quando a neutralidade belga passou a estar ameaçada.",
+      "subsections": []
     },
     {
-      number: "16",
-      title: "A RESPONSABILIDADE POLÍTICA DOS GOVERNOS",
-      content: `A crise de julho permanece um dos episódios mais debatidos da historiografia contemporânea.
-
-Não existe uma explicação satisfatória que atribua toda a responsabilidade a um único acontecimento ou governo sem considerar as decisões dos demais participantes.
-
-A Áustria-Hungria tomou a iniciativa de transformar o atentado em uma confrontação contra a Sérvia. A elaboração de um ultimato extremamente severo e a rejeição da resposta sérvia contribuíram diretamente para a guerra.
-
-A Alemanha ofereceu garantias de apoio que fortaleceram a disposição austro-húngara para agir. Sua liderança também tomou decisões que ampliaram a crise, especialmente diante da mobilização russa e da invasão da Bélgica.
-
-A Rússia, ao decidir pela mobilização geral, elevou significativamente o risco de guerra continental. Sua política, entretanto, deve ser compreendida no contexto da disputa pelo equilíbrio balcânico e do receio de perder influência diante da expansão austro-húngara.
-
-A França apoiou a Rússia e manteve sua preparação militar. Sua participação esteve condicionada à aliança franco-russa e à percepção de ameaça alemã.
-
-A Sérvia possuía conexões entre indivíduos de seu aparato militar e a conspiração que resultou no assassinato. Contudo, isso não equivale automaticamente a demonstrar que o governo sérvio ordenou o atentado.
-
-O Reino Unido tentou inicialmente preservar uma solução diplomática, mas sua posição mudou diante da invasão da Bélgica e das implicações estratégicas da expansão alemã.
-
-A responsabilidade histórica, portanto, deve ser examinada em diferentes níveis: responsabilidade pela conspiração, pela decisão de iniciar a guerra austro-sérvia, pela ampliação do conflito e pela adoção de medidas militares que tornaram a guerra geral mais provável.`,
+      "number": "16",
+      "title": "A BÉLGICA E O PROBLEMA DA NEUTRALIDADE",
+      "content": "A Bélgica havia sido reconhecida como Estado independente e permanentemente neutro pelo Tratado de Londres de 1839.\n\nA neutralidade belga possuía importância estratégica para o Reino Unido, para a França e para o equilíbrio europeu. O território belga funcionava como uma área intermediária entre as grandes potências e sua integridade era considerada um elemento importante da segurança regional.\n\nPara a Alemanha, entretanto, a Bélgica representava um obstáculo operacional.\n\nO planejamento militar alemão previa uma ofensiva contra a França através do território belga. A passagem permitiria contornar parte das defesas francesas e avançar por uma rota considerada mais favorável.\n\nA operação exigia, portanto, a violação da neutralidade de um Estado que a própria Alemanha havia reconhecido.\n\nEm 2 de agosto, tropas alemãs ocuparam Luxemburgo, e o governo de Berlim apresentou à Bélgica uma exigência para permitir a passagem de suas forças.\n\nA proposta afirmava que a Alemanha não pretendia ocupar permanentemente o território belga e que a operação seria necessária para enfrentar a França. Em contrapartida, a Bélgica deveria permitir a entrada e o deslocamento das tropas alemãs.\n\nO governo belga recusou.\n\nO rei Alberto I e os dirigentes políticos do país consideravam que aceitar a exigência significaria abandonar a neutralidade e submeter o território nacional às necessidades estratégicas de uma potência estrangeira.\n\nA Bélgica declarou que defenderia sua independência e sua integridade territorial.\n\nA recusa colocou Berlim diante de uma escolha: abandonar ou modificar o planejamento militar, ou prosseguir com a ofensiva e assumir as consequências diplomáticas da invasão.\n\nA liderança alemã optou pela invasão.",
+      "subsections": []
     },
     {
-      number: "17",
-      title: "CONSIDERAÇÕES HISTORIOGRÁFICAS",
-      content: `A interpretação da Crise de Julho mudou significativamente ao longo do século XX e início do século XXI.
-
-Uma das discussões mais influentes foi iniciada pelo historiador alemão Fritz Fischer, que, em sua obra Germany's Aims in the First World War, publicada em 1961, atribuiu à liderança alemã objetivos expansionistas e responsabilidade central na condução da crise.
-
-A interpretação de Fischer provocou intenso debate na historiografia alemã e internacional.
-
-Posteriormente, Christopher Clark, em The Sleepwalkers: How Europe Went to War in 1914, apresentou uma análise comparativa das decisões tomadas pelas diferentes potências. Sua abordagem enfatizou a interação entre governos, percepções de ameaça, erros de cálculo e escolhas políticas.
-
-Annika Mombauer investigou a responsabilidade alemã e a dinâmica da crise, destacando a importância das decisões de Berlim e Viena.
-
-T. G. Otte analisou a sequência diplomática da crise, especialmente as negociações e os movimentos políticos realizados durante julho.
-
-A historiografia contemporânea tende a tratar a crise como um processo internacional complexo, sem eliminar a necessidade de avaliar responsabilidades específicas.
-
-Isso não significa que todos os governos tenham tido o mesmo grau de responsabilidade. Significa que a análise histórica precisa distinguir as decisões concretas de cada Estado e suas consequências.`,
+      "number": "17",
+      "title": "A ALEMANHA DECLARA GUERRA À FRANÇA — 3 DE AGOSTO",
+      "content": "Em 3 de agosto de 1914, a Alemanha declarou guerra à França.\n\nA decisão foi apresentada por Berlim dentro de uma sequência de acusações e justificativas relacionadas às medidas militares francesas e à situação estratégica europeia.\n\nA guerra contra a França correspondia à lógica do planejamento alemão para uma eventual guerra em duas frentes. A prioridade era derrotar rapidamente o adversário ocidental, antes que a Rússia pudesse utilizar plenamente sua capacidade militar.\n\nA declaração de guerra também significava que a crise havia ultrapassado definitivamente os limites da disputa austro-sérvia.\n\nAs operações militares alemãs estavam prestes a atingir diretamente a Bélgica e a França. A situação colocava o Reino Unido diante de uma decisão que não poderia mais ser adiada indefinidamente.\n\nO governo britânico precisava definir se permaneceria fora da guerra ou se consideraria a violação da neutralidade belga uma ameaça aos compromissos internacionais e à segurança europeia.",
+      "subsections": []
     },
+    {
+      "number": "18",
+      "title": "4 DE AGOSTO DE 1914 — A INVASÃO DA BÉLGICA E A ENTRADA BRITÂNICA",
+      "content": "Na madrugada de 4 de agosto de 1914, tropas alemãs atravessaram a fronteira belga.\n\nA invasão representou uma violação direta da neutralidade do país e confirmou que o governo alemão estava disposto a sacrificar o compromisso internacional de 1839 para executar seu planejamento militar.\n\nA resistência belga não impediu o avanço alemão, mas demonstrou que o governo e as forças armadas do país não aceitariam passivamente a ocupação.\n\nA notícia da invasão provocou forte reação em Londres.\n\nO Reino Unido havia mantido discussões internas sobre sua participação na guerra, mas a violação da neutralidade belga fortaleceu decisivamente os argumentos favoráveis à intervenção.\n\nA questão não era apenas jurídica. A ocupação alemã da Bélgica poderia permitir que uma grande potência continental estabelecesse uma posição militar muito mais próxima do Canal da Mancha, alterando o equilíbrio estratégico da Europa Ocidental.\n\nO governo britânico enviou um ultimato à Alemanha, exigindo garantias de respeito à neutralidade belga. Como Berlim não apresentou a resposta exigida, Londres declarou guerra.\n\nEm 4 de agosto de 1914, o Reino Unido entrou oficialmente na Primeira Guerra Mundial.\n\nA decisão ampliou profundamente a dimensão do conflito. A guerra deixou de ser apenas uma confrontação entre potências continentais e passou a envolver uma potência naval e imperial com interesses distribuídos por diferentes continentes.\n\nA entrada britânica também significava que os recursos econômicos, financeiros, industriais, marítimos e coloniais do Império Britânico poderiam ser mobilizados contra as Potências Centrais.\n\nA crise iniciada em Sarajevo havia produzido uma guerra europeia.",
+      "subsections": []
+    },
+    {
+      "number": "19",
+      "title": "AS ALIANÇAS E A TRANSFORMAÇÃO DE UMA CRISE REGIONAL EM GUERRA GERAL",
+      "content": "A expansão do conflito não pode ser explicada apenas pela existência de alianças.\n\nÉ comum afirmar que a Europa entrou automaticamente em guerra porque estava dividida em dois blocos. Essa interpretação, embora identifique uma parte importante do problema, simplifica a natureza dos compromissos diplomáticos existentes em 1914.\n\nA Alemanha e a Áustria-Hungria estavam ligadas por uma aliança formal. A França e a Rússia possuíam um acordo militar que previa coordenação diante de ameaças estratégicas. O Reino Unido havia desenvolvido entendimentos diplomáticos com França e Rússia, mas não estava automaticamente obrigado a entrar em guerra em qualquer circunstância.\n\nAs relações entre as potências eram, portanto, diferentes.\n\nA Áustria-Hungria decidiu confrontar a Sérvia porque considerava que sua posição nos Bálcãs estava ameaçada.\n\nA Alemanha ofereceu apoio ao aliado, contribuindo para que Viena adotasse uma política mais agressiva.\n\nA Rússia decidiu mobilizar suas forças para impedir uma derrota sérvia que poderia comprometer sua influência regional.\n\nA Alemanha interpretou a mobilização russa como ameaça à sua segurança e declarou guerra.\n\nA França, vinculada à Rússia por uma aliança militar, mobilizou suas forças e acabou entrando em guerra com a Alemanha.\n\nO Reino Unido, inicialmente interessado na mediação, decidiu intervir após a invasão alemã da Bélgica.\n\nAs alianças não funcionaram como engrenagens que obrigavam mecanicamente os países a lutar. Funcionaram como estruturas de compromisso, expectativa e pressão, influenciando os cálculos de cada governo.\n\nA guerra surgiu da combinação entre essas estruturas e decisões políticas concretas.",
+      "subsections": []
+    },
+    {
+      "number": "20",
+      "title": "A RESPONSABILIDADE POLÍTICA DOS GOVERNOS",
+      "content": "A responsabilidade pelo início da Primeira Guerra Mundial permanece um dos temas mais debatidos da historiografia contemporânea.\n\nA análise exige distinguir diferentes níveis de responsabilidade. Não é a mesma coisa investigar quem participou do assassinato de Francisco Ferdinando, quem decidiu iniciar a guerra austro-sérvia, quem contribuiu para ampliar a crise ou quem tomou decisões militares que tornaram o conflito continental mais provável.\n\nA Áustria-Hungria teve papel central na transformação do atentado em uma guerra contra a Sérvia. O governo de Viena decidiu utilizar a crise para enfraquecer seu adversário balcânico, elaborou exigências extremamente severas e rejeitou a possibilidade de considerar a resposta sérvia como base para uma negociação mais ampla.\n\nA Alemanha teve papel decisivo ao oferecer o cheque em branco. A garantia de apoio reduziu os riscos políticos percebidos por Viena e contribuiu para que o governo austro-húngaro avançasse contra Belgrado. Posteriormente, Berlim tomou decisões que ampliaram a crise, especialmente ao declarar guerra à Rússia e à França e ao invadir a Bélgica.\n\nA Rússia contribuiu para a escalada ao decidir pela mobilização geral. Essa decisão elevou o risco de confronto com a Alemanha, mas deve ser compreendida no contexto da tentativa de impedir a derrota da Sérvia e a perda de influência russa nos Bálcãs.\n\nA França manteve sua aliança com a Rússia e mobilizou suas forças diante da possibilidade de guerra com a Alemanha. Sua posição estava relacionada à segurança francesa e ao receio de isolamento estratégico.\n\nA Sérvia possuía conexões entre indivíduos de seu aparato militar e redes clandestinas envolvidas na preparação do atentado. Entretanto, a participação de indivíduos ligados à inteligência militar não demonstra automaticamente que o governo sérvio tenha ordenado o assassinato.\n\nO Reino Unido tentou inicialmente promover uma solução diplomática, mas sua posição mudou diante da invasão da Bélgica e das implicações estratégicas da expansão alemã na Europa Ocidental.\n\nA responsabilidade histórica, portanto, não deve ser distribuída de maneira artificialmente igual entre todos os participantes. Cada governo possuía objetivos, informações e possibilidades de ação diferentes. A análise precisa considerar o peso específico de suas decisões.\n\nA crise de julho demonstra que a guerra não foi simplesmente produzida por uma fatalidade diplomática. Houve escolhas políticas concretas, momentos em que a negociação ainda era possível e decisões que reduziram progressivamente o espaço para uma solução pacífica.",
+      "subsections": []
+    },
+    {
+      "number": "21",
+      "title": "A CRISE DE JULHO NA HISTORIOGRAFIA",
+      "content": "A interpretação das origens da Primeira Guerra Mundial mudou consideravelmente ao longo do século XX e do início do século XXI.\n\nDesde o final da guerra, a questão da responsabilidade tornou-se um tema político e historiográfico de primeira importância. O Tratado de Versalhes, assinado em 1919, incluiu disposições que atribuíram à Alemanha e seus aliados a responsabilidade pelas perdas e danos provocados pela guerra. A interpretação dessa responsabilidade foi utilizada em debates diplomáticos, políticos e acadêmicos durante décadas.\n\nA historiografia procurou, desde então, compreender as decisões tomadas em 1914 e identificar os fatores que contribuíram para a escalada.",
+      "subsections": [
+        {
+          "number": "21.1.",
+          "title": "Fritz Fischer e a responsabilidade alemã",
+          "content": "Em 1961, o historiador alemão Fritz Fischer publicou *Griff nach der Weltmacht*, posteriormente conhecido em inglês como *Germany's Aims in the First World War*.\n\nFischer argumentou que a liderança alemã havia perseguido objetivos expansionistas e que setores importantes do governo e das elites alemãs estavam dispostos a aceitar uma guerra para alterar o equilíbrio europeu em favor de seu país.\n\nSua interpretação atribuiu responsabilidade central à Alemanha e contestou explicações que tratavam o conflito como resultado de uma sequência de erros igualmente distribuídos.\n\nO trabalho provocou intenso debate na Alemanha Ocidental e na historiografia internacional. Fischer utilizou documentos diplomáticos e políticos para sustentar que as decisões alemãs de 1914 não poderiam ser compreendidas apenas como reações defensivas aos movimentos de seus adversários.\n\nA controvérsia ficou conhecida como Debate Fischer e transformou a discussão sobre as origens da guerra."
+        },
+        {
+          "number": "21.2.",
+          "title": "Christopher Clark e a análise comparativa das decisões",
+          "content": "Em 2012, Christopher Clark publicou *The Sleepwalkers: How Europe Went to War in 1914*.\n\nA obra apresenta uma análise comparativa das decisões tomadas pelas principais potências e procura reconstruir como diferentes governos interpretaram a crise.\n\nClark enfatiza a interação entre os dirigentes, as percepções de ameaça, as rivalidades regionais e os erros de cálculo. Sua abordagem mostra como os governos participaram de um processo que ultrapassou as intenções iniciais de muitos de seus protagonistas.\n\nO título, frequentemente traduzido como a ideia de que os governos caminharam como sonâmbulos em direção à guerra, não significa que os dirigentes fossem completamente inconscientes. A metáfora procura destacar a combinação entre decisões conscientes, conhecimento limitado, interpretações equivocadas e incapacidade de controlar as consequências.\n\nA obra contribuiu para ampliar a discussão para além de uma explicação concentrada exclusivamente em um único Estado."
+        },
+        {
+          "number": "21.3.",
+          "title": "Annika Mombauer e a documentação da crise",
+          "content": "Annika Mombauer é uma das principais pesquisadoras contemporâneas sobre as origens da Primeira Guerra Mundial.\n\nSeus estudos analisam as decisões militares e políticas alemãs, a atuação da liderança austro-húngara e a documentação diplomática da crise.\n\nMombauer destaca a importância de reconstruir a sequência dos acontecimentos com atenção ao que cada governo sabia em determinado momento. Essa preocupação é fundamental porque os dirigentes de 1914 não possuíam acesso a todas as informações disponíveis aos historiadores posteriores.\n\nA análise documental permite identificar quais alternativas estavam efetivamente disponíveis e como as decisões foram justificadas pelos próprios participantes."
+        },
+        {
+          "number": "21.4.",
+          "title": "T. G. Otte e a dinâmica diplomática internacional",
+          "content": "T. G. Otte, em *July Crisis: The World's Descent into War, Summer 1914*, examina detalhadamente a dimensão diplomática da crise.\n\nSua abordagem destaca as negociações entre os governos, as iniciativas de mediação e as dificuldades de comunicação entre as potências.\n\nA crise não foi apenas um conjunto de decisões isoladas. Foi um processo de interação no qual cada movimento alterava as expectativas dos demais participantes.\n\nA análise diplomática ajuda a compreender por que propostas de negociação não conseguiram produzir um acordo e por que determinados governos consideraram que recuar poderia comprometer seus interesses estratégicos."
+        },
+        {
+          "number": "21.5.",
+          "title": "O debate contemporâneo",
+          "content": "A historiografia atual tende a analisar a crise como um processo internacional complexo, sem abandonar a investigação das responsabilidades específicas.\n\nIsso não significa que todos os governos tenham sido igualmente responsáveis ou que as decisões de Viena e Berlim possam ser equiparadas às medidas tomadas por outros Estados.\n\nSignifica que a explicação histórica precisa considerar simultaneamente as estruturas de poder, os interesses nacionais, as decisões individuais, as alianças e as condições militares.\n\nA documentação diplomática permite reconstruir o processo com grande precisão, mas sua interpretação continua exigindo análise crítica.\n\nA Crise de Julho permanece, por isso, um dos episódios mais importantes para o estudo da diplomacia, da política internacional e das origens das guerras modernas."
+        }
+      ]
+    },
+    {
+      "number": "22",
+      "title": "O SIGNIFICADO HISTÓRICO DE AGOSTO DE 1914",
+      "content": "Quando o Reino Unido declarou guerra à Alemanha, em 4 de agosto, a Europa entrou em uma guerra cuja dimensão ainda não era inteiramente compreendida por seus protagonistas.\n\nOs governos haviam iniciado o conflito acreditando, em diferentes graus, que poderiam alcançar objetivos estratégicos por meio de operações militares relativamente rápidas.\n\nA Áustria-Hungria pretendia enfraquecer a Sérvia e restaurar sua autoridade nos Bálcãs.\n\nA Alemanha buscava preservar a posição de seu aliado e evitar que a Rússia e a França alterassem o equilíbrio militar europeu.\n\nA Rússia pretendia impedir a derrota sérvia e preservar sua influência regional.\n\nA França procurava manter sua segurança diante da Alemanha e preservar a aliança com os russos.\n\nO Reino Unido entrou no conflito para impedir a violação da neutralidade belga e evitar uma alteração do equilíbrio estratégico na Europa Ocidental.\n\nNenhum desses objetivos, isoladamente, explica a duração e a dimensão que a guerra alcançaria.\n\nO conflito que começava em agosto de 1914 seria muito diferente das guerras europeias do século XIX. A mobilização de milhões de soldados, a capacidade industrial dos Estados, a utilização de armamentos modernos e a extensão dos impérios coloniais transformariam a guerra em uma experiência de escala inédita.\n\nA crise de julho havia produzido a decisão política de lutar. As campanhas militares seguintes revelariam a dificuldade de controlar as consequências dessa decisão.\n\nA guerra que muitos imaginavam curta se prolongaria por mais de quatro anos e provocaria transformações profundas na política, na economia e na sociedade internacional.",
+      "subsections": []
+    }
   ],
-  conclusion: `A Primeira Guerra Mundial não começou simplesmente porque um arquiduque foi assassinado.
-
-O atentado de Sarajevo foi o acontecimento que desencadeou uma crise, mas a guerra resultou de decisões políticas e militares tomadas ao longo das semanas seguintes.
-
-A Áustria-Hungria escolheu transformar a crise em uma confrontação contra a Sérvia. A Alemanha ofereceu apoio decisivo ao aliado. A Rússia decidiu mobilizar suas forças para impedir uma derrota estratégica sérvia. A França permaneceu vinculada à sua aliança com os russos. O Reino Unido entrou na guerra após a violação da neutralidade belga.
-
-A crise demonstra que as relações internacionais não são determinadas exclusivamente por estruturas militares ou tratados diplomáticos. A ação dos governos, a interpretação das ameaças, a disposição para negociar e a avaliação dos riscos podem alterar profundamente o curso dos acontecimentos.
-
-Entre 28 de junho e 4 de agosto de 1914, a Europa passou de uma crise política regional para uma guerra continental.
-
-O episódio permanece fundamental para compreender como rivalidades acumuladas, decisões de curto prazo e falhas diplomáticas podem produzir consequências muito superiores às inicialmente imaginadas por seus protagonistas.`,
-  bibliographicReferences: [
-    "BIBLIOGRAFIA ESSENCIAL",
-    "CLARK, Christopher. The Sleepwalkers: How Europe Went to War in 1914. London: Allen Lane, 2012.",
-    "MOMBAUER, Annika. The Origins of the First World War: Controversies and Consensus. London: Routledge, 2002.",
-    "MOMBAUER, Annika. The July Crisis: A Chronology. Open University, 2024.",
-    "OTTE, T. G. July Crisis: The World's Descent into War, Summer 1914. Cambridge: Cambridge University Press, 2014.",
-    "SONDHAUS, Lawrence. World War One: The Global Revolution. Cambridge: Cambridge University Press, 2011.",
-    "STRACHAN, Hew. The First World War. Oxford: Oxford University Press, 2001.",
-    "FISCHER, Fritz. Germany's Aims in the First World War. New York: W. W. Norton, 1967.",
-    "FONTES E REPOSITÓRIOS PARA PESQUISA DOCUMENTAL",
+  "conclusion": "**CONCLUSÃO — DE SARAJEVO À GUERRA MUNDIAL**\n\nA Primeira Guerra Mundial não começou simplesmente porque um arquiduque foi assassinado.\n\nO atentado de Sarajevo foi o acontecimento que desencadeou uma crise, mas a guerra resultou de um processo político e diplomático no qual diferentes governos tomaram decisões que ampliaram progressivamente o conflito.\n\nA Áustria-Hungria interpretou o assassinato como uma oportunidade para confrontar a Sérvia e enfraquecer o nacionalismo que ameaçava sua estabilidade imperial. A Alemanha ofereceu apoio decisivo ao aliado, reduzindo os riscos políticos percebidos por Viena. A Rússia decidiu mobilizar suas forças para impedir uma derrota sérvia e preservar sua influência nos Bálcãs. A França manteve seu compromisso estratégico com a Rússia. O Reino Unido, depois de tentar promover a mediação, entrou na guerra diante da invasão alemã da Bélgica.\n\nO processo não foi inevitável desde o primeiro momento. Durante várias semanas, existiram possibilidades de negociação, propostas de mediação e alternativas diplomáticas. Entretanto, as lideranças políticas foram tomando decisões que tornaram a solução pacífica cada vez mais difícil.\n\nO ultimato austro-húngaro, o cheque em branco alemão, a rejeição da resposta sérvia, a mobilização russa, as declarações de guerra e a invasão da Bélgica constituíram etapas fundamentais dessa escalada.\n\nA Crise de Julho demonstra que as relações internacionais não são determinadas exclusivamente por tratados, alianças ou estruturas militares. Elas também dependem das interpretações que os governos fazem das ações de seus adversários, da disposição para negociar e da maneira como avaliam os riscos de suas próprias decisões.\n\nEm pouco mais de cinco semanas, uma disputa entre dois Estados balcânicos transformou-se em uma guerra entre as principais potências europeias.\n\nO assassinato de Sarajevo abriu a crise. As decisões tomadas em Viena, Berlim, São Petersburgo, Paris e Londres determinaram sua expansão.\n\nEm 4 de agosto de 1914, a Europa já estava em guerra.\n\n**CRONOLOGIA ESSENCIAL — A CRISE DE JULHO DE 1914**\n\n| Data | Acontecimento |\n|---|---|\n| **28 de junho** | Assassinato do arquiduque Francisco Ferdinando e de Sofia em Sarajevo. |\n| **5–6 de julho** | A Alemanha oferece à Áustria-Hungria o chamado cheque em branco. |\n| **7 de julho** | Conselho Ministerial austro-húngaro decide preparar uma confrontação com a Sérvia. |\n| **20–23 de julho** | Visita oficial dos dirigentes franceses à Rússia. |\n| **23 de julho** | Áustria-Hungria apresenta o ultimato à Sérvia, com prazo de 48 horas. |\n| **25 de julho** | Sérvia responde ao ultimato, aceitando a maior parte das exigências, mas apresentando reservas. |\n| **25–26 de julho** | Ruptura diplomática entre Áustria-Hungria e Sérvia; intensificação das iniciativas de mediação. |\n| **28 de julho** | Áustria-Hungria declara guerra à Sérvia. |\n| **29 de julho** | Bombardeio de Belgrado; a Rússia avança na mobilização de suas forças. |\n| **30 de julho** | Nicolau II autoriza a mobilização geral russa. |\n| **31 de julho** | A mobilização geral russa é colocada em execução; a crise militar se agrava. |\n| **1º de agosto** | Alemanha declara guerra à Rússia; Alemanha e França iniciam a mobilização geral. |\n| **2 de agosto** | Tropas alemãs ocupam Luxemburgo; Alemanha apresenta exigências à Bélgica. |\n| **3 de agosto** | Alemanha declara guerra à França; Bélgica rejeita a exigência alemã de passagem militar. |\n| **4 de agosto** | Alemanha invade a Bélgica; Reino Unido declara guerra à Alemanha. |\n\n**GLOSSÁRIO HISTÓRICO**\n\n**Áustria-Hungria:** Monarquia Dual governada pela dinastia dos Habsburgos, constituída em 1867 e formada por diferentes nacionalidades e territórios da Europa Central.\n\n**Bálcãs:** Região do sudeste europeu marcada, no início do século XX, pela retração do Império Otomano, por disputas territoriais e pelo crescimento dos nacionalismos.\n\n**Cheque em branco:** Garantia de apoio oferecida pela Alemanha à Áustria-Hungria em julho de 1914, permitindo que Viena agisse contra a Sérvia com a expectativa de contar com o apoio alemão.\n\n**Entente Cordiale:** Entendimento diplomático estabelecido entre França e Reino Unido em 1904, que contribuiu para reduzir antigas rivalidades coloniais e aproximar os dois países.\n\n**Mão Negra:** Organização clandestina nacionalista sérvia, também conhecida como União ou Morte, associada a setores militares e a atividades revolucionárias nos Bálcãs.\n\n**Mobilização geral:** Processo pelo qual um Estado convoca e organiza suas forças militares, preparando tropas, transportes, equipamentos e estruturas logísticas para a guerra.\n\n**Monarquia Dual:** Organização política da Áustria-Hungria estabelecida em 1867, na qual Áustria e Hungria compartilhavam o monarca e determinadas instituições, mantendo governos próprios.\n\n**Nacionalismo eslavo:** Conjunto de movimentos políticos e culturais que defendiam a valorização, autonomia ou união dos povos eslavos. No sudeste europeu, teve diferentes expressões e projetos.\n\n**Plano Schlieffen:** Planejamento militar alemão que previa concentrar inicialmente o esforço contra a França, utilizando uma ofensiva através da Bélgica, antes de transferir forças para enfrentar a Rússia.\n\n**Tratado de Londres de 1839:** Acordo internacional que reconheceu a independência e a neutralidade permanente da Bélgica.\n\n**Ultimato:** Exigência diplomática apresentada por um Estado a outro, acompanhada de prazo para cumprimento e da ameaça de consequências caso as condições não sejam aceitas.",
+  "bibliographicReferences": [
+    "**REFERÊNCIAS BIBLIOGRÁFICAS**",
+    "**Bibliografia essencial**",
+    "**CLARK, Christopher.** *The Sleepwalkers: How Europe Went to War in 1914*. London: Allen Lane, 2012.",
+    "**FISCHER, Fritz.** *Germany's Aims in the First World War*. New York: W. W. Norton, 1967.",
+    "**MOMBAUER, Annika.** *The Origins of the First World War: Controversies and Consensus*. London: Routledge, 2002.",
+    "**MOMBAUER, Annika.** *The July Crisis: A Chronology*. Open University, 2024.",
+    "**OTTE, T. G.** *July Crisis: The World's Descent into War, Summer 1914*. Cambridge: Cambridge University Press, 2014.",
+    "**SONDHAUS, Lawrence.** *World War One: The Global Revolution*. Cambridge: Cambridge University Press, 2011.",
+    "**STRACHAN, Hew.** *The First World War*. Oxford: Oxford University Press, 2001.",
+    "**Estudos complementares**",
+    "**ALBERTINI, Luigi.** *The Origins of the War of 1914*. 3 volumes. London: Oxford University Press, 1952–1957.",
+    "**JOLL, James; MARTEL, Gordon.** *The Origins of the First World War*. 4. ed. London: Routledge, 2022.",
+    "**MULLIGAN, William.** *The Origins of the First World War*. Cambridge: Cambridge University Press, 2010.",
+    "**WILLIAMSON, Samuel R.; MAY, Ernest R.** “An Identity of Opinion: Historians and July 1914”. *The Journal of Modern History*, v. 79, 2007.",
+    "**Fontes documentais e repositórios**",
     "1. Documentos diplomáticos da Crise de Julho de 1914.",
     "2. Correspondência entre os governos alemão e austro-húngaro.",
     "3. Ultimato austro-húngaro à Sérvia, 23 de julho de 1914.",
     "4. Resposta do governo sérvio, 25 de julho de 1914.",
     "5. Declaração austro-húngara de guerra à Sérvia, 28 de julho de 1914.",
-    "6. Documentação diplomática britânica sobre a neutralidade belga.",
-    "7. Correspondência diplomática russa e francesa de julho de 1914.",
-    "Repositórios de referência:",
+    "6. Correspondência diplomática russa e francesa de julho de 1914.",
+    "7. Documentação britânica sobre a neutralidade belga.",
+    "8. Documentos relativos às mobilizações militares de julho e agosto de 1914.",
+    "**Repositórios de referência:**",
     "- 1914–1918 Online: International Encyclopedia of the First World War.",
-    "- The National Archives (Reino Unido).",
-    "- Österreichisches Staatsarchiv (Áustria).",
-    "- Politisches Archiv des Auswärtigen Amts (Alemanha).",
-    "- Archives diplomatiques (França).",
-    "- The National Archives of Serbia (Sérvia).",
+    "- The National Archives — Reino Unido.",
+    "- Österreichisches Staatsarchiv — Áustria.",
+    "- Politisches Archiv des Auswärtigen Amts — Alemanha.",
+    "- Archives diplomatiques — França.",
+    "- The National Archives of Serbia — Sérvia.",
     "- British Parliamentary Papers.",
-    "FIM DO CAPÍTULO ACADÊMICO",
-  ],
+    "- Foreign Relations of the United States — FRUS, documentos diplomáticos de 1914.",
+    "**FIM DO CAPÍTULO ACADÊMICO Nº 02**"
+  ]
 };
